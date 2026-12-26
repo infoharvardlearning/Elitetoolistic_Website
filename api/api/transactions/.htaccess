@@ -1,3 +1,0 @@
-# Deny all direct HTTP requests to transaction records
-Order deny,allow
-Deny from all
