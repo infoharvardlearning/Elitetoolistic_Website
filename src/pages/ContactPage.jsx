@@ -1,8 +1,15 @@
 import React, { useState } from 'react';
+import { useLocation, Link } from 'react-router-dom';
 import { Mail, Phone, MapPin, Send, CheckCircle2, AlertCircle, Sparkles } from 'lucide-react';
 import './ContactPage.css';
 
 export default function ContactPage() {
+  const location = useLocation();
+  const searchParams = new URLSearchParams(location.search);
+  const paymentStatus = searchParams.get('payment');
+  const isPaymentFailed = paymentStatus === 'failed';
+  const isPaymentSuccess = paymentStatus === 'success';
+
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -158,6 +165,51 @@ export default function ContactPage() {
 
       <section className="contact-main-section">
         <div className="container">
+          {/* Payment Status Notification Banner */}
+          {isPaymentFailed && (
+            <div className="contact-payment-banner payment-banner-failed">
+              <div className="payment-banner-icon-box">
+                <AlertCircle size={28} />
+              </div>
+              <div className="payment-banner-text">
+                <h3>Payment Incomplete or Timed Out</h3>
+                <p>
+                  Your payment attempt was not completed by the gateway. No funds were debited from your account. You can return to our catalog to retry with an alternate gateway (such as PayU or Shaymavenue for instant UPI) or submit the counseling form below for manual registration.
+                </p>
+                <div className="payment-banner-actions">
+                  <Link to="/courses" className="btn-banner-retry">
+                    <span>Return to Courses &amp; Retry</span>
+                  </Link>
+                  <Link to="/failure" className="btn-banner-status">
+                    <span>View Failure Details</span>
+                  </Link>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {isPaymentSuccess && (
+            <div className="contact-payment-banner payment-banner-success">
+              <div className="payment-banner-icon-box">
+                <CheckCircle2 size={28} />
+              </div>
+              <div className="payment-banner-text">
+                <h3>Payment Successfully Completed!</h3>
+                <p>
+                  Welcome to ELITE TOOLISTIC! Your official credentials and tax invoice have been dispatched to your email address.
+                </p>
+                <div className="payment-banner-actions">
+                  <a href="https://www.elitetoolistic.in/login" target="_blank" rel="noopener noreferrer" className="btn-banner-retry">
+                    <span>Access Exam &amp; LMS Portal</span>
+                  </a>
+                  <Link to="/success" className="btn-banner-status">
+                    <span>View Receipt</span>
+                  </Link>
+                </div>
+              </div>
+            </div>
+          )}
+
           <div className="contact-grid">
             {/* Contact Form Card */}
             <div className="contact-form-card glass-card">

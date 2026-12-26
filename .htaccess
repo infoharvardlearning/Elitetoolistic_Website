@@ -1,13 +1,28 @@
-RewriteEngine On
-RewriteBase /
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
 
-# 1. API Route: Send /api/checkout to api/checkout.php on cPanel/Apache
-RewriteRule ^api/checkout/?$ api/checkout.php [L,QSA]
+  # 0. Do not rewrite if already index.html
+  RewriteRule ^index\.html$ - [L]
 
-# 2. Allow direct access to existing files & folders (dist, images, css, js)
-RewriteCond %{REQUEST_FILENAME} -f [OR]
-RewriteCond %{REQUEST_FILENAME} -d
-RewriteRule ^ - [L]
+  # 1. If the requested file or directory physically exists, serve it directly (NO rewrite)
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
 
-# 3. React SPA Fallback: Send all other routes to index.html
-RewriteRule ^ index.html [L]
+  # 2. Allow accessing /api/<script> without .php extension if the PHP file exists
+  RewriteCond %{DOCUMENT_ROOT}/api/$1.php -f [OR]
+  RewriteCond %{REQUEST_FILENAME}.php -f
+  RewriteRule ^api/([a-zA-Z0-9_-]+)/?$ /api/$1.php [L,QSA]
+
+  # Explicit fallback for checkout
+  RewriteRule ^api/checkout/?$ /api/checkout.php [L,QSA]
+
+  # 3. React SPA Fallback: Send all other non-API routes to /index.html
+  RewriteCond %{REQUEST_URI} !^/api/
+  RewriteRule . /index.html [L]
+</IfModule>
+
+# Fail-safe SPA Fallback for Apache 404s
+ErrorDocument 404 /index.html
+

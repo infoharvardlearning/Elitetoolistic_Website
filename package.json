@@ -6,14 +6,18 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "zip": "powershell -Command \"Set-Location dist; if (Test-Path ..\\dist.zip) { Remove-Item -Force ..\\dist.zip }; tar -a -cf ..\\dist.zip * .htaccess; Set-Location ..\"",
+    "build:zip": "npm run build && npm run zip",
     "lint": "eslint .",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.118.0",
     "lucide-react": "^0.344.0",
     "ogl": "^0.0.106",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
+    "react-icons": "^5.7.0",
     "react-router-dom": "^6.22.3"
   },
   "devDependencies": {

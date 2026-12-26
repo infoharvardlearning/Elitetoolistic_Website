@@ -1,1053 +1,1888 @@
-// 100+ Independent Vocational Courses & Add-on Services
-import { all38CoursesDetailMap } from './all38CoursesDetailsData.js';
-
+// Consolidated Master Course Data - 154 Courses across 14 Categories with exact Course images
 export const newCatalogCategories = [
   {
-    "category": "Add-on Services",
-    "icon": "FaPlusCircle",
-    "description": "Flexible coaching, executive mentorship, and examination support add-ons.",
+    "category": "Popular Programs",
     "courses": [
-      {
-        "id": "additional-training-hours",
-        "title": "Additional Training Hours",
-        "price": "INR 25,000",
-        "duration": "Flexible Hours",
-        "maxPrice": "₹25,000"
-      },
-      {
-        "id": "expert-guidance-and-mentoring",
-        "title": "Expert Guidance & Mentoring",
-        "price": "INR 20,000",
-        "duration": "Flexible Mentorship",
-        "maxPrice": "₹20,000"
-      },
-      {
-        "id": "examination-assistance",
-        "title": "Examination Assistance",
-        "price": "INR 15,000",
-        "duration": "Dedicated Support",
-        "maxPrice": "₹15,000"
-      }
-    ]
-  },
-  {
-    "category": "AI & Modern Workflows",
-    "icon": "FaRobot",
-    "description": "Short-term masterclasses focusing on practical AI application and workflow acceleration.",
-    "courses": [
-      {
-        "id": "generative-ai-prompt-engineering-for-enterprise-workflows",
-        "title": "Generative AI Prompt Engineering for Enterprise Workflows",
-        "price": "INR 45,000",
-        "duration": "20 Days",
-        "maxPrice": "₹45,000"
-      },
-      {
-        "id": "ai-powered-automation-for-small-business-operations",
-        "title": "AI-Powered Automation for Small Business Operations",
-        "price": "INR 60,000",
-        "duration": "30 Days",
-        "maxPrice": "₹60,000"
-      },
-      {
-        "id": "ai-driven-copywriting-marketing-content-generation",
-        "title": "AI-Driven Copywriting & Marketing Content Generation",
-        "price": "INR 25,000",
-        "duration": "10 Days",
-        "maxPrice": "₹25,000"
-      },
-      {
-        "id": "using-ai-tools-for-market-research-data-synthesis",
-        "title": "Using AI Tools for Market Research & Data Synthesis",
-        "price": "INR 35,000",
-        "duration": "20 Days",
-        "maxPrice": "₹35,000"
-      },
-      {
-        "id": "ai-enhanced-video-editing-creative-media-production",
-        "title": "AI-Enhanced Video Editing & Creative Media Production",
-        "price": "INR 40,000",
-        "duration": "20 Days",
-        "maxPrice": "₹40,000"
-      },
-      {
-        "id": "no-code-ai-agent-custom-chatbot-architecture",
-        "title": "No-Code AI Agent & Custom Chatbot Architecture",
-        "price": "INR 55,000",
-        "duration": "30 Days",
-        "maxPrice": "₹55,000"
-      },
-      {
-        "id": "ai-productivity-hacks-for-microsoft-office-google-workspace",
-        "title": "AI Productivity Hacks for Microsoft Office & Google Workspace",
-        "price": "INR 15,000",
-        "duration": "10 Days",
-        "maxPrice": "₹15,000"
-      },
-      {
-        "id": "using-midjourney-dall-e-for-commercial-graphic-design",
-        "title": "Using Midjourney & DALL-E for Commercial Graphic Design",
-        "price": "INR 28,000",
-        "duration": "20 Days",
-        "maxPrice": "₹28,000"
-      },
-      {
-        "id": "ai-for-human-resource-operations-talent-sourcing",
-        "title": "AI for Human Resource Operations & Talent Sourcing",
-        "price": "INR 38,000",
-        "duration": "20 Days",
-        "maxPrice": "₹38,000"
-      },
-      {
-        "id": "financial-analysis-budgeting-using-ai-assistance",
-        "title": "Financial Analysis & Budgeting Using AI Assistance",
-        "price": "INR 50,000",
-        "duration": "20 Days",
-        "maxPrice": "₹50,000"
-      },
-      {
-        "id": "ai-powered-sales-scraping-cold-email-automation",
-        "title": "AI-Powered Sales Scraping & Cold Email Automation",
-        "price": "INR 30,000",
-        "duration": "10 Days",
-        "maxPrice": "₹30,000"
-      },
-      {
-        "id": "using-ai-for-supply-chain-optimization-inventory-planning",
-        "title": "Using AI for Supply Chain Optimization & Inventory Planning",
-        "price": "INR 65,000",
-        "duration": "30 Days",
-        "maxPrice": "₹65,000"
-      },
-      {
-        "id": "ai-coding-assistants-github-copilot-for-rapid-development",
-        "title": "AI Coding Assistants (GitHub Copilot) for Rapid Development",
-        "price": "INR 45,000",
-        "duration": "20 Days",
-        "maxPrice": "₹45,000"
-      },
-      {
-        "id": "customer-support-automation-using-ai-helpdesk-tools",
-        "title": "Customer Support Automation Using AI Helpdesk Tools",
-        "price": "INR 42,000",
-        "duration": "30 Days",
-        "maxPrice": "₹42,000"
-      },
-      {
-        "id": "ai-prompt-engineering-for-legal-compliance-documentation",
-        "title": "AI Prompt Engineering for Legal & Compliance Documentation",
-        "price": "INR 70,000",
-        "duration": "30 Days",
-        "maxPrice": "₹70,000"
-      },
-      {
-        "id": "ai-productivity-power-up",
-        "title": "AI Productivity Power-Up",
-        "price": "INR 38,000",
-        "duration": "10 hours",
-        "maxPrice": "₹38,000"
-      },
-      {
-        "id": "the-everyday-ai-toolkit",
-        "title": "The Everyday AI Toolkit",
-        "price": "INR 35,000",
-        "duration": "30 hours",
-        "maxPrice": "₹35,000"
-      }
-    ]
-  },
-  {
-    "category": "Construction: Project Management & Billing",
-    "icon": "FaHardHat",
-    "description": "Accelerated operational blueprints for developers, cost estimators, and billing engineers.",
-    "courses": [
-      {
-        "id": "construction-project-scheduling-basic-estimation",
-        "title": "Construction Project Scheduling & Basic Estimation",
-        "price": "INR 50,000",
-        "duration": "30 Days",
-        "maxPrice": "₹50,000"
-      },
-      {
-        "id": "construction-cost-estimation-quantity-surveying-basics",
-        "title": "Construction Cost Estimation & Quantity Surveying Basics",
-        "price": "INR 60,000",
-        "duration": "30 Days",
-        "maxPrice": "₹60,000"
-      },
-      {
-        "id": "contract-administration-procurement-in-construction",
-        "title": "Contract Administration & Procurement in Construction",
-        "price": "INR 45,000",
-        "duration": "20 Days",
-        "maxPrice": "₹45,000"
-      },
-      {
-        "id": "construction-bill-checking-contractor-invoice-verification",
-        "title": "Construction Bill Checking & Contractor Invoice Verification",
-        "price": "INR 35,000",
-        "duration": "20 Days",
-        "maxPrice": "₹35,000"
-      },
-      {
-        "id": "rate-analysis-construction-material-price-forecasting",
-        "title": "Rate Analysis & Construction Material Price Forecasting",
-        "price": "INR 30,000",
-        "duration": "10 Days",
-        "maxPrice": "₹30,000"
-      },
-      {
-        "id": "construction-risk-assessment-hazard-mitigation-strategies",
-        "title": "Construction Risk Assessment & Hazard Mitigation Strategies",
-        "price": "INR 38,000",
-        "duration": "20 Days",
-        "maxPrice": "₹38,000"
-      },
-      {
-        "id": "tendering-bidding-commercial-bid-evaluation-frameworks",
-        "title": "Tendering, Bidding & Commercial Bid Evaluation Frameworks",
-        "price": "INR 55,000",
-        "duration": "20 Days",
-        "maxPrice": "₹55,000"
-      },
-      {
-        "id": "real-estate-project-cost-control-budget-management",
-        "title": "Real Estate Project Cost Control & Budget Management",
-        "price": "INR 70,000",
-        "duration": "30 Days",
-        "maxPrice": "₹70,000"
-      },
-      {
-        "id": "construction-claim-management-dispute-resolution-prep",
-        "title": "Construction Claim Management & Dispute Resolution Prep",
-        "price": "INR 80,000",
-        "duration": "30 Days",
-        "maxPrice": "₹80,000"
-      },
-      {
-        "id": "agile-frameworks-scrum-for-construction-management",
-        "title": "Agile Frameworks & Scrum for Construction Management",
-        "price": "INR 45,000",
-        "duration": "20 Days",
-        "maxPrice": "₹45,000"
-      },
-      {
-        "id": "subcontractor-management-site-logistics-mastery",
-        "title": "Subcontractor Management & Site Logistics Mastery",
-        "price": "INR 45,000",
-        "duration": "20 Days",
-        "maxPrice": "₹45,000"
-      },
-      {
-        "id": "construction-micro-scheduling-daily-work-progress-tracking",
-        "title": "Construction Micro-Scheduling & Daily Work Progress Tracking",
-        "price": "INR 25,000",
-        "duration": "10 Days",
-        "maxPrice": "₹25,000"
-      },
-      {
-        "id": "cash-flow-management-capital-allocation-for-builders",
-        "title": "Cash Flow Management & Capital Allocation for Builders",
-        "price": "INR 65,000",
-        "duration": "20 Days",
-        "maxPrice": "₹65,000"
-      }
-    ]
-  },
-  {
-    "category": "Construction: Site Operations & Safety",
-    "icon": "FaHardHat",
-    "description": "Field execution frameworks, site supervision standards, and high-risk safety protocols.",
-    "courses": [
-      {
-        "id": "construction-site-operations-supervisor-foundations",
-        "title": "Construction Site Operations & Supervisor Foundations",
-        "price": "INR 55,000",
-        "duration": "30 Days",
-        "maxPrice": "₹55,000"
-      },
-      {
-        "id": "heavy-equipment-fleet-management-operations",
-        "title": "Heavy Equipment Fleet Management Operations",
-        "price": "INR 75,000",
-        "duration": "30 Days",
-        "maxPrice": "₹75,000"
-      },
-      {
-        "id": "construction-quality-control-site-inspection-frameworks",
-        "title": "Construction Quality Control & Site Inspection Frameworks",
-        "price": "INR 50,000",
-        "duration": "30 Days",
-        "maxPrice": "₹50,000"
-      },
-      {
-        "id": "site-layout-land-surveying-tools-levelling-operations",
-        "title": "Site Layout, Land Surveying Tools & Levelling Operations",
-        "price": "INR 48,000",
-        "duration": "20 Days",
-        "maxPrice": "₹48,000"
-      },
-      {
-        "id": "construction-material-storage-waste-reduction-storekeeping",
-        "title": "Construction Material Storage, Waste Reduction & Storekeeping",
-        "price": "INR 26,000",
-        "duration": "20 Days",
-        "maxPrice": "₹26,000"
-      },
-      {
-        "id": "excavation-shoring-deep-foundation-site-coordination",
-        "title": "Excavation, Shoring & Deep Foundation Site Coordination",
-        "price": "INR 50,000",
-        "duration": "20 Days",
-        "maxPrice": "₹50,000"
-      },
-      {
-        "id": "scaffolding-safety-erection-control-high-rise-access-planning",
-        "title": "Scaffolding Safety, Erection Control & High-Rise Access Planning",
-        "price": "INR 20,000",
-        "duration": "10 Days",
-        "maxPrice": "₹20,000"
-      },
-      {
-        "id": "construction-site-water-management-dewatering-systems",
-        "title": "Construction Site Water Management & Dewatering Systems",
-        "price": "INR 30,000",
-        "duration": "20 Days",
-        "maxPrice": "₹30,000"
-      },
-      {
-        "id": "demolition-planning-structural-dismantling-salvage-management",
-        "title": "Demolition Planning, Structural Dismantling & Salvage Management",
-        "price": "INR 45,000",
-        "duration": "20 Days",
-        "maxPrice": "₹45,000"
-      },
-      {
-        "id": "labour-productivity-management-on-site-performance-tracking",
-        "title": "Labour Productivity Management & On-Site Performance Tracking",
-        "price": "INR 35,000",
-        "duration": "10 Days",
-        "maxPrice": "₹35,000"
-      },
-      {
-        "id": "temporary-structures-site-infrastructure-layout-planning",
-        "title": "Temporary Structures & Site Infrastructure Layout Planning",
-        "price": "INR 40,000",
-        "duration": "20 Days",
-        "maxPrice": "₹40,000"
-      },
-      {
-        "id": "construction-site-utilities-temporary-power-water-setup",
-        "title": "Construction Site Utilities & Temporary Power/Water Setup",
-        "price": "INR 38,000",
-        "duration": "20 Days",
-        "maxPrice": "₹38,000"
-      },
-      {
-        "id": "construction-project-management",
-        "title": "Construction Project Management",
-        "price": "INR 32,000",
-        "duration": "30 hours",
-        "maxPrice": "₹32,000"
-      },
-      {
-        "id": "advanced-civil-execution",
-        "title": "Advanced Civil Execution",
-        "price": "INR 36,000",
-        "duration": "50 hours",
-        "maxPrice": "₹36,000"
-      }
-    ]
-  },
-  {
-    "category": "Construction: Design Coordination & BIM",
-    "icon": "FaDraftingCompass",
-    "description": "Modern digital drawings, CAD/Revit foundations, and BIM documentation coordination.",
-    "courses": [
-      {
-        "id": "bim-building-information-modeling-software-coordination",
-        "title": "BIM (Building Information Modeling) Software Coordination",
-        "price": "INR 1,10,000",
-        "duration": "30 Days",
-        "maxPrice": "₹1,10,000"
-      },
-      {
-        "id": "advanced-blueprint-architectural-drawing-interpretation",
-        "title": "Advanced Blueprint & Architectural Drawing Interpretation",
-        "price": "INR 30,000",
-        "duration": "20 Days",
-        "maxPrice": "₹30,000"
-      },
-      {
-        "id": "pre-engineered-building-peb-design-and-assembly-principles",
-        "title": "Pre-Engineered Building (PEB) Design and Assembly Principles",
-        "price": "INR 80,000",
-        "duration": "30 Days",
-        "maxPrice": "₹80,000"
-      },
-      {
-        "id": "structural-drawing-verification-for-site-engineers",
-        "title": "Structural Drawing Verification for Site Engineers",
-        "price": "INR 48,000",
-        "duration": "20 Days",
-        "maxPrice": "₹48,000"
-      },
-      {
-        "id": "mep-mechanical-electrical-plumbing-drawing-coordination",
-        "title": "MEP (Mechanical, Electrical, Plumbing) Drawing Coordination",
-        "price": "INR 65,000",
-        "duration": "30 Days",
-        "maxPrice": "₹65,000"
-      },
-      {
-        "id": "as-built-drawing-documentation-handover-report-drafting",
-        "title": "As-Built Drawing Documentation & Handover Report Drafting",
-        "price": "INR 28,000",
-        "duration": "20 Days",
-        "maxPrice": "₹28,000"
-      },
-      {
-        "id": "construction-standard-operating-procedure-sop-writing",
-        "title": "Construction Standard Operating Procedure (SOP) Writing",
-        "price": "INR 40,000",
-        "duration": "20 Days",
-        "maxPrice": "₹40,000"
-      },
-      {
-        "id": "digital-document-control-daily-progress-report-dpr-systems",
-        "title": "Digital Document Control & Daily Progress Report (DPR) Systems",
-        "price": "INR 18,000",
-        "duration": "10 Days",
-        "maxPrice": "₹18,000"
-      },
-      {
-        "id": "using-excel-for-construction-bar-bending-schedules-bbs",
-        "title": "Using Excel for Construction Bar Bending Schedules (BBS)",
-        "price": "INR 24,000",
-        "duration": "20 Days",
-        "maxPrice": "₹24,000"
-      },
-      {
-        "id": "revit-architecture-foundations-for-project-managers",
-        "title": "Revit Architecture Foundations for Project Managers",
-        "price": "INR 60,000",
-        "duration": "30 Days",
-        "maxPrice": "₹60,000"
-      },
-      {
-        "id": "autocad-basics-for-construction-site-supervisors",
-        "title": "AutoCAD Basics for Construction Site Supervisors",
-        "price": "INR 40,000",
-        "duration": "20 Days",
-        "maxPrice": "₹40,000"
-      }
-    ]
-  },
-  {
-    "category": "Construction: Materials, Finishes & Tech",
-    "icon": "FaTools",
-    "description": "Specialized building materials, structural technology, waterproofing, and modern finishes.",
-    "courses": [
-      {
-        "id": "concrete-technology-modern-formwork-applications",
-        "title": "Concrete Technology & Modern Formwork Applications",
-        "price": "INR 48,000",
-        "duration": "20 Days",
-        "maxPrice": "₹48,000"
-      },
-      {
-        "id": "interior-fit-out-commercial-finishing-project-coordination",
-        "title": "Interior Fit-Out & Commercial Finishing Project Coordination",
-        "price": "INR 70,000",
-        "duration": "30 Days",
-        "maxPrice": "₹70,000"
-      },
-      {
-        "id": "sustainable-building-materials-green-construction-intro",
-        "title": "Sustainable Building Materials & Green Construction Intro",
-        "price": "INR 35,000",
-        "duration": "20 Days",
-        "maxPrice": "₹35,000"
-      },
-      {
-        "id": "residential-property-development-foundations",
-        "title": "Residential Property Development Foundations",
-        "price": "INR 1,20,000",
-        "duration": "30 Days",
-        "maxPrice": "₹1,20,000"
-      },
-      {
-        "id": "waterproofing-technology-materials-selection-application",
-        "title": "Waterproofing Technology: Materials, Selection & Application",
-        "price": "INR 45,000",
-        "duration": "20 Days",
-        "maxPrice": "₹45,000"
-      },
-      {
-        "id": "advanced-flooring-systems-tiling-project-inspection",
-        "title": "Advanced Flooring Systems & Tiling Project Inspection",
-        "price": "INR 30,000",
-        "duration": "20 Days",
-        "maxPrice": "₹30,000"
-      },
-      {
-        "id": "fa-ade-engineering-commercial-glazing-installation-systems",
-        "title": "Façade Engineering & Commercial Glazing Installation Systems",
-        "price": "INR 75,000",
-        "duration": "20 Days",
-        "maxPrice": "₹75,000"
-      },
-      {
-        "id": "precast-concrete-elements-manufacturing-erection-control",
-        "title": "Precast Concrete Elements: Manufacturing & Erection Control",
-        "price": "INR 95,000",
-        "duration": "30 Days",
-        "maxPrice": "₹95,000"
-      },
-      {
-        "id": "drywall-partitioning-acoustic-insulation-project-coordination",
-        "title": "Drywall Partitioning & Acoustic Insulation Project Coordination",
-        "price": "INR 38,000",
-        "duration": "20 Days",
-        "maxPrice": "₹38,000"
-      },
-      {
-        "id": "road-pavement-construction-materials-field-execution",
-        "title": "Road & Pavement Construction Materials & Field Execution",
-        "price": "INR 65,000",
-        "duration": "30 Days",
-        "maxPrice": "₹65,000"
-      },
-      {
-        "id": "building-structural-repair-retrofitting-rehabilitation-basics",
-        "title": "Building Structural Repair, Retrofitting & Rehabilitation Basics",
-        "price": "INR 78,000",
-        "duration": "30 Days",
-        "maxPrice": "₹78,000"
-      },
-      {
-        "id": "landscape-construction-engineering-external-site-works",
-        "title": "Landscape Construction Engineering & External Site Works",
-        "price": "INR 50,000",
-        "duration": "20 Days",
-        "maxPrice": "₹50,000"
-      },
-      {
-        "id": "smart-home-automation-iot-hardware-site-integration",
-        "title": "Smart Home Automation & IoT Hardware Site Integration",
-        "price": "INR 90,000",
-        "duration": "30 Days",
-        "maxPrice": "₹90,000"
-      },
-      {
-        "id": "modular-kitchen-wardrobe-joinery-project-management",
-        "title": "Modular Kitchen & Wardrobe Joinery Project Management",
-        "price": "INR 55,000",
-        "duration": "20 Days",
-        "maxPrice": "₹55,000"
-      },
-      {
-        "id": "energy-management-certification",
-        "title": "Energy Management Certification",
-        "price": "INR 55,000",
-        "duration": "30 hours",
-        "maxPrice": "₹55,000"
-      }
-    ]
-  },
-  {
-    "category": "Corporate Operations & Logistics",
-    "icon": "FaCogs",
-    "description": "Tactical training to streamline corporate operational throughput, logistics, supply chain, and analytics.",
-    "courses": [
-      {
-        "id": "advanced-microsoft-excel-data-dashboarding-for-operations",
-        "title": "Advanced Microsoft Excel & Data Dashboarding for Operations",
-        "price": "INR 20,000",
-        "duration": "20 Days",
-        "maxPrice": "₹20,000"
-      },
-      {
-        "id": "supply-chain-logistics-warehouse-inventory-management",
-        "title": "Supply Chain Logistics & Warehouse Inventory Management",
-        "price": "INR 55,000",
-        "duration": "30 Days",
-        "maxPrice": "₹55,000"
-      },
-      {
-        "id": "vendor-management-strategic-procurement-operations",
-        "title": "Vendor Management & Strategic Procurement Operations",
-        "price": "INR 45,000",
-        "duration": "20 Days",
-        "maxPrice": "₹45,000"
-      },
-      {
-        "id": "agile-frameworks-scrum-basics-for-non-tech-operations",
-        "title": "Agile Frameworks & Scrum Basics for Non-Tech Operations",
-        "price": "INR 35,000",
-        "duration": "20 Days",
-        "maxPrice": "₹35,000"
-      },
-      {
-        "id": "business-process-mapping-workflow-optimization-blueprint",
-        "title": "Business Process Mapping & Workflow Optimization Blueprint",
-        "price": "INR 65,000",
-        "duration": "30 Days",
-        "maxPrice": "₹65,000"
-      },
-      {
-        "id": "lean-six-sigma-foundations-for-operational-excellence",
-        "title": "Lean Six Sigma Foundations for Operational Excellence",
-        "price": "INR 95,000",
-        "duration": "30 Days",
-        "maxPrice": "₹95,000"
-      },
-      {
-        "id": "customer-success-operations-account-retention-strategies",
-        "title": "Customer Success Operations & Account Retention Strategies",
-        "price": "INR 42,000",
-        "duration": "20 Days",
-        "maxPrice": "₹42,000"
-      },
-      {
-        "id": "key-account-management-client-relations-frameworks",
-        "title": "Key Account Management & Client Relations Frameworks",
-        "price": "INR 50,000",
-        "duration": "30 Days",
-        "maxPrice": "₹50,000"
-      },
-      {
-        "id": "project-management-essentials-for-operational-teams",
-        "title": "Project Management Essentials for Operational Teams",
-        "price": "INR 55,000",
-        "duration": "30 Days",
-        "maxPrice": "₹55,000"
-      },
-      {
-        "id": "enterprise-resource-planning-erp-software-navigation-basics",
-        "title": "Enterprise Resource Planning (ERP) Software Navigation Basics",
-        "price": "INR 48,000",
-        "duration": "20 Days",
-        "maxPrice": "₹48,000"
-      },
-      {
-        "id": "data-analytics-for-operations-using-powerbi-and-tableau",
-        "title": "Data Analytics for Operations Using PowerBI and Tableau",
-        "price": "INR 95,000",
-        "duration": "30 Days",
-        "maxPrice": "₹95,000"
-      },
-      {
-        "id": "quality-assurance-qa-and-process-control-frameworks",
-        "title": "Quality Assurance (QA) and Process Control Frameworks",
-        "price": "INR 60,000",
-        "duration": "30 Days",
-        "maxPrice": "₹60,000"
-      },
-      {
-        "id": "change-management-frameworks-for-operational-restructuring",
-        "title": "Change Management Frameworks for Operational Restructuring",
-        "price": "INR 50,000",
-        "duration": "20 Days",
-        "maxPrice": "₹50,000"
-      },
-      {
-        "id": "business-continuity-planning-disaster-recovery-workflows",
-        "title": "Business Continuity Planning & Disaster Recovery Workflows",
-        "price": "INR 70,000",
-        "duration": "30 Days",
-        "maxPrice": "₹70,000"
-      },
-      {
-        "id": "cross-border-trade-logistics-custom-clearance-operations",
-        "title": "Cross-Border Trade Logistics & Custom Clearance Operations",
-        "price": "INR 65,000",
-        "duration": "30 Days",
-        "maxPrice": "₹65,000"
-      },
-      {
-        "id": "corporate-retail-operations-store-management-systems",
-        "title": "Corporate Retail Operations & Store Management Systems",
-        "price": "INR 45,000",
-        "duration": "30 Days",
-        "maxPrice": "₹45,000"
-      },
-      {
-        "id": "b2b-service-operations-management-client-sla-tracking",
-        "title": "B2B Service Operations Management & Client SLA Tracking",
-        "price": "INR 40,000",
-        "duration": "20 Days",
-        "maxPrice": "₹40,000"
-      },
-      {
-        "id": "digital-product-operations-lifecycle-coordination",
-        "title": "Digital Product Operations & Lifecycle Coordination",
-        "price": "INR 80,000",
-        "duration": "30 Days",
-        "maxPrice": "₹80,000"
-      },
-      {
-        "id": "e-commerce-operations-supply-chain-fulfillment-tactics",
-        "title": "E-Commerce Operations & Supply Chain Fulfillment Tactics",
-        "price": "INR 55,000",
-        "duration": "30 Days",
-        "maxPrice": "₹55,000"
-      },
-      {
-        "id": "risk-mitigation-internal-control-audit-for-operations-managers",
-        "title": "Risk Mitigation & Internal Control Audit for Operations Managers",
-        "price": "INR 1,25,000",
-        "duration": "30 Days",
-        "maxPrice": "₹1,25,000"
-      },
-      {
-        "id": "strategic-facility-optimization-resource-budgeting",
-        "title": "Strategic Facility Optimization & Resource Budgeting",
-        "price": "INR 55,000",
-        "duration": "20 Days",
-        "maxPrice": "₹55,000"
-      },
-      {
-        "id": "root-cause-analysis-operational-bottleneck-troubleshooting",
-        "title": "Root-Cause Analysis & Operational Bottleneck Troubleshooting",
-        "price": "INR 32,000",
-        "duration": "20 Days",
-        "maxPrice": "₹32,000"
-      },
-      {
-        "id": "operational-dashboard-design-performance-kpi-mapping",
-        "title": "Operational Dashboard Design & Performance KPI Mapping",
-        "price": "INR 38,000",
-        "duration": "20 Days",
-        "maxPrice": "₹38,000"
-      },
-      {
-        "id": "b2b-client-onboarding-service-delivery-workflows",
-        "title": "B2B Client Onboarding & Service Delivery Workflows",
-        "price": "INR 45,000",
-        "duration": "20 Days",
-        "maxPrice": "₹45,000"
-      },
-      {
-        "id": "fleet-logistics-optimization-last-mile-delivery-planning",
-        "title": "Fleet Logistics Optimization & Last-Mile Delivery Planning",
-        "price": "INR 60,000",
-        "duration": "30 Days",
-        "maxPrice": "₹60,000"
-      },
-      {
-        "id": "corporate-standard-operating-procedure-sop-deployment",
-        "title": "Corporate Standard Operating Procedure (SOP) Deployment",
-        "price": "INR 35,000",
-        "duration": "20 Days",
-        "maxPrice": "₹35,000"
-      },
-      {
-        "id": "incident-management-operational-escalation-engineering",
-        "title": "Incident Management & Operational Escalation Engineering",
-        "price": "INR 30,000",
-        "duration": "10 Days",
-        "maxPrice": "₹30,000"
-      },
-      {
-        "id": "agile-scaling-frameworks-for-cross-departmental-work",
-        "title": "Agile Scaling Frameworks for Cross-Departmental Work",
-        "price": "INR 70,000",
-        "duration": "30 Days",
-        "maxPrice": "₹70,000"
-      },
-      {
-        "id": "third-party-logistics-3pl-vendor-performance-auditing",
-        "title": "Third-Party Logistics (3PL) & Vendor Performance Auditing",
-        "price": "INR 50,000",
-        "duration": "20 Days",
-        "maxPrice": "₹50,000"
-      },
-      {
-        "id": "enterprise-assets-inventory-valuation-methodologies",
-        "title": "Enterprise Assets & Inventory Valuation Methodologies",
-        "price": "INR 48,000",
-        "duration": "20 Days",
-        "maxPrice": "₹48,000"
-      },
-      {
-        "id": "predictive-capacity-planning-workforce-operations",
-        "title": "Predictive Capacity Planning & Workforce Operations",
-        "price": "INR 65,000",
-        "duration": "30 Days",
-        "maxPrice": "₹65,000"
-      },
-      {
-        "id": "green-supply-chain-carbon-neutral-operations-basics",
-        "title": "Green Supply Chain & Carbon-Neutral Operations Basics",
-        "price": "INR 42,000",
-        "duration": "20 Days",
-        "maxPrice": "₹42,000"
-      },
-      {
-        "id": "corporate-relocation-logistics-infrastructure-set-up",
-        "title": "Corporate Relocation Logistics & Infrastructure Set Up",
-        "price": "INR 80,000",
-        "duration": "30 Days",
-        "maxPrice": "₹80,000"
-      },
-      {
-        "id": "digital-workspace-optimization-automation-for-admin-teams",
-        "title": "Digital Workspace Optimization: Automation for Admin Teams",
-        "price": "INR 26,000",
-        "duration": "20 Days",
-        "maxPrice": "₹26,000"
-      },
-      {
-        "id": "crisis-operations-management-business-stabilization",
-        "title": "Crisis Operations Management & Business Stabilization",
-        "price": "INR 95,000",
-        "duration": "30 Days",
-        "maxPrice": "₹95,000"
-      },
-      {
-        "id": "certified-commercial-contracts-manager",
-        "title": "Certified Commercial Contracts Manager",
-        "price": "INR 28,000",
-        "duration": "30 hours",
-        "maxPrice": "₹28,000"
-      },
-      {
-        "id": "contract-and-claims-management",
-        "title": "Contract and Claims Management",
-        "price": "INR 30,000",
-        "duration": "25 hours",
-        "maxPrice": "₹30,000"
-      },
-      {
-        "id": "certificate-in-business-management",
-        "title": "Certificate in Business Management",
-        "price": "INR 52,000",
-        "duration": "45 hours",
-        "maxPrice": "₹52,000"
-      },
-      {
-        "id": "certificate-in-project-coordination",
-        "title": "Certificate in Project Coordination",
-        "price": "INR 28,000",
-        "duration": "30 hours",
-        "maxPrice": "₹28,000"
-      },
-      {
-        "id": "certificate-in-office-administration",
-        "title": "Certificate in Office Administration",
-        "price": "INR 25,000",
-        "duration": "40 hours",
-        "maxPrice": "₹25,000"
-      },
-      {
-        "id": "certificate-in-business-operations",
-        "title": "Certificate in Business Operations",
-        "price": "INR 48,000",
-        "duration": "30 hours",
-        "maxPrice": "₹48,000"
-      },
-      {
-        "id": "advanced-ms-excel-certification",
-        "title": "Advanced MS Excel Certification",
-        "price": "INR 60,000",
-        "duration": "30 hours",
-        "maxPrice": "₹60,000"
-      },
-      {
-        "id": "office-productivity-certification",
-        "title": "Office Productivity Certification",
-        "price": "INR 28,000",
-        "duration": "50 hours",
-        "maxPrice": "₹28,000"
-      }
-    ]
-  },
-  {
-    "category": "Professional Skills & Leadership",
-    "icon": "FaUserGraduate",
-    "description": "Executive leadership, personal branding, soft skills, and management certifications.",
-    "courses": [
-      {
-        "id": "projects-in-controlled-environments",
-        "title": "Projects IN Controlled Environments",
-        "price": "INR 45,000",
-        "duration": "30 hours",
-        "maxPrice": "₹45,000"
-      },
       {
         "id": "self-confidence-building-training",
         "title": "Self-Confidence Building Training",
         "price": "INR 25,000",
         "duration": "40 hours",
-        "maxPrice": "₹25,000"
-      },
-      {
-        "id": "body-language-expert-training",
-        "title": "Body Language Expert Training",
-        "price": "INR 48,000",
-        "duration": "25 hours",
-        "maxPrice": "₹48,000"
-      },
-      {
-        "id": "relationship-coaching-training",
-        "title": "Relationship Coaching Training",
-        "price": "INR 24,000",
-        "duration": "40 hours",
-        "maxPrice": "₹24,000"
+        "maxPrice": "₹25,000",
+        "image": "/Course images/Self%20confident.webp"
       },
       {
         "id": "resilience-coach-training",
         "title": "Resilience Coach Training",
         "price": "INR 22,000",
-        "duration": "50 hours",
-        "maxPrice": "₹22,000"
-      },
-      {
-        "id": "personal-branding-strategist-training",
-        "title": "Personal Branding Strategist Training",
-        "price": "INR 65,000",
         "duration": "30 hours",
-        "maxPrice": "₹65,000"
-      },
-      {
-        "id": "decision-making-mastery-training",
-        "title": "Decision Making Mastery Training",
-        "price": "INR 25,000",
-        "duration": "10 hours",
-        "maxPrice": "₹25,000"
+        "maxPrice": "₹22,000",
+        "image": "/Course images/Resilience%20Coach%20Training%201.png"
       },
       {
         "id": "motivational-speaker-training",
         "title": "Motivational Speaker Training",
         "price": "INR 42,000",
         "duration": "10 hours",
-        "maxPrice": "₹42,000"
+        "maxPrice": "₹42,000",
+        "image": "/Course images/Motivational%20Speaker%20Training%201.jpg"
+      },
+      {
+        "id": "personal-branding-strategist-training",
+        "title": "Personal Branding Strategist Training",
+        "price": "INR 65,000",
+        "duration": "30 hours",
+        "maxPrice": "₹65,000",
+        "image": "/Course images/Personal%20Branding%20Strategist%20Training%201.png"
       },
       {
         "id": "mindset-mastery-training",
         "title": "Mindset Mastery Training",
         "price": "INR 20,000",
         "duration": "40 hours",
-        "maxPrice": "₹20,000"
+        "maxPrice": "₹20,000",
+        "image": "/Course images/Mindset%20Mastery%20Training%20%202.webp"
+      },
+      {
+        "id": "relationship-coaching-training",
+        "title": "Relationship Coaching Training",
+        "price": "INR 24,000",
+        "duration": "40 hours",
+        "maxPrice": "₹24,000",
+        "image": "/Course images/Relationship%20Coaching%20Training%20%201.webp"
+      },
+      {
+        "id": "decision-making-mastery-training",
+        "title": "Decision Making Mastery Training",
+        "price": "INR 25,000",
+        "duration": "10 hours",
+        "maxPrice": "₹25,000",
+        "image": "/Course images/Decision%20Making%20Mastery%20Training%202.webp"
       },
       {
         "id": "adaptive-leadership-training",
         "title": "Adaptive Leadership Training",
         "price": "INR 26,000",
         "duration": "40 hours",
-        "maxPrice": "₹26,000"
+        "maxPrice": "₹26,000",
+        "image": "/Course images/Adaptive%20Leadership%20Training%201.webp"
       },
       {
-        "id": "confidence-and-charisma-training",
-        "title": "Confidence and Charisma Training",
+        "id": "ai-productivity-power-up",
+        "title": "AI Productivity Power-Up",
         "price": "INR 62,500",
-        "duration": "40 hours",
-        "maxPrice": "₹62,500"
+        "duration": "10 hours",
+        "maxPrice": "₹62,500",
+        "image": "/Course images/AI%20Productivity%20Power-Up%202.webp"
       },
+      {
+        "id": "the-everyday-ai-toolkit",
+        "title": "The Everyday AI Toolkit",
+        "price": "INR 35,000",
+        "duration": "30 hours",
+        "maxPrice": "₹35,000",
+        "image": "/Course images/The%20Everyday%20AI%20Toolkit%201.webp"
+      }
+    ]
+  },
+  {
+    "category": "AI & Modern Workflows",
+    "courses": [
+      {
+        "id": "generative-ai-prompt-engineering-for-enterprise-workflows",
+        "title": "Generative AI Prompt Engineering for Enterprise Workflows",
+        "price": "INR 45,000",
+        "duration": "20 Days",
+        "maxPrice": "₹45,000",
+        "image": "/Course images/Generative%20AI%20Prompt%20Engineering%20for%20Enterprise%20Workflows%202.png"
+      },
+      {
+        "id": "ai-powered-automation-for-small-business-operations",
+        "title": "AI-Powered Automation for Small Business Operations",
+        "price": "INR 60,000",
+        "duration": "30 Days",
+        "maxPrice": "₹60,000",
+        "image": "/Course images/AI-Powered%20Automation%20for%20Small%20Business%20Operations%202.webp"
+      },
+      {
+        "id": "ai-driven-copywriting-marketing-content-generation",
+        "title": "AI-Driven Copywriting & Marketing Content Generation",
+        "price": "INR 25,000",
+        "duration": "10 Days",
+        "maxPrice": "₹25,000",
+        "image": "/Course images/AI-Driven%20Copywriting%20&%20Marketing%20Content%20Generation%202.png"
+      },
+      {
+        "id": "using-ai-tools-for-market-research-data-synthesis",
+        "title": "Using AI Tools for Market Research & Data Synthesis",
+        "price": "INR 35,000",
+        "duration": "20 Days",
+        "maxPrice": "₹35,000",
+        "image": "/Course images/Using%20AI%20Tools%20for%20Market%20Research%20&%20Data%20Synthesis%20%201.webp"
+      },
+      {
+        "id": "ai-enhanced-video-editing-creative-media-production",
+        "title": "AI-Enhanced Video Editing & Creative Media Production",
+        "price": "INR 40,000",
+        "duration": "20 Days",
+        "maxPrice": "₹40,000",
+        "image": "/Course images/AI-Enhanced%20Video%20Editing%20&%20Creative%20Media%20Production%202.png"
+      },
+      {
+        "id": "no-code-ai-agent-custom-chatbot-architecture",
+        "title": "No-Code AI Agent & Custom Chatbot Architecture",
+        "price": "INR 55,000",
+        "duration": "30 Days",
+        "maxPrice": "₹55,000",
+        "image": "/Course images/No-Code%20AI%20Agent%20&%20Custom%20Chatbot%20Architecture%201.png"
+      },
+      {
+        "id": "ai-productivity-hacks-for-microsoft-office-google-workspace",
+        "title": "AI Productivity Hacks for Microsoft Office & Google Workspace",
+        "price": "INR 15,000",
+        "duration": "10 Days",
+        "maxPrice": "₹15,000",
+        "image": "/Course images/AI%20Productivity%20Hacks%20for%20Microsoft%20Office%20&%20Google%20Workspace%20%202.webp"
+      },
+      {
+        "id": "using-midjourney-dall-e-for-commercial-graphic-design",
+        "title": "Using Midjourney & DALL-E for Commercial Graphic Design",
+        "price": "INR 28,000",
+        "duration": "20 Days",
+        "maxPrice": "₹28,000",
+        "image": "/Course images/Using%20Midjourney%20&%20DALL-E%20for%20Commercial%20Graphic%20Design%201.webp"
+      },
+      {
+        "id": "ai-for-human-resource-operations-talent-sourcing",
+        "title": "AI for Human Resource Operations & Talent Sourcing",
+        "price": "INR 38,000",
+        "duration": "20 Days",
+        "maxPrice": "₹38,000",
+        "image": "/Course images/AI%20for%20Human%20Resource%20Operations%20&%20Talent%20Sourcing%202.webp"
+      },
+      {
+        "id": "financial-analysis-budgeting-using-ai-assistance",
+        "title": "Financial Analysis & Budgeting Using AI Assistance",
+        "price": "INR 50,000",
+        "duration": "20 Days",
+        "maxPrice": "₹50,000",
+        "image": "/Course images/Financial%20Analysis%20&%20Budgeting%20Using%20AI%20Assistance%201.jpg"
+      },
+      {
+        "id": "ai-powered-sales-scraping-cold-email-automation",
+        "title": "AI-Powered Sales Scraping & Cold Email Automation",
+        "price": "INR 30,000",
+        "duration": "10 Days",
+        "maxPrice": "₹30,000",
+        "image": "/Course images/AI-Powered%20Sales%20Scraping%20&%20Cold%20Email%20Automation%20%202.webp"
+      },
+      {
+        "id": "using-ai-for-supply-chain-optimization-inventory-planning",
+        "title": "Using AI for Supply Chain Optimization & Inventory Planning",
+        "price": "INR 65,000",
+        "duration": "30 Days",
+        "maxPrice": "₹65,000",
+        "image": "/Course images/Using%20AI%20for%20Supply%20Chain%20Optimization%20&%20Inventory%20Planning%201.webp"
+      },
+      {
+        "id": "ai-coding-assistants-github-copilot-for-rapid-development",
+        "title": "AI Coding Assistants (GitHub Copilot) for Rapid Development",
+        "price": "INR 45,000",
+        "duration": "20 Days",
+        "maxPrice": "₹45,000",
+        "image": "/Course images/AI%20Coding%20Assistants%20(GitHub%20Copilot)%20for%20Rapid%20Development%20%202.webp"
+      },
+      {
+        "id": "customer-support-automation-using-ai-helpdesk-tools",
+        "title": "Customer Support Automation Using AI Helpdesk Tools",
+        "price": "INR 42,000",
+        "duration": "30 Days",
+        "maxPrice": "₹42,000",
+        "image": "/Course images/Customer%20Support%20Automation%20Using%20AI%20Helpdesk%20Tools%202.webp"
+      },
+      {
+        "id": "ai-prompt-engineering-for-legal-compliance-documentation",
+        "title": "AI Prompt Engineering for Legal & Compliance Documentation",
+        "price": "INR 70,000",
+        "duration": "30 Days",
+        "maxPrice": "₹70,000",
+        "image": "/Course images/AI%20Prompt%20Engineering%20for%20Legal%20&%20Compliance%20Documentation%201.webp"
+      }
+    ]
+  },
+  {
+    "category": "Construction: Project Management & Billing",
+    "courses": [
+      {
+        "id": "construction-project-scheduling-basic-estimation",
+        "title": "Construction Project Scheduling & Basic Estimation",
+        "price": "INR 50,000",
+        "duration": "30 Days",
+        "maxPrice": "₹50,000",
+        "image": "/Course images/Construction%20Project%20Scheduling%20&%20Basic%20Estimation%202.jpg"
+      },
+      {
+        "id": "construction-cost-estimation-quantity-surveying-basics",
+        "title": "Construction Cost Estimation & Quantity Surveying Basics",
+        "price": "INR 60,000",
+        "duration": "30 Days",
+        "maxPrice": "₹60,000",
+        "image": "/Course images/Construction%20Cost%20Estimation%20&%20Quantity%20Surveying%20Basics%202.webp"
+      },
+      {
+        "id": "contract-administration-procurement-in-construction",
+        "title": "Contract Administration & Procurement in Construction",
+        "price": "INR 45,000",
+        "duration": "20 Days",
+        "maxPrice": "₹45,000",
+        "image": "/Course images/Contract%20Administration%20&%20Procurement%20in%20Construction%202.webp"
+      },
+      {
+        "id": "contract-and-claims-management",
+        "title": "Contract and Claims Management",
+        "price": "INR 30,000",
+        "duration": "20 Days",
+        "maxPrice": "₹30,000",
+        "image": "/Course images/Contract%20and%20Claims%20Management.webp"
+      },
+      {
+        "id": "construction-bill-checking-contractor-invoice-verification",
+        "title": "Construction Bill Checking & Contractor Invoice Verification",
+        "price": "INR 35,000",
+        "duration": "20 Days",
+        "maxPrice": "₹35,000",
+        "image": "/Course images/Construction%20Bill%20Checking%20&%20Contractor%20Invoice%20Verification%202.webp"
+      },
+      {
+        "id": "rate-analysis-construction-material-price-forecasting",
+        "title": "Rate Analysis & Construction Material Price Forecasting",
+        "price": "INR 30,000",
+        "duration": "10 Days",
+        "maxPrice": "₹30,000",
+        "image": "/Course images/Rate%20Analysis%20&%20Construction%20Material%20Price%20Forecasting%201.webp"
+      },
+      {
+        "id": "construction-risk-assessment-hazard-mitigation-strategies",
+        "title": "Construction Risk Assessment & Hazard Mitigation Strategies",
+        "price": "INR 38,000",
+        "duration": "20 Days",
+        "maxPrice": "₹38,000",
+        "image": "/Course images/Construction%20Risk%20Assessment%20&%20Hazard%20Mitigation%20Strategies%202.webp"
+      },
+      {
+        "id": "tendering-bidding-commercial-bid-evaluation-frameworks",
+        "title": "Tendering, Bidding & Commercial Bid Evaluation Frameworks",
+        "price": "INR 55,000",
+        "duration": "20 Days",
+        "maxPrice": "₹55,000",
+        "image": "/Course images/Tendering,%20Bidding%20&%20Commercial%20Bid%20Evaluation%20Frameworks%201.webp"
+      },
+      {
+        "id": "real-estate-project-cost-control-budget-management",
+        "title": "Real Estate Project Cost Control & Budget Management",
+        "price": "INR 70,000",
+        "duration": "30 Days",
+        "maxPrice": "₹70,000",
+        "image": "/Course images/Real%20Estate%20Project%20Cost%20Control%20&%20Budget%20Management%202.webp"
+      },
+      {
+        "id": "construction-claim-management-dispute-resolution-prep",
+        "title": "Construction Claim Management & Dispute Resolution Prep",
+        "price": "INR 80,000",
+        "duration": "30 Days",
+        "maxPrice": "₹80,000",
+        "image": "/Course images/Construction%20Claim%20Management%20&%20Dispute%20Resolution%20Prep%202.webp"
+      },
+      {
+        "id": "agile-frameworks-scrum-for-construction-management",
+        "title": "Agile Frameworks & Scrum for Construction Management",
+        "price": "INR 45,000",
+        "duration": "20 Days",
+        "maxPrice": "₹45,000",
+        "image": "/Course images/Agile%20Frameworks%20&%20Scrum%20for%20Construction%20Management%202.jpg"
+      },
+      {
+        "id": "subcontractor-management-site-logistics-mastery",
+        "title": "Subcontractor Management & Site Logistics Mastery",
+        "price": "INR 45,000",
+        "duration": "20 Days",
+        "maxPrice": "₹45,000",
+        "image": "/Course images/Subcontractor%20Management%20&%20Site%20Logistics%20Mastery%201.jpeg"
+      },
+      {
+        "id": "construction-micro-scheduling-daily-work-progress-tracking",
+        "title": "Construction Micro-Scheduling & Daily Work Progress Tracking",
+        "price": "INR 25,000",
+        "duration": "10 Days",
+        "maxPrice": "₹25,000",
+        "image": "/Course images/Construction%20Micro-Scheduling%20&%20Daily%20Work%20Progress%20Tracking%202.webp"
+      },
+      {
+        "id": "cash-flow-management-capital-allocation-for-builders",
+        "title": "Cash Flow Management & Capital Allocation for Builders",
+        "price": "INR 65,000",
+        "duration": "20 Days",
+        "maxPrice": "₹65,000",
+        "image": "/Course images/Cash%20Flow%20Management%20&%20Capital%20Allocation%20for%20Builders%202.webp"
+      }
+    ]
+  },
+  {
+    "category": "Construction: Site Operations & Safety",
+    "courses": [
+      {
+        "id": "construction-site-operations-supervisor-foundations",
+        "title": "Construction Site Operations & Supervisor Foundations",
+        "price": "INR 55,000",
+        "duration": "30 Days",
+        "maxPrice": "₹55,000",
+        "image": "/Course images/Construction%20Site%20Operations%20&%20Supervisor%20Foundations%202.webp"
+      },
+      {
+        "id": "heavy-equipment-fleet-management-operations",
+        "title": "Heavy Equipment Fleet Management Operations",
+        "price": "INR 75,000",
+        "duration": "30 Days",
+        "maxPrice": "₹75,000",
+        "image": "/Course images/Heavy%20Equipment%20Fleet%20Management%20Operations%202.png"
+      },
+      {
+        "id": "construction-quality-control-site-inspection-frameworks",
+        "title": "Construction Quality Control & Site Inspection Frameworks",
+        "price": "INR 50,000",
+        "duration": "30 Days",
+        "maxPrice": "₹50,000",
+        "image": "/Course images/Construction%20Quality%20Control%20&%20Site%20Inspection%20Frameworks%202.png"
+      },
+      {
+        "id": "site-layout-land-surveying-tools-levelling-operations",
+        "title": "Site Layout, Land Surveying Tools & Levelling Operations",
+        "price": "INR 48,000",
+        "duration": "20 Days",
+        "maxPrice": "₹48,000",
+        "image": "/Course images/Site%20Layout,%20Land%20Surveying%20Tools%20&%20Levelling%20Operations%20%202.jpg"
+      },
+      {
+        "id": "construction-material-storage-waste-reduction-storekeeping",
+        "title": "Construction Material Storage, Waste Reduction & Storekeeping",
+        "price": "INR 26,000",
+        "duration": "20 Days",
+        "maxPrice": "₹26,000",
+        "image": "/Course images/Construction%20Material%20Storage,%20Waste%20Reduction%20&%20Storekeeping%202.png"
+      },
+      {
+        "id": "excavation-shoring-deep-foundation-site-coordination",
+        "title": "Excavation, Shoring & Deep Foundation Site Coordination",
+        "price": "INR 50,000",
+        "duration": "20 Days",
+        "maxPrice": "₹50,000",
+        "image": "/Course images/Excavation,%20Shoring%20&%20Deep%20Foundation%20Site%20Coordination%20%202.webp"
+      },
+      {
+        "id": "scaffolding-safety-erection-control-high-rise-access-planning",
+        "title": "Scaffolding Safety, Erection Control & High-Rise Access Planning",
+        "price": "INR 20,000",
+        "duration": "10 Days",
+        "maxPrice": "₹20,000",
+        "image": "/Course images/Scaffolding%20Safety,%20Erection%20Control%20&%20High-Rise%20Access%20Planning%20%201.webp"
+      },
+      {
+        "id": "construction-site-water-management-dewatering-systems",
+        "title": "Construction Site Water Management & Dewatering Systems",
+        "price": "INR 30,000",
+        "duration": "20 Days",
+        "maxPrice": "₹30,000",
+        "image": "/Course images/Construction%20Site%20Water%20Management%20&%20Dewatering%20Systems%201.jpg"
+      },
+      {
+        "id": "demolition-planning-structural-dismantling-salvage-management",
+        "title": "Demolition Planning, Structural Dismantling & Salvage Management",
+        "price": "INR 45,000",
+        "duration": "20 Days",
+        "maxPrice": "₹45,000",
+        "image": "/Course images/Demolition%20Planning,%20Structural%20Dismantling%20&%20Salvage%20Management%202.jpeg"
+      },
+      {
+        "id": "labour-productivity-management-on-site-performance-tracking",
+        "title": "Labour Productivity Management & On-Site Performance Tracking",
+        "price": "INR 35,000",
+        "duration": "10 Days",
+        "maxPrice": "₹35,000",
+        "image": "/Course images/Labour%20Productivity%20Management%20&%20On-Site%20Performance%20Tracking%201.png"
+      },
+      {
+        "id": "temporary-structures-site-infrastructure-layout-planning",
+        "title": "Temporary Structures & Site Infrastructure Layout Planning",
+        "price": "INR 40,000",
+        "duration": "20 Days",
+        "maxPrice": "₹40,000",
+        "image": "/Course images/Temporary%20Structures%20&%20Site%20Infrastructure%20Layout%20Planning%201.jpg"
+      },
+      {
+        "id": "construction-site-utilities-temporary-power-water-setup",
+        "title": "Construction Site Utilities & Temporary Power/Water Setup",
+        "price": "INR 38,000",
+        "duration": "20 Days",
+        "maxPrice": "₹38,000",
+        "image": "/Course images/Construction%20Site%20Utilities%20&%20Temporary%20Poweror%20Water%20Setup%202.jpg"
+      }
+    ]
+  },
+  {
+    "category": "Construction: Design Coordination & BIM",
+    "courses": [
+      {
+        "id": "bim-building-information-modeling-software-coordination",
+        "title": "BIM (Building Information Modeling) Software Coordination",
+        "price": "INR 1,10,000",
+        "duration": "30 Days",
+        "maxPrice": "₹1,10,000",
+        "image": "/Course images/BIM%20(Building%20Information%20Modeling)%20Software%20Coordination%202.webp"
+      },
+      {
+        "id": "advanced-blueprint-architectural-drawing-interpretation",
+        "title": "Advanced Blueprint & Architectural Drawing Interpretation",
+        "price": "INR 30,000",
+        "duration": "20 Days",
+        "maxPrice": "₹30,000",
+        "image": "/Course images/Advanced%20Blueprint%20&%20Architectural%20Drawing%20Interpretation%202.jpg"
+      },
+      {
+        "id": "pre-engineered-building-peb-design-and-assembly-principles",
+        "title": "Pre-Engineered Building (PEB) Design and Assembly Principles",
+        "price": "INR 80,000",
+        "duration": "30 Days",
+        "maxPrice": "₹80,000",
+        "image": "/Course images/Pre-Engineered%20Building%20(PEB)%20Design%20and%20Assembly%20Principles%201.webp"
+      },
+      {
+        "id": "structural-drawing-verification-for-site-engineers",
+        "title": "Structural Drawing Verification for Site Engineers",
+        "price": "INR 48,000",
+        "duration": "20 Days",
+        "maxPrice": "₹48,000",
+        "image": "/Course images/Structural%20Drawing%20Verification%20for%20Site%20Engineers%201.png"
+      },
+      {
+        "id": "mep-mechanical-electrical-plumbing-drawing-coordination",
+        "title": "MEP (Mechanical, Electrical, Plumbing) Drawing Coordination",
+        "price": "INR 65,000",
+        "duration": "30 Days",
+        "maxPrice": "₹65,000",
+        "image": "/Course images/MEP%20(Mechanical,%20Electrical,%20Plumbing)%20Drawing%20Coordination%201.webp"
+      },
+      {
+        "id": "as-built-drawing-documentation-handover-report-drafting",
+        "title": "As-Built Drawing Documentation & Handover Report Drafting",
+        "price": "INR 28,000",
+        "duration": "20 Days",
+        "maxPrice": "₹28,000",
+        "image": "/Course images/As-Built%20Drawing%20Documentation%20&%20Handover%20Report%20Drafting%202.jpg"
+      },
+      {
+        "id": "construction-standard-operating-procedure-sop-writing",
+        "title": "Construction Standard Operating Procedure (SOP) Writing",
+        "price": "INR 40,000",
+        "duration": "20 Days",
+        "maxPrice": "₹40,000",
+        "image": "/Course images/Construction%20Standard%20Operating%20Procedure%20(SOP)%20Writing%202.png"
+      },
+      {
+        "id": "digital-document-control-daily-progress-report-dpr-systems",
+        "title": "Digital Document Control & Daily Progress Report (DPR) Systems",
+        "price": "INR 18,000",
+        "duration": "10 Days",
+        "maxPrice": "₹18,000",
+        "image": "/Course images/Digital%20Document%20Control%20&%20Daily%20Progress%20Report%202.webp"
+      },
+      {
+        "id": "using-excel-for-construction-bar-bending-schedules-bbs",
+        "title": "Using Excel for Construction Bar Bending Schedules (BBS)",
+        "price": "INR 24,000",
+        "duration": "20 Days",
+        "maxPrice": "₹24,000",
+        "image": "/Course images/Using%20Excel%20for%20Construction%20Bar%20Bending%20Schedules%20(BBS)%201.webp"
+      },
+      {
+        "id": "revit-architecture-foundations-for-project-managers",
+        "title": "Revit Architecture Foundations for Project Managers",
+        "price": "INR 60,000",
+        "duration": "30 Days",
+        "maxPrice": "₹60,000",
+        "image": "/Course images/Revit%20Architecture%20Foundations%20for%20Project%20Managers%201.avif"
+      },
+      {
+        "id": "autocad-basics-for-construction-site-supervisors",
+        "title": "AutoCAD Basics for Construction Site Supervisors",
+        "price": "INR 40,000",
+        "duration": "20 Days",
+        "maxPrice": "₹40,000",
+        "image": "/Course images/AutoCAD%20Basics%20for%20Construction%20Site%20Supervisors%20%202.webp"
+      }
+    ]
+  },
+  {
+    "category": "Construction: Materials, Finishes & Tech",
+    "courses": [
+      {
+        "id": "concrete-technology-modern-formwork-applications",
+        "title": "Concrete Technology & Modern Formwork Applications",
+        "price": "INR 48,000",
+        "duration": "20 Days",
+        "maxPrice": "₹48,000",
+        "image": "/Course images/Concrete%20Technology%20&%20Modern%20Formwork%20Applications%20%202.webp"
+      },
+      {
+        "id": "interior-fit-out-commercial-finishing-project-coordination",
+        "title": "Interior Fit-Out & Commercial Finishing Project Coordination",
+        "price": "INR 70,000",
+        "duration": "30 Days",
+        "maxPrice": "₹70,000",
+        "image": "/Course images/Interior%20Fit-Out%20&%20Commercial%20Finishing%20Project%20Coordination%202.png"
+      },
+      {
+        "id": "sustainable-building-materials-green-construction-intro",
+        "title": "Sustainable Building Materials & Green Construction Intro",
+        "price": "INR 35,000",
+        "duration": "20 Days",
+        "maxPrice": "₹35,000",
+        "image": "/Course images/Sustainable%20Building%20Materials%20&%20Green%20Construction%20Intro%201.webp"
+      },
+      {
+        "id": "residential-property-development-foundations",
+        "title": "Residential Property Development Foundations",
+        "price": "INR 1,20,000",
+        "duration": "30 Days",
+        "maxPrice": "₹1,20,000",
+        "image": "/Course images/Residential%20Property%20Development%20Foundations%201.webp"
+      },
+      {
+        "id": "waterproofing-technology-materials-selection-application",
+        "title": "Waterproofing Technology: Materials, Selection & Application",
+        "price": "INR 45,000",
+        "duration": "20 Days",
+        "maxPrice": "₹45,000",
+        "image": "/Course images/Waterproofing%20Technology%20Materials,%20Selection%20&%20Application%201.jpg"
+      },
+      {
+        "id": "advanced-flooring-systems-tiling-project-inspection",
+        "title": "Advanced Flooring Systems & Tiling Project Inspection",
+        "price": "INR 30,000",
+        "duration": "20 Days",
+        "maxPrice": "₹30,000",
+        "image": "/Course images/Advanced%20Flooring%20Systems%20&%20Tiling%20Project%20Inspection%202.webp"
+      },
+      {
+        "id": "fa-ade-engineering-commercial-glazing-installation-systems",
+        "title": "Façade Engineering & Commercial Glazing Installation Systems",
+        "price": "INR 75,000",
+        "duration": "20 Days",
+        "maxPrice": "₹75,000",
+        "image": "/Course images/Fa%C3%A7ade%20Engineering%20&%20Commercial%20Glazing%20Installation%20Systems%20%202.webp"
+      },
+      {
+        "id": "precast-concrete-elements-manufacturing-erection-control",
+        "title": "Precast Concrete Elements: Manufacturing & Erection Control",
+        "price": "INR 95,000",
+        "duration": "30 Days",
+        "maxPrice": "₹95,000",
+        "image": "/Course images/Precast%20Concrete%20Elements%20Manufacturing%20&%20Erection%20Control%201.webp"
+      },
+      {
+        "id": "drywall-partitioning-acoustic-insulation-project-coordination",
+        "title": "Drywall Partitioning & Acoustic Insulation Project Coordination",
+        "price": "INR 38,000",
+        "duration": "20 Days",
+        "maxPrice": "₹38,000",
+        "image": "/Course images/Drywall%20Partitioning%20&%20Acoustic%20Insulation%20Project%20Coordination%202.webp"
+      },
+      {
+        "id": "road-pavement-construction-materials-field-execution",
+        "title": "Road & Pavement Construction Materials & Field Execution",
+        "price": "INR 65,000",
+        "duration": "30 Days",
+        "maxPrice": "₹65,000",
+        "image": "/Course images/Road%20&%20Pavement%20Construction%20Materials%20&%20Field%20Execution%201.webp"
+      },
+      {
+        "id": "building-structural-repair-retrofitting-rehabilitation-basics",
+        "title": "Building Structural Repair, Retrofitting & Rehabilitation Basics",
+        "price": "INR 78,000",
+        "duration": "30 Days",
+        "maxPrice": "₹78,000",
+        "image": "/Course images/Building%20Structural%20Repair,%20Retrofitting%20&%20Rehabilitation%20Basics%20%202.webp"
+      },
+      {
+        "id": "landscape-construction-engineering-external-site-works",
+        "title": "Landscape Construction Engineering & External Site Works",
+        "price": "INR 50,000",
+        "duration": "20 Days",
+        "maxPrice": "₹50,000",
+        "image": "/Course images/Landscape%20Construction%20Engineering%20&%20External%20Site%20Works%201.webp"
+      },
+      {
+        "id": "smart-home-automation-iot-hardware-site-integration",
+        "title": "Smart Home Automation & IoT Hardware Site Integration",
+        "price": "INR 90,000",
+        "duration": "30 Days",
+        "maxPrice": "₹90,000",
+        "image": "/Course images/Smart%20Home%20Automation%20&%20IoT%20Hardware%20Site%20Integration%201.png"
+      },
+      {
+        "id": "modular-kitchen-wardrobe-joinery-project-management",
+        "title": "Modular Kitchen & Wardrobe Joinery Project Management",
+        "price": "INR 55,000",
+        "duration": "20 Days",
+        "maxPrice": "₹55,000",
+        "image": "/Course images/Modular%20Kitchen%20&%20Wardrobe%20Joinery%20Project%20Management%201.webp"
+      }
+    ]
+  },
+  {
+    "category": "Corporate Operations & Logistics",
+    "courses": [
+      {
+        "id": "advanced-microsoft-excel-data-dashboarding-for-operations",
+        "title": "Advanced Microsoft Excel & Data Dashboarding for Operations",
+        "price": "INR 20,000",
+        "duration": "20 Days",
+        "maxPrice": "₹20,000",
+        "image": "/Course images/Advanced%20Microsoft%20Excel%20&%20Data%20Dashboarding%20for%20Operations.png"
+      },
+      {
+        "id": "supply-chain-logistics-warehouse-inventory-management",
+        "title": "Supply Chain Logistics & Warehouse Inventory Management",
+        "price": "INR 55,000",
+        "duration": "30 Days",
+        "maxPrice": "₹55,000",
+        "image": "/Course images/Supply%20Chain%20Logistics%20&%20Warehouse%20Inventory%20Management%20%202.webp"
+      },
+      {
+        "id": "vendor-management-strategic-procurement-operations",
+        "title": "Vendor Management & Strategic Procurement Operations",
+        "price": "INR 45,000",
+        "duration": "20 Days",
+        "maxPrice": "₹45,000",
+        "image": "/Course images/Vendor%20Management%20&%20Strategic%20Procurement%20Operations%201.jpg"
+      },
+      {
+        "id": "agile-frameworks-scrum-basics-for-non-tech-operations",
+        "title": "Agile Frameworks & Scrum Basics for Non-Tech Operations",
+        "price": "INR 35,000",
+        "duration": "20 Days",
+        "maxPrice": "₹35,000",
+        "image": "/Course images/Agile%20Frameworks%20&%20Scrum%20Basics%20for%20Non-Tech%20Operations%202.webp"
+      },
+      {
+        "id": "business-process-mapping-workflow-optimization-blueprint",
+        "title": "Business Process Mapping & Workflow Optimization Blueprint",
+        "price": "INR 65,000",
+        "duration": "30 Days",
+        "maxPrice": "₹65,000",
+        "image": "/Course images/Business%20Process%20Mapping%20&%20Workflow%20Optimization%20Blueprint%202.webp"
+      },
+      {
+        "id": "lean-six-sigma-foundations-for-operational-excellence",
+        "title": "Lean Six Sigma Foundations for Operational Excellence",
+        "price": "INR 95,000",
+        "duration": "30 Days",
+        "maxPrice": "₹95,000",
+        "image": "/Course images/Lean%20Six%20Sigma%20Foundations%20for%20Operational%20Excellence%201.jpg"
+      },
+      {
+        "id": "customer-success-operations-account-retention-strategies",
+        "title": "Customer Success Operations & Account Retention Strategies",
+        "price": "INR 42,000",
+        "duration": "20 Days",
+        "maxPrice": "₹42,000",
+        "image": "/Course images/Customer%20Success%20Operations%20&%20Account%20Retention%20Strategies%20%202.jpg"
+      },
+      {
+        "id": "key-account-management-client-relations-frameworks",
+        "title": "Key Account Management & Client Relations Frameworks",
+        "price": "INR 50,000",
+        "duration": "30 Days",
+        "maxPrice": "₹50,000",
+        "image": "/Course images/Key%20Account%20Management%20&%20Client%20Relations%20Frameworks%201.webp"
+      },
+      {
+        "id": "project-management-essentials-for-operational-teams",
+        "title": "Project Management Essentials for Operational Teams",
+        "price": "INR 55,000",
+        "duration": "30 Days",
+        "maxPrice": "₹55,000",
+        "image": "/Course images/Project%20Management%20Essentials%20for%20Operational%20Teams%20%201.webp"
+      },
+      {
+        "id": "enterprise-resource-planning-erp-software-navigation-basics",
+        "title": "Enterprise Resource Planning (ERP) Software Navigation Basics",
+        "price": "INR 48,000",
+        "duration": "20 Days",
+        "maxPrice": "₹48,000",
+        "image": "/Course images/Enterprise%20Resource%20Planning%20(ERP)%20Software%20Navigation%20Basics%202.jpg"
+      },
+      {
+        "id": "data-analytics-for-operations-using-powerbi-and-tableau",
+        "title": "Data Analytics for Operations Using PowerBI and Tableau",
+        "price": "INR 95,000",
+        "duration": "30 Days",
+        "maxPrice": "₹95,000",
+        "image": "/Course images/Data%20Analytics%20for%20Operations%20Using%20PowerBI%20and%20Tableau%202.webp"
+      },
+      {
+        "id": "quality-assurance-qa-and-process-control-frameworks",
+        "title": "Quality Assurance (QA) and Process Control Frameworks",
+        "price": "INR 60,000",
+        "duration": "30 Days",
+        "maxPrice": "₹60,000",
+        "image": "/Course images/Construction%20Quality%20Control%20&%20Site%20Inspection%20Frameworks%202.png"
+      },
+      {
+        "id": "change-management-frameworks-for-operational-restructuring",
+        "title": "Change Management Frameworks for Operational Restructuring",
+        "price": "INR 50,000",
+        "duration": "20 Days",
+        "maxPrice": "₹50,000",
+        "image": "/Course images/Change%20Management%20Frameworks%20for%20Operational%20Restructuring%202.jpg"
+      },
+      {
+        "id": "business-continuity-planning-disaster-recovery-workflows",
+        "title": "Business Continuity Planning & Disaster Recovery Workflows",
+        "price": "INR 70,000",
+        "duration": "30 Days",
+        "maxPrice": "₹70,000",
+        "image": "/Course images/Business%20Continuity%20Planning%20&%20Disaster%20Recovery%20Workflows%202.jpg"
+      },
+      {
+        "id": "cross-border-trade-logistics-custom-clearance-operations",
+        "title": "Cross-Border Trade Logistics & Custom Clearance Operations",
+        "price": "INR 65,000",
+        "duration": "30 Days",
+        "maxPrice": "₹65,000",
+        "image": "/Course images/Cross-Border%20Trade%20Logistics%20&%20Custom%20Clearance%20Operations%202.jpg"
+      },
+      {
+        "id": "corporate-retail-operations-store-management-systems",
+        "title": "Corporate Retail Operations & Store Management Systems",
+        "price": "INR 45,000",
+        "duration": "30 Days",
+        "maxPrice": "₹45,000",
+        "image": "/Course images/Corporate%20Retail%20Operations%20&%20Store%20Management%20Systems%20%202.webp"
+      },
+      {
+        "id": "b2b-service-operations-management-client-sla-tracking",
+        "title": "B2B Service Operations Management & Client SLA Tracking",
+        "price": "INR 40,000",
+        "duration": "20 Days",
+        "maxPrice": "₹40,000",
+        "image": "/Course images/B2B%20Service%20Operations%20Management%20&%20Client%20SLA%20Tracking%202.jpg"
+      },
+      {
+        "id": "digital-product-operations-lifecycle-coordination",
+        "title": "Digital Product Operations & Lifecycle Coordination",
+        "price": "INR 80,000",
+        "duration": "30 Days",
+        "maxPrice": "₹80,000",
+        "image": "/Course images/Digital%20Product%20Operations%20&%20Lifecycle%20Coordination%20%202.jpg"
+      },
+      {
+        "id": "e-commerce-operations-supply-chain-fulfillment-tactics",
+        "title": "E-Commerce Operations & Supply Chain Fulfillment Tactics",
+        "price": "INR 55,000",
+        "duration": "30 Days",
+        "maxPrice": "₹55,000",
+        "image": "/Course images/E-Commerce%20Operations%20&%20Supply%20Chain%20Fulfillment%20Tactics%202.jpg"
+      },
+      {
+        "id": "risk-mitigation-internal-control-audit-for-operations-managers",
+        "title": "Risk Mitigation & Internal Control Audit for Operations Managers",
+        "price": "INR 1,25,000",
+        "duration": "30 Days",
+        "maxPrice": "₹1,25,000",
+        "image": "/Course images/Risk%20Mitigation%20&%20Internal%20Control%20Audit%20for%20Operations%20Managers%201.jpg"
+      },
+      {
+        "id": "strategic-facility-optimization-resource-budgeting",
+        "title": "Strategic Facility Optimization & Resource Budgeting",
+        "price": "INR 55,000",
+        "duration": "20 Days",
+        "maxPrice": "₹55,000",
+        "image": "/Course images/Strategic%20Facility%20Optimization%20&%20Resource%20Budgeting%20%201.jpg"
+      },
+      {
+        "id": "root-cause-analysis-operational-bottleneck-troubleshooting",
+        "title": "Root-Cause Analysis & Operational Bottleneck Troubleshooting",
+        "price": "INR 32,000",
+        "duration": "20 Days",
+        "maxPrice": "₹32,000",
+        "image": "/Course images/Root-Cause%20Analysis%20&%20Operational%20Bottleneck%20Troubleshooting%201.jpg"
+      },
+      {
+        "id": "operational-dashboard-design-performance-kpi-mapping",
+        "title": "Operational Dashboard Design & Performance KPI Mapping",
+        "price": "INR 38,000",
+        "duration": "20 Days",
+        "maxPrice": "₹38,000",
+        "image": "/Course images/Operational%20Dashboard%20Design%20&%20Performance%20KPI%20Mapping%201.jpg"
+      },
+      {
+        "id": "b2b-client-onboarding-service-delivery-workflows",
+        "title": "B2B Client Onboarding & Service Delivery Workflows",
+        "price": "INR 45,000",
+        "duration": "20 Days",
+        "maxPrice": "₹45,000",
+        "image": "/Course images/B2B%20Client%20Onboarding%20&%20Service%20Delivery%20Workflows%202.jpg"
+      },
+      {
+        "id": "fleet-logistics-optimization-last-mile-delivery-planning",
+        "title": "Fleet Logistics Optimization & Last-Mile Delivery Planning",
+        "price": "INR 60,000",
+        "duration": "30 Days",
+        "maxPrice": "₹60,000",
+        "image": "/Course images/Fleet%20Logistics%20Optimization%20&%20Last-Mile%20Delivery%20Planning%20%202.jpg"
+      },
+      {
+        "id": "corporate-standard-operating-procedure-sop-deployment",
+        "title": "Corporate Standard Operating Procedure (SOP) Deployment",
+        "price": "INR 35,000",
+        "duration": "20 Days",
+        "maxPrice": "₹35,000",
+        "image": "/Course images/Corporate%20Standard%20Operating%20Procedure%20(SOP)%20Deployment%20%202.jpg"
+      },
+      {
+        "id": "incident-management-operational-escalation-engineering",
+        "title": "Incident Management & Operational Escalation Engineering",
+        "price": "INR 30,000",
+        "duration": "10 Days",
+        "maxPrice": "₹30,000",
+        "image": "/Course images/Incident%20Management%20&%20Operational%20Escalation%20Engineering%20%202.png"
+      },
+      {
+        "id": "agile-scaling-frameworks-for-cross-departmental-work",
+        "title": "Agile Scaling Frameworks for Cross-Departmental Work",
+        "price": "INR 70,000",
+        "duration": "30 Days",
+        "maxPrice": "₹70,000",
+        "image": "/Course images/Agile%20Scaling%20Frameworks%20for%20Cross-Departmental%20Work%201.jpg"
+      },
+      {
+        "id": "third-party-logistics-3pl-vendor-performance-auditing",
+        "title": "Third-Party Logistics (3PL) & Vendor Performance Auditing",
+        "price": "INR 50,000",
+        "duration": "20 Days",
+        "maxPrice": "₹50,000",
+        "image": "/Course images/Third-Party%20Logistics%20(3PL)%20&%20Vendor%20Performance%20Auditing%201.jpg"
+      },
+      {
+        "id": "enterprise-assets-inventory-valuation-methodologies",
+        "title": "Enterprise Assets & Inventory Valuation Methodologies",
+        "price": "INR 48,000",
+        "duration": "20 Days",
+        "maxPrice": "₹48,000",
+        "image": "/Course images/Supply%20Chain%20Logistics%20&%20Warehouse%20Inventory%20Management%20%202.webp"
+      },
+      {
+        "id": "predictive-capacity-planning-workforce-operations",
+        "title": "Predictive Capacity Planning & Workforce Operations",
+        "price": "INR 65,000",
+        "duration": "30 Days",
+        "maxPrice": "₹65,000",
+        "image": "/Course images/Predictive%20Capacity%20Planning%20&%20Workforce%20Operations%201.webp"
+      },
+      {
+        "id": "green-supply-chain-carbon-neutral-operations-basics",
+        "title": "Green Supply Chain & Carbon-Neutral Operations Basics",
+        "price": "INR 42,000",
+        "duration": "20 Days",
+        "maxPrice": "₹42,000",
+        "image": "/Course images/Green%20Supply%20Chain%20&%20Carbon-Neutral%20Operations%20Basics%202.jpg"
+      },
+      {
+        "id": "corporate-relocation-logistics-infrastructure-set-up",
+        "title": "Corporate Relocation Logistics & Infrastructure Set Up",
+        "price": "INR 80,000",
+        "duration": "30 Days",
+        "maxPrice": "₹80,000",
+        "image": "/Course images/Corporate%20Relocation%20Logistics%20&%20Infrastructure%20Set%20Up%202.jpg"
+      },
+      {
+        "id": "digital-workspace-optimization-automation-for-admin-teams",
+        "title": "Digital Workspace Optimization: Automation for Admin Teams",
+        "price": "INR 26,000",
+        "duration": "20 Days",
+        "maxPrice": "₹26,000",
+        "image": "/Course images/Digital%20Workspace%20Optimization%20%20Automation%20for%20Admin%20Teams%202.jpg"
+      },
+      {
+        "id": "crisis-operations-management-business-stabilization",
+        "title": "Crisis Operations Management & Business Stabilization",
+        "price": "INR 95,000",
+        "duration": "30 Days",
+        "maxPrice": "₹95,000",
+        "image": "/Course images/Crisis%20Operations%20Management%20&%20Business%20Stabilization%202.jpg"
+      }
+    ]
+  },
+  {
+    "category": "General Professional",
+    "courses": [
       {
         "id": "professional-development-certification",
         "title": "Professional Development Certification",
         "price": "INR 48,000",
         "duration": "25 hours",
-        "maxPrice": "₹48,000"
+        "maxPrice": "₹48,000",
+        "image": "/Course images/Professional%20Development%20Certification%201.jpg"
       },
       {
         "id": "advanced-career-skills-certification",
         "title": "Advanced Career Skills Certification",
         "price": "INR 35,000",
         "duration": "45 hours",
-        "maxPrice": "₹35,000"
+        "maxPrice": "₹35,000",
+        "image": "/Course images/Advanced%20Career%20Skills%20Certification%202.jpg"
       },
       {
         "id": "workplace-excellence-certification",
         "title": "Workplace Excellence Certification",
         "price": "INR 38,000",
         "duration": "50 hours",
-        "maxPrice": "₹38,000"
-      },
-      {
-        "id": "professional-skills-enhancement-certificate",
-        "title": "Professional Skills Enhancement Certificate",
-        "price": "INR 35,000",
-        "duration": "30 hours",
-        "maxPrice": "₹35,000"
-      },
-      {
-        "id": "corporate-skills-certification",
-        "title": "Corporate Skills Certification",
-        "price": "INR 22,000",
-        "duration": "40 hours",
-        "maxPrice": "₹22,000"
+        "maxPrice": "₹38,000",
+        "image": "/Course images/Workplace%20Excellence%20Certification%201.webp"
       },
       {
         "id": "professional-growth-certification",
         "title": "Professional Growth Certification",
         "price": "INR 52,000",
         "duration": "10 hours",
-        "maxPrice": "₹52,000"
+        "maxPrice": "₹52,000",
+        "image": "/Course images/Professional%20Growth%20Certification%201.jpg"
       },
       {
         "id": "career-development-certification",
         "title": "Career Development Certification",
         "price": "INR 35,000",
         "duration": "45 hours",
-        "maxPrice": "₹35,000"
+        "maxPrice": "₹35,000",
+        "image": "/Course images/Career%20Development%20Certification%20%202.jpg"
       },
       {
         "id": "workplace-readiness-certification",
         "title": "Workplace Readiness Certification",
         "price": "INR 55,000",
         "duration": "30 hours",
-        "maxPrice": "₹55,000"
+        "maxPrice": "₹55,000",
+        "image": "/Course images/Workplace%20Readiness%20Certification%201.jpg"
+      }
+    ]
+  },
+  {
+    "category": "Business & Management",
+    "courses": [
+      {
+        "id": "certificate-in-business-management",
+        "title": "Certificate in Business Management",
+        "price": "INR 52,000",
+        "duration": "60 Days",
+        "maxPrice": "₹52,000",
+        "image": "/Course images/Certificate%20in%20Business%20Management%202.jpg"
       },
       {
         "id": "certificate-in-leadership-and-team-management",
         "title": "Certificate in Leadership & Team Management",
         "price": "INR 60,000",
         "duration": "30 hours",
-        "maxPrice": "₹60,000"
+        "maxPrice": "₹60,000",
+        "image": "/Course images/Certificate%20in%20Leadership%20&%20Team%20Management%202.jpg"
       },
       {
-        "id": "certificate-in-team-leadership",
-        "title": "Certificate in Team Leadership",
+        "id": "certificate-in-project-coordination",
+        "title": "Certificate in Project Coordination",
         "price": "INR 28,000",
-        "duration": "35 hours",
-        "maxPrice": "₹28,000"
+        "duration": "30 hours",
+        "maxPrice": "₹28,000",
+        "image": "/Course images/Certificate%20in%20Project%20Coordination%202.jpg"
+      },
+      {
+        "id": "certificate-in-office-administration",
+        "title": "Certificate in Office Administration",
+        "price": "INR 25,000",
+        "duration": "40 hours",
+        "maxPrice": "₹25,000",
+        "image": "/Course images/Certificate%20in%20Office%20Administration%202.jpg"
+      },
+      {
+        "id": "certificate-in-business-operations",
+        "title": "Certificate in Business Operations",
+        "price": "INR 48,000",
+        "duration": "30 hours",
+        "maxPrice": "₹48,000",
+        "image": "/Course images/Certificate%20in%20Business%20Operations%20%202.jpg"
       },
       {
         "id": "certificate-in-supervisory-skills",
         "title": "Certificate in Supervisory Skills",
         "price": "INR 38,000",
         "duration": "10 hours",
-        "maxPrice": "₹38,000"
+        "maxPrice": "₹38,000",
+        "image": "/Course images/Certificate%20in%20Supervisory%20Skills%202.jpg"
+      },
+      {
+        "id": "projects-in-controlled-environments",
+        "title": "Projects IN Controlled Environments",
+        "price": "INR 45,000",
+        "duration": "30 Days",
+        "maxPrice": "₹45,000",
+        "image": "/Course images/Projects%20IN%20Controlled%20Environments%201.jpg"
+      }
+    ]
+  },
+  {
+    "category": "Productivity & Office Skills",
+    "courses": [
+      {
+        "id": "advanced-ms-excel-certification",
+        "title": "Advanced MS Excel Certification",
+        "price": "INR 60,000",
+        "duration": "30 hours",
+        "maxPrice": "₹60,000",
+        "image": "/Course images/Advanced%20MS%20Excel%20Certification%202.jpg"
       },
       {
         "id": "business-communication-certification",
         "title": "Business Communication Certification",
         "price": "INR 55,000",
         "duration": "50 hours",
-        "maxPrice": "₹55,000"
+        "maxPrice": "₹55,000",
+        "image": "/Course images/Business%20Communication%20Certification%202.webp"
       },
       {
         "id": "time-management-and-productivity-certification",
         "title": "Time Management & Productivity Certification",
         "price": "INR 25,000",
         "duration": "30 hours",
-        "maxPrice": "₹25,000"
+        "maxPrice": "₹25,000",
+        "image": "/Course images/Time%20Management%20&%20Productivity%20Certification%201.webp"
       },
       {
         "id": "professional-email-writing-certification",
         "title": "Professional Email Writing Certification",
         "price": "INR 45,000",
         "duration": "45 hours",
-        "maxPrice": "₹45,000"
+        "maxPrice": "₹45,000",
+        "image": "/Course images/Professional%20Email%20Writing%20Certification%201.jpg"
+      },
+      {
+        "id": "office-productivity-certification",
+        "title": "Office Productivity Certification",
+        "price": "INR 28,000",
+        "duration": "50 hours",
+        "maxPrice": "₹28,000",
+        "image": "/Course images/Office%20Productivity%20Certification%201.jpg"
+      },
+      {
+        "id": "datahandlingcertification",
+        "title": "Data Handling Certification",
+        "price": "INR 24,000",
+        "duration": "25 hours",
+        "maxPrice": "₹24,000",
+        "image": "/Course images/Data%20Handling%20Certification%202.jpg"
+      }
+    ]
+  },
+  {
+    "category": "Marketing & Communication",
+    "courses": [
+      {
+        "id": "digitalmarketingcertification",
+        "title": "Digital Marketing Certification",
+        "price": "INR 95,000",
+        "duration": "40 hours",
+        "maxPrice": "₹95,000",
+        "image": "/Course images/Digital%20Marketing%20Certification%202.png"
+      },
+      {
+        "id": "socialmediamanagementcertification",
+        "title": "Social Media Management Certification",
+        "price": "INR 12,500",
+        "duration": "15 hours",
+        "maxPrice": "₹12,500",
+        "image": "/Course images/Social%20Media%20Management%20Certification%201.jpg"
+      },
+      {
+        "id": "contentwritingcertification",
+        "title": "Content Writing Certification",
+        "price": "INR 20,000",
+        "duration": "20 hours",
+        "maxPrice": "₹20,000",
+        "image": "/Course images/Content%20Writing%20Certification%202.jpg"
+      },
+      {
+        "id": "customerrelationshipmanagementcertification",
+        "title": "Customer Relationship Management Certification",
+        "price": "INR 26,500",
+        "duration": "25 hours",
+        "maxPrice": "₹26,500",
+        "image": "/Course images/Customer%20Relationship%20Management%20Certification%202.avif"
+      },
+      {
+        "id": "brandcommunicationcertification",
+        "title": "Brand Communication Certification",
+        "price": "INR 24,500",
+        "duration": "25 hours",
+        "maxPrice": "₹24,500",
+        "image": "/Course images/Brand%20Communication%20Certification%202.webp"
+      },
+      {
+        "id": "publicrelationscertification",
+        "title": "Public Relations Certification",
+        "price": "INR 27,000",
+        "duration": "25 hours",
+        "maxPrice": "₹27,000",
+        "image": "/Course images/Public%20Relations%20Certification%201.webp"
+      }
+    ]
+  },
+  {
+    "category": "Technology & Digital Skills",
+    "courses": [
+      {
+        "id": "web-development-certification",
+        "title": "Web Development Certification",
+        "price": "INR 1,20,000",
+        "duration": "30 hours",
+        "maxPrice": "₹1,20,000",
+        "image": "/Course images/Web%20Development%20Certification%20%201.png"
+      },
+      {
+        "id": "computer-applications-certification",
+        "title": "Computer Applications Certification",
+        "price": "INR 10,000",
+        "duration": "20 Days Maximum",
+        "maxPrice": "₹10,000",
+        "image": "/Course images/Computer%20Applications%20Certification%20%202.jpg"
+      },
+      {
+        "id": "itskillscertification",
+        "title": "IT Skills Certification",
+        "price": "INR 28,000",
+        "duration": "30 hours",
+        "maxPrice": "₹28,000",
+        "image": "/Course images/IT%20Skills%20Certification%201.webp"
+      },
+      {
+        "id": "digitalskillscertification",
+        "title": "Digital Skills Certification",
+        "price": "INR 26,000",
+        "duration": "25 hours",
+        "maxPrice": "₹26,000",
+        "image": "/Course images/Digital%20Skills%20Certification%202.jpg"
+      },
+      {
+        "id": "basicprogrammingcertification",
+        "title": "Basic Programming Certification",
+        "price": "INR 30,000",
+        "duration": "35 hours",
+        "maxPrice": "₹30,000",
+        "image": "/Course images/Basic%20Programming%20Certification%202.jpg"
+      },
+      {
+        "id": "websitemanagementcertification",
+        "title": "Website Management Certification",
+        "price": "INR 29,000",
+        "duration": "30 hours",
+        "maxPrice": "₹29,000",
+        "image": "/Course images/Website%20Management%20Certification%201.jpg"
+      }
+    ]
+  },
+  {
+    "category": "Career Development",
+    "courses": [
+      {
+        "id": "career-advancement-certification",
+        "title": "Career Advancement Certification",
+        "price": "INR 10,000",
+        "duration": "20 Days Maximum",
+        "maxPrice": "₹10,000",
+        "image": "/Course images/Career%20Advancement%20Certification%202.jpg"
+      },
+      {
+        "id": "professionalexcellencecertification",
+        "title": "Professional Excellence Certification",
+        "price": "INR 24,000",
+        "duration": "25 hours",
+        "maxPrice": "₹24,000",
+        "image": "/Course images/Professional%20Excellence%20Certification%20%201.webp"
+      },
+      {
+        "id": "corporatereadinesscertification",
+        "title": "Corporate Readiness Certification",
+        "price": "INR 26,000",
+        "duration": "30 hours",
+        "maxPrice": "₹26,000",
+        "image": "/Course images/Corporate%20Readiness%20Certification%201.jpg"
+      },
+      {
+        "id": "industryreadinesscertification",
+        "title": "Industry Readiness Certification",
+        "price": "INR 27,000",
+        "duration": "30 hours",
+        "maxPrice": "₹27,000",
+        "image": "/Course images/Industry%20Readiness%20Certification%202.jpg"
+      },
+      {
+        "id": "employabilityskillscertification",
+        "title": "Employability Skills Certification",
+        "price": "INR 22,000",
+        "duration": "25 hours",
+        "maxPrice": "₹22,000",
+        "image": "/Course images/Employability%20Skills%20Certification.jpg"
+      },
+      {
+        "id": "workplacesuccesscertification",
+        "title": "Workplace Success Certification",
+        "price": "INR 23,500",
+        "duration": "25 hours",
+        "maxPrice": "₹23,500",
+        "image": "/Course images/Workplace%20Success%20Certification%20%201.webp"
+      }
+    ]
+  },
+  {
+    "category": "Additional Professional Skills",
+    "courses": [
+      {
+        "id": "customerservicecertification",
+        "title": "Customer Service Certification",
+        "price": "INR 20,000",
+        "duration": "20 hours",
+        "maxPrice": "₹20,000",
+        "image": "/Course images/Customer%20Service%20Certification%202.jpg"
+      },
+      {
+        "id": "salesskillscertification",
+        "title": "Sales Skills Certification",
+        "price": "INR 24,000",
+        "duration": "25 hours",
+        "maxPrice": "₹24,000",
+        "image": "/Course images/Sales%20Skills%20Certification%201.jpg"
+      },
+      {
+        "id": "businessetiquettecertification",
+        "title": "Business Etiquette Certification",
+        "price": "INR 18,000",
+        "duration": "20 hours",
+        "maxPrice": "₹18,000",
+        "image": "/Course images/Business%20Etiquette%20Certification%202.jpg"
+      },
+      {
+        "id": "problemsolvingcertification",
+        "title": "Problem Solving Certification",
+        "price": "INR 22,500",
+        "duration": "25 hours",
+        "maxPrice": "₹22,500",
+        "image": "/Course images/Problem%20Solving%20Certification%201.png"
+      },
+      {
+        "id": "decisionmakingcertification",
+        "title": "Decision Making Certification",
+        "price": "INR 23,000",
+        "duration": "25 hours",
+        "maxPrice": "₹23,000",
+        "image": "/Course images/Decision%20Making%20Certification%202.jpg"
+      },
+      {
+        "id": "leadershipessentialscertification",
+        "title": "Leadership Essentials Certification",
+        "price": "INR 25,000",
+        "duration": "30 hours",
+        "maxPrice": "₹25,000",
+        "image": "/Course images/Leadership%20Essentials%20Certification%201.jpg"
+      },
+      {
+        "id": "communicationskillscertification",
+        "title": "Communication Skills Certification",
+        "price": "INR 21,000",
+        "duration": "20 hours",
+        "maxPrice": "₹21,000",
+        "image": "/Course images/Communication%20Skills%20Certification1.jpg"
       }
     ]
   }
 ];
 
 export const new100CoursesDetailMap = {
+  "self-confidence-building-training": {
+    "id": "self-confidence-building-training",
+    "title": "Self-Confidence Building Training",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 40 hours masterclass in Self-Confidence Building Training.",
+    "duration": "40 hours (Self-Paced)",
+    "price": "₹25,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Self-Confidence Building Training",
+      "Practical execution frameworks and real-world tools for Personal Development",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
+    ],
+    "paragraphs": [
+      "Self-Confidence Building Training is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Personal Development. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 40 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Self-Confidence Building Training",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Personal Development",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
+    ],
+    "targetAudience": [
+      "Working professionals, managers, and specialists looking to master Self-Confidence Building Training",
+      "Department heads and project leaders seeking structured toolkits in Personal Development",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Self-Confidence Building Training",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 40 hours of specialized training"
+    ],
+    "image": "/Course images/Self%20confident.webp"
+  },
+  "resilience-coach-training": {
+    "id": "resilience-coach-training",
+    "title": "Resilience Coach Training",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 30 hours masterclass in Resilience Coach Training.",
+    "duration": "30 hours (Self-Paced)",
+    "price": "₹22,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Resilience Coach Training",
+      "Practical execution frameworks and real-world tools for Leadership & Mindset",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
+    ],
+    "paragraphs": [
+      "Resilience Coach Training is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Leadership & Mindset. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 30 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Resilience Coach Training",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Leadership & Mindset",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
+    ],
+    "targetAudience": [
+      "Working professionals, managers, and specialists looking to master Resilience Coach Training",
+      "Department heads and project leaders seeking structured toolkits in Leadership & Mindset",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Resilience Coach Training",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 30 hours of specialized training"
+    ],
+    "image": "/Course images/Resilience%20Coach%20Training%201.png"
+  },
+  "motivational-speaker-training": {
+    "id": "motivational-speaker-training",
+    "title": "Motivational Speaker Training",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 10 hours masterclass in Motivational Speaker Training.",
+    "duration": "10 hours (Self-Paced)",
+    "price": "₹42,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Motivational Speaker Training",
+      "Practical execution frameworks and real-world tools for Public Speaking",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
+    ],
+    "paragraphs": [
+      "Motivational Speaker Training is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Public Speaking. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 10 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Motivational Speaker Training",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Public Speaking",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
+    ],
+    "targetAudience": [
+      "Working professionals, managers, and specialists looking to master Motivational Speaker Training",
+      "Department heads and project leaders seeking structured toolkits in Public Speaking",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Motivational Speaker Training",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 10 hours of specialized training"
+    ],
+    "image": "/Course images/Motivational%20Speaker%20Training%201.jpg"
+  },
+  "personal-branding-strategist-training": {
+    "id": "personal-branding-strategist-training",
+    "title": "Personal Branding Strategist Training",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 30 hours masterclass in Personal Branding Strategist Training.",
+    "duration": "30 hours (Self-Paced)",
+    "price": "₹65,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Personal Branding Strategist Training",
+      "Practical execution frameworks and real-world tools for Career Branding",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
+    ],
+    "paragraphs": [
+      "Personal Branding Strategist Training is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Career Branding. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 30 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Personal Branding Strategist Training",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Career Branding",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
+    ],
+    "targetAudience": [
+      "Working professionals, managers, and specialists looking to master Personal Branding Strategist Training",
+      "Department heads and project leaders seeking structured toolkits in Career Branding",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Personal Branding Strategist Training",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 30 hours of specialized training"
+    ],
+    "image": "/Course images/Personal%20Branding%20Strategist%20Training%201.png"
+  },
+  "mindset-mastery-training": {
+    "id": "mindset-mastery-training",
+    "title": "Mindset Mastery Training",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 40 hours masterclass in Mindset Mastery Training.",
+    "duration": "40 hours (Self-Paced)",
+    "price": "₹20,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Mindset Mastery Training",
+      "Practical execution frameworks and real-world tools for Personal Excellence",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
+    ],
+    "paragraphs": [
+      "Mindset Mastery Training is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Personal Excellence. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 40 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Mindset Mastery Training",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Personal Excellence",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
+    ],
+    "targetAudience": [
+      "Working professionals, managers, and specialists looking to master Mindset Mastery Training",
+      "Department heads and project leaders seeking structured toolkits in Personal Excellence",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Mindset Mastery Training",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 40 hours of specialized training"
+    ],
+    "image": "/Course images/Mindset%20Mastery%20Training%20%202.webp"
+  },
+  "relationship-coaching-training": {
+    "id": "relationship-coaching-training",
+    "title": "Relationship Coaching Training",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 40 hours masterclass in Relationship Coaching Training.",
+    "duration": "40 hours (Self-Paced)",
+    "price": "₹24,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Relationship Coaching Training",
+      "Practical execution frameworks and real-world tools for Interpersonal Skills",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
+    ],
+    "paragraphs": [
+      "Relationship Coaching Training is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Interpersonal Skills. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 40 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Relationship Coaching Training",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Interpersonal Skills",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
+    ],
+    "targetAudience": [
+      "Working professionals, managers, and specialists looking to master Relationship Coaching Training",
+      "Department heads and project leaders seeking structured toolkits in Interpersonal Skills",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Relationship Coaching Training",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 40 hours of specialized training"
+    ],
+    "image": "/Course images/Relationship%20Coaching%20Training%20%201.webp"
+  },
+  "decision-making-mastery-training": {
+    "id": "decision-making-mastery-training",
+    "title": "Decision Making Mastery Training",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 10 hours masterclass in Decision Making Mastery Training.",
+    "duration": "10 hours (Self-Paced)",
+    "price": "₹25,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Decision Making Mastery Training",
+      "Practical execution frameworks and real-world tools for Management & Strategy",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
+    ],
+    "paragraphs": [
+      "Decision Making Mastery Training is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Management & Strategy. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 10 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Decision Making Mastery Training",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Management & Strategy",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
+    ],
+    "targetAudience": [
+      "Working professionals, managers, and specialists looking to master Decision Making Mastery Training",
+      "Department heads and project leaders seeking structured toolkits in Management & Strategy",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Decision Making Mastery Training",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 10 hours of specialized training"
+    ],
+    "image": "/Course images/Decision%20Making%20Mastery%20Training%202.webp"
+  },
+  "adaptive-leadership-training": {
+    "id": "adaptive-leadership-training",
+    "title": "Adaptive Leadership Training",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 40 hours masterclass in Adaptive Leadership Training.",
+    "duration": "40 hours (Self-Paced)",
+    "price": "₹26,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Adaptive Leadership Training",
+      "Practical execution frameworks and real-world tools for Executive Leadership",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
+    ],
+    "paragraphs": [
+      "Adaptive Leadership Training is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Executive Leadership. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 40 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Adaptive Leadership Training",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Executive Leadership",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
+    ],
+    "targetAudience": [
+      "Working professionals, managers, and specialists looking to master Adaptive Leadership Training",
+      "Department heads and project leaders seeking structured toolkits in Executive Leadership",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Adaptive Leadership Training",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 40 hours of specialized training"
+    ],
+    "image": "/Course images/Adaptive%20Leadership%20Training%201.webp"
+  },
+  "ai-productivity-power-up": {
+    "id": "ai-productivity-power-up",
+    "title": "AI Productivity Power-Up",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 10 hours masterclass in AI Productivity Power-Up.",
+    "duration": "10 hours (Self-Paced)",
+    "price": "₹62,500/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of AI Productivity Power-Up",
+      "Practical execution frameworks and real-world tools for Artificial Intelligence",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
+    ],
+    "paragraphs": [
+      "AI Productivity Power-Up is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Artificial Intelligence. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 10 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of AI Productivity Power-Up",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Artificial Intelligence",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
+    ],
+    "targetAudience": [
+      "Working professionals, managers, and specialists looking to master AI Productivity Power-Up",
+      "Department heads and project leaders seeking structured toolkits in Artificial Intelligence",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in AI Productivity Power-Up",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 10 hours of specialized training"
+    ],
+    "image": "/Course images/AI%20Productivity%20Power-Up%202.webp"
+  },
+  "the-everyday-ai-toolkit": {
+    "id": "the-everyday-ai-toolkit",
+    "title": "The Everyday AI Toolkit",
+    "categoryLabel": "Self-Paced Vocational Masterclass",
+    "subtitle": "Accelerated, practical 30 hours masterclass in The Everyday AI Toolkit.",
+    "duration": "30 hours (Self-Paced)",
+    "price": "₹35,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of The Everyday AI Toolkit",
+      "Practical execution frameworks and real-world tools for Practical AI Tools",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
+    ],
+    "paragraphs": [
+      "The Everyday AI Toolkit is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Practical AI Tools. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 30 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of The Everyday AI Toolkit",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Practical AI Tools",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
+    ],
+    "targetAudience": [
+      "Working professionals, managers, and specialists looking to master The Everyday AI Toolkit",
+      "Department heads and project leaders seeking structured toolkits in Practical AI Tools",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in The Everyday AI Toolkit",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 30 hours of specialized training"
+    ],
+    "image": "/Course images/The%20Everyday%20AI%20Toolkit%201.webp"
+  },
   "generative-ai-prompt-engineering-for-enterprise-workflows": {
     "title": "Generative AI Prompt Engineering for Enterprise Workflows",
     "subtitle": "Accelerated, practical 20 Days vocational masterclass in Generative AI Prompt Engineering for Enterprise Workflows",
@@ -1120,7 +1955,8 @@ export const new100CoursesDetailMap = {
       "Day 20: Comprehensive System Deployment and Long-Term Operations Strategy The final pre-recorded session outlines how to scale individual prompt workflows across an enterprise and build a continuous workflow optimization loop. The final PDF provides a comprehensive 20-day resource manual."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Generative%20AI%20Prompt%20Engineering%20for%20Enterprise%20Workflows%202.png"
   },
   "ai-powered-automation-for-small-business-operations": {
     "title": "AI-Powered Automation for Small Business Operations",
@@ -1204,7 +2040,8 @@ export const new100CoursesDetailMap = {
       "Day 30: Launching, Operational Monitoring, and Lifecycle Maintenance The final recorded module details how to move pipelines into production status, monitor logs for system exceptions, and ensure long-term automation health. The final day PDF serves as a complete reference dictionary."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/AI-Powered%20Automation%20for%20Small%20Business%20Operations%202.webp"
   },
   "ai-driven-copywriting-marketing-content-generation": {
     "title": "AI-Driven Copywriting & Marketing Content Generation",
@@ -1268,7 +2105,8 @@ export const new100CoursesDetailMap = {
       "Day 10: Launching Content Operations & Asset Storage Infrastructure: The final pre-recorded module shows how to organize, version-control, and store high-volume prompt assets for fast deployment. The final PDF resource functions as a complete independent copy management playbook."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/AI-Driven%20Copywriting%20&%20Marketing%20Content%20Generation%202.png"
   },
   "using-ai-tools-for-market-research-data-synthesis": {
     "title": "Using AI Tools for Market Research & Data Synthesis",
@@ -1342,7 +2180,8 @@ export const new100CoursesDetailMap = {
       "Day 20: Final Presentation Frameworks & Decision Execution Strategy: The final pre-recorded session outlines how to assemble synthesized market data into final tactical briefs for leadership teams. The final PDF serves as a complete market intelligence reference handbook."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Using%20AI%20Tools%20for%20Market%20Research%20&%20Data%20Synthesis%20%201.webp"
   },
   "ai-enhanced-video-editing-creative-media-production": {
     "title": "AI-Enhanced Video Editing & Creative Media Production",
@@ -1416,7 +2255,8 @@ export const new100CoursesDetailMap = {
       "Day 20: Launching a Modern AI Video Production Workflow: The final pre-recorded session outlines how to build a highly profitable digital media production pipeline using independent web applications. The final PDF serves as a complete media production guide."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/AI-Enhanced%20Video%20Editing%20&%20Creative%20Media%20Production%202.png"
   },
   "no-code-ai-agent-custom-chatbot-architecture": {
     "title": "No-Code AI Agent & Custom Chatbot Architecture",
@@ -1500,7 +2340,8 @@ export const new100CoursesDetailMap = {
       "Day 30: Full Production Launch, Activity Monitoring, and System Maintenance: The final recorded module details how to move agents to fully live production status, monitor error panels, and manage long-term system scaling. The final day PDF serves as a complete structural reference dictionary."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/No-Code%20AI%20Agent%20&%20Custom%20Chatbot%20Architecture%201.png"
   },
   "ai-productivity-hacks-for-microsoft-office-google-workspace": {
     "title": "AI Productivity Hacks for Microsoft Office & Google Workspace",
@@ -1564,7 +2405,8 @@ export const new100CoursesDetailMap = {
       "Day 10: Building Reusable Productivity Prompt Toolkits and Workflow Frameworks: The final pre-recorded module shows how to assemble all learned workspace productivity systems into a permanent corporate routine. The final PDF resource functions as a complete independent office automation guide."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/AI%20Productivity%20Hacks%20for%20Microsoft%20Office%20&%20Google%20Workspace%20%202.webp"
   },
   "using-midjourney-dall-e-for-commercial-graphic-design": {
     "title": "Using Midjourney & DALL-E for Commercial Graphic Design",
@@ -1638,7 +2480,8 @@ export const new100CoursesDetailMap = {
       "Day 20: Launching a Profitable Independent Generative Graphic Studio Portfolio: The final pre-recorded session outlines how to market and execute rapid graphic delivery services as an independent operator. The final PDF serves as a complete commercial design handbook."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Using%20Midjourney%20&%20DALL-E%20for%20Commercial%20Graphic%20Design%201.webp"
   },
   "ai-for-human-resource-operations-talent-sourcing": {
     "title": "AI for Human Resource Operations & Talent Sourcing",
@@ -1707,7 +2550,8 @@ export const new100CoursesDetailMap = {
       "Day 15: Launching an AI-Enhanced Corporate HR Infrastructure: The final pre-recorded session outlines how to connect all learned text-automation patterns into a permanent, efficient internal human resources pipeline. The final PDF serves as a complete HR operations guide."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/AI%20for%20Human%20Resource%20Operations%20&%20Talent%20Sourcing%202.webp"
   },
   "financial-analysis-budgeting-using-ai-assistance": {
     "title": "Financial Analysis & Budgeting Using AI Assistance",
@@ -1781,7 +2625,8 @@ export const new100CoursesDetailMap = {
       "Day 20: Launching a Modern Data-Driven Business Financial Monitoring System: The final pre-recorded session outlines how to implement all learned financial data analysis routines into a permanent corporate routine. The final PDF serves as a complete corporate financial analysis guide."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Financial%20Analysis%20&%20Budgeting%20Using%20AI%20Assistance%201.jpg"
   },
   "ai-powered-sales-scraping-cold-email-automation": {
     "title": "AI-Powered Sales Scraping & Cold Email Automation",
@@ -1850,7 +2695,8 @@ export const new100CoursesDetailMap = {
       "Day 15: Launching a Scaling Independent B2B Client Acquisition Engine: The final pre-recorded session outlines how to move lead engines to full automated production to maintain consistent client inquiries. The final PDF serves as a complete lead generation reference guide."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/AI-Powered%20Sales%20Scraping%20&%20Cold%20Email%20Automation%20%202.webp"
   },
   "using-ai-for-supply-chain-optimization-inventory-planning": {
     "title": "Using AI for Supply Chain Optimization & Inventory Planning",
@@ -1934,7 +2780,8 @@ export const new100CoursesDetailMap = {
       "Day 30: Full Production Launch, Activity Monitoring, and Operational Maintenance: The final recorded module details how to move supply chain models into permanent production status, track metrics, and manage system efficiency. The final day PDF serves as a complete reference manual."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Using%20AI%20for%20Supply%20Chain%20Optimization%20&%20Inventory%20Planning%201.webp"
   },
   "ai-coding-assistants-github-copilot-for-rapid-development": {
     "title": "AI Coding Assistants (GitHub Copilot) for Rapid Development",
@@ -2008,7 +2855,8 @@ export const new100CoursesDetailMap = {
       "Day 20: Launching an AI-Accelerated Software Engineering Lifecycle: The final pre-recorded session outlines how to combine all learned code asset generation habits into a fast, professional development pipeline. The final PDF serves as a complete rapid development guide."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/AI%20Coding%20Assistants%20(GitHub%20Copilot)%20for%20Rapid%20Development%20%202.webp"
   },
   "customer-support-automation-using-ai-helpdesk-tools": {
     "title": "Customer Support Automation Using AI Helpdesk Tools",
@@ -2092,7 +2940,8 @@ export const new100CoursesDetailMap = {
       "Day 30: Full Production Launch, Activity Monitoring, and Helpdesk Maintenance: The final recorded module details how to move automated support centers into full live production status, monitor logs for system errors, and ensure long-term stability. The final day PDF serves as a complete reference guide."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Customer%20Support%20Automation%20Using%20AI%20Helpdesk%20Tools%202.webp"
   },
   "ai-prompt-engineering-for-legal-compliance-documentation": {
     "title": "AI Prompt Engineering for Legal & Compliance Documentation",
@@ -2166,7 +3015,8 @@ export const new100CoursesDetailMap = {
       "Day 20: Launching a Modern Independent Legal Operations Support System: The final pre-recorded session outlines how to combine all learned text-automation patterns into a permanent, highly efficient compliance pipeline. The final PDF serves as a complete compliance guide."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/AI%20Prompt%20Engineering%20for%20Legal%20&%20Compliance%20Documentation%201.webp"
   },
   "construction-project-scheduling-basic-estimation": {
     "title": "Construction Project Scheduling & Basic Estimation",
@@ -2250,7 +3100,8 @@ export const new100CoursesDetailMap = {
       "Day 30: Launching, Field Schedule Optimization, and Project Baseline Archiving: The final recorded module details how to freeze final baseline schedules and estimation grids to monitor live construction execution. The final day PDF serves as a complete project control handbook."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Construction%20Project%20Scheduling%20&%20Basic%20Estimation%202.jpg"
   },
   "construction-cost-estimation-quantity-surveying-basics": {
     "title": "Construction Cost Estimation & Quantity Surveying Basics",
@@ -2334,7 +3185,8 @@ export const new100CoursesDetailMap = {
       "Day 30: Launching, Quantity Survey Report Archiving, and Audit Systems: The final recorded module details how to move completed surveys into permanent project documentation to protect developer capital through building lifecycles. The final day PDF serves as a complete reference manual."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Construction%20Cost%20Estimation%20&%20Quantity%20Surveying%20Basics%202.webp"
   },
   "contract-administration-procurement-in-construction": {
     "title": "Contract Administration & Procurement in Construction",
@@ -2408,7 +3260,8 @@ export const new100CoursesDetailMap = {
       "Day 20: Launching a Complete Construction Commercial Management Infrastructure: The final pre-recorded session outlines how to run contract administration and trade procurement routines cleanly throughout building lifecycles. The final PDF serves as a complete contract management guide."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Contract%20Administration%20&%20Procurement%20in%20Construction%202.webp"
   },
   "construction-bill-checking-contractor-invoice-verification": {
     "title": "Construction Bill Checking & Contractor Invoice Verification",
@@ -2482,7 +3335,8 @@ export const new100CoursesDetailMap = {
       "Day 20: Launching, Field Bill Verification Operations, and System Maintenance: The final recorded module details how to move bill checking systems into permanent project production routines to protect builder cash reserves. The final day PDF serves as a complete billing control guide."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Construction%20Bill%20Checking%20&%20Contractor%20Invoice%20Verification%202.webp"
   },
   "rate-analysis-construction-material-price-forecasting": {
     "title": "Rate Analysis & Construction Material Price Forecasting",
@@ -2546,7 +3400,8 @@ export const new100CoursesDetailMap = {
       "Day 10: Compiling the Final Schedule of Rates (SOR) Tender Bid Portfolio: The final pre-recorded module shows how to organize all analyzed unit rates into an integrated corporate SOR file ready to generate rapid, accurate project bids. The final PDF serves as a complete independent rate analysis playbook."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Rate%20Analysis%20&%20Construction%20Material%20Price%20Forecasting%201.webp"
   },
   "construction-risk-assessment-hazard-mitigation-strategies": {
     "title": "Construction Risk Assessment & Hazard Mitigation Strategies",
@@ -2615,7 +3470,8 @@ export const new100CoursesDetailMap = {
       "Day 15: Launching an AI-Enhanced Corporate Site Safety and Risk Control Pipeline: The final pre-recorded session outlines how to combine all learned hazard mitigation patterns into a permanent, low-accident corporate project operational architecture. The final PDF serves as a complete field safety guide."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Construction%20Risk%20Assessment%20&%20Hazard%20Mitigation%20Strategies%202.webp"
   },
   "tendering-bidding-commercial-bid-evaluation-frameworks": {
     "title": "Tendering, Bidding & Commercial Bid Evaluation Frameworks",
@@ -2689,7 +3545,8 @@ export const new100CoursesDetailMap = {
       "Day 20: Launching a Complete Corporate Bidding & Tendering Management Pipeline: The final pre-recorded session outlines how to implement all learned commercial proposal compilation and evaluation routines throughout business cycles. The final PDF serves as a complete procurement reference manual."
     ],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Tendering,%20Bidding%20&%20Commercial%20Bid%20Evaluation%20Frameworks%201.webp"
   },
   "real-estate-project-cost-control-budget-management": {
     "title": "Real Estate Project Cost Control & Budget Management",
@@ -2741,7 +3598,79 @@ export const new100CoursesDetailMap = {
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Real%20Estate%20Project%20Cost%20Control%20&%20Budget%20Management%202.webp"
+  },
+  "contract-and-claims-management": {
+    "id": "contract-and-claims-management",
+    "title": "Contract and Claims Management",
+    "categoryLabel": "Advanced Vocational Masterclass",
+    "subtitle": "Master extension of time calculations, critical path delays, variation costings, and alternative dispute resolution.",
+    "price": "₹30,000/-",
+    "maxPrice": "₹30,000/-",
+    "duration": "20 Days (Self-Paced)",
+    "level": "Advanced Level",
+    "access": "100% Online Access",
+    "certificate": "Verified Certificate",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Extension of Time (EOT) calculations and critical path delay methodologies",
+      "Quantum variation costing, rate breakdown analysis, and loss of productivity assessments",
+      "Alternative Dispute Resolution (ADR), mediation tactics, and dispute board advocacy",
+      "Contractual notice compliance, FIDIC, NEC, and standard commercial contract administration",
+      "Contemporary record-keeping systems and delay disruption claim architectures",
+      "Liquidated damages mitigation and commercial risk apportionment strategies"
+    ],
+    "paragraphs": [
+      "Contract and Claims Management is an advanced, 100% self-paced vocational masterclass engineered for commercial managers, project directors, contract administrators, and dispute resolution specialists seeking complete tactical mastery over contractual risk and claim settlement.",
+      "Modern construction and commercial projects involve complex risk matrices, multi-party dependencies, and high-value variation disputes. This comprehensive 20-day curriculum bridges high-level contract law with frontline site engineering and quantity surveying reality, teaching learners how to rigorously calculate Extension of Time (EOT), dissect concurrent delays, substantiate disruption claims, and perform defensible variation costings.",
+      "Through structured video tutorials, downloadable contractual notice templates, EOT calculation models, and dispute resolution frameworks, learners develop the independent acumen required to safeguard commercial interests, minimize project exposures, and execute alternative dispute resolutions with unwavering professionalism."
+    ],
+    "objectives": [
+      "Master precise Extension of Time (EOT) calculations and critical path delay analysis methods",
+      "Structure defensible delay, disruption, and variation claims in full compliance with contractual notice provisions",
+      "Execute comprehensive quantum and variation costings with transparent substantiation",
+      "Navigate Alternative Dispute Resolution (ADR) processes including negotiation, mediation, and adjudication",
+      "Implement rigorous contract administration and contemporary record-keeping systems to prevent commercial loss"
+    ],
+    "keyTopics": [
+      "Contract Administration",
+      "Extension of Time (EOT)",
+      "Delay & Disruption Analysis",
+      "Variation Costing",
+      "Alternative Dispute Resolution",
+      "Risk Allocation",
+      "Quantum Substantiation",
+      "Commercial Negotiation"
+    ],
+    "targetAudience": [
+      "Contract Managers, Commercial Directors, and Project Managers handling high-stakes contracts",
+      "Quantity Surveyors, Cost Engineers, and Billing Specialists managing variations and claims",
+      "Site Engineers, Project Planners, and Schedulers evaluating critical path delays",
+      "Legal Advisors, Consultants, and Engineers seeking specialized practical claim management credentials"
+    ],
+    "prerequisites": [
+      "None (100% Independent Advanced Vocational Skill Course)",
+      "Basic understanding of project workflows, contracts, or commercial operations is helpful",
+      "Device with internet access for streaming pre-recorded video modules and accessing PDF guides"
+    ],
+    "careerBenefits": [
+      "Gain in-demand commercial expertise to command leadership roles in contract and claims administration",
+      "Acquire proven analytical blueprints for calculating delays, costings, and dispute substantiations",
+      "Protect multi-crore project budgets through proactive contract risk mitigation",
+      "Earn a verifiable Certificate of Completion in Contract and Claims Management from Elite Toolistic"
+    ],
+    "dayWiseCurriculum": [
+      "Contract Formation & Administration Frameworks: Interpretation of standard contract clauses, risk distribution, and employer/contractor obligations under FIDIC & standard forms.",
+      "Extension of Time (EOT) Principles & Methodologies: Contractual grounds for EOT, prevention principle, time-at-large implications, and statutory requirements.",
+      "Critical Path Delay Analysis Techniques: Impacted As-Planned, As-Built Critical Path, Time Impact Analysis (TIA), and collapsed as-built methods.",
+      "Concurrent Delays & Pacing: Identifying dominant causes, apportioning delay responsibility, and evaluating excusable vs. non-excusable delays.",
+      "Variation Costing & Valuation Principles: Measuring direct costs, indirect overheads, disruption factors, loss of productivity calculations, and rate break-downs.",
+      "Alternative Dispute Resolution (ADR) & Claim Settlement: Structuring claim narratives, evidence assembly, mediation, conciliation, and dispute board proceedings."
+    ],
+    "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Contract%20and%20Claims%20Management.webp"
   },
   "construction-claim-management-dispute-resolution-prep": {
     "title": "Construction Claim Management & Dispute Resolution Prep",
@@ -2791,11 +3720,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Construction Claim Management & Dispute Resolution Prep",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Construction%20Claim%20Management%20&%20Dispute%20Resolution%20Prep%202.webp"
   },
   "agile-frameworks-scrum-for-construction-management": {
     "title": "Agile Frameworks & Scrum for Construction Management",
@@ -2845,11 +3775,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Agile Frameworks & Scrum for Construction Management",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Agile%20Frameworks%20&%20Scrum%20for%20Construction%20Management%202.jpg"
   },
   "subcontractor-management-site-logistics-mastery": {
     "title": "Subcontractor Management & Site Logistics Mastery",
@@ -2899,11 +3830,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Subcontractor Management & Site Logistics Mastery",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Subcontractor%20Management%20&%20Site%20Logistics%20Mastery%201.jpeg"
   },
   "construction-micro-scheduling-daily-work-progress-tracking": {
     "title": "Construction Micro-Scheduling & Daily Work Progress Tracking",
@@ -2953,11 +3885,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Construction Micro-Scheduling & Daily Work Progress Tracking",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Construction%20Micro-Scheduling%20&%20Daily%20Work%20Progress%20Tracking%202.webp"
   },
   "cash-flow-management-capital-allocation-for-builders": {
     "title": "Cash Flow Management & Capital Allocation for Builders",
@@ -3007,11 +3940,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Cash Flow Management & Capital Allocation for Builders",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Cash%20Flow%20Management%20&%20Capital%20Allocation%20for%20Builders%202.webp"
   },
   "construction-site-operations-supervisor-foundations": {
     "title": "Construction Site Operations & Supervisor Foundations",
@@ -3061,11 +3995,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Construction Site Operations & Supervisor Foundations",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Construction%20Site%20Operations%20&%20Supervisor%20Foundations%202.webp"
   },
   "heavy-equipment-fleet-management-operations": {
     "title": "Heavy Equipment Fleet Management Operations",
@@ -3115,11 +4050,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Heavy Equipment Fleet Management Operations",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Heavy%20Equipment%20Fleet%20Management%20Operations%202.png"
   },
   "construction-quality-control-site-inspection-frameworks": {
     "title": "Construction Quality Control & Site Inspection Frameworks",
@@ -3169,11 +4105,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Construction Quality Control & Site Inspection Frameworks",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Construction%20Quality%20Control%20&%20Site%20Inspection%20Frameworks%202.png"
   },
   "site-layout-land-surveying-tools-levelling-operations": {
     "title": "Site Layout, Land Surveying Tools & Levelling Operations",
@@ -3223,11 +4160,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Site Layout, Land Surveying Tools & Levelling Operations",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Site%20Layout,%20Land%20Surveying%20Tools%20&%20Levelling%20Operations%20%202.jpg"
   },
   "construction-material-storage-waste-reduction-storekeeping": {
     "title": "Construction Material Storage, Waste Reduction & Storekeeping",
@@ -3277,11 +4215,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Construction Material Storage, Waste Reduction & Storekeeping",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Construction%20Material%20Storage,%20Waste%20Reduction%20&%20Storekeeping%202.png"
   },
   "excavation-shoring-deep-foundation-site-coordination": {
     "title": "Excavation, Shoring & Deep Foundation Site Coordination",
@@ -3331,11 +4270,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Excavation, Shoring & Deep Foundation Site Coordination",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Excavation,%20Shoring%20&%20Deep%20Foundation%20Site%20Coordination%20%202.webp"
   },
   "scaffolding-safety-erection-control-high-rise-access-planning": {
     "title": "Scaffolding Safety, Erection Control & High-Rise Access Planning",
@@ -3385,11 +4325,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Scaffolding Safety, Erection Control & High-Rise Access Planning",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Scaffolding%20Safety,%20Erection%20Control%20&%20High-Rise%20Access%20Planning%20%201.webp"
   },
   "construction-site-water-management-dewatering-systems": {
     "title": "Construction Site Water Management & Dewatering Systems",
@@ -3439,11 +4380,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Construction Site Water Management & Dewatering Systems",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Construction%20Site%20Water%20Management%20&%20Dewatering%20Systems%201.jpg"
   },
   "demolition-planning-structural-dismantling-salvage-management": {
     "title": "Demolition Planning, Structural Dismantling & Salvage Management",
@@ -3493,11 +4435,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Demolition Planning, Structural Dismantling & Salvage Management",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Demolition%20Planning,%20Structural%20Dismantling%20&%20Salvage%20Management%202.jpeg"
   },
   "labour-productivity-management-on-site-performance-tracking": {
     "title": "Labour Productivity Management & On-Site Performance Tracking",
@@ -3547,11 +4490,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Labour Productivity Management & On-Site Performance Tracking",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Labour%20Productivity%20Management%20&%20On-Site%20Performance%20Tracking%201.png"
   },
   "temporary-structures-site-infrastructure-layout-planning": {
     "title": "Temporary Structures & Site Infrastructure Layout Planning",
@@ -3601,11 +4545,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Temporary Structures & Site Infrastructure Layout Planning",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Temporary%20Structures%20&%20Site%20Infrastructure%20Layout%20Planning%201.jpg"
   },
   "construction-site-utilities-temporary-power-water-setup": {
     "title": "Construction Site Utilities & Temporary Power/Water Setup",
@@ -3655,11 +4600,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Construction Site Utilities & Temporary Power/Water Setup",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Construction%20Site%20Utilities%20&%20Temporary%20Poweror%20Water%20Setup%202.jpg"
   },
   "bim-building-information-modeling-software-coordination": {
     "title": "BIM (Building Information Modeling) Software Coordination",
@@ -3709,11 +4655,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in BIM (Building Information Modeling) Software Coordination",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/BIM%20(Building%20Information%20Modeling)%20Software%20Coordination%202.webp"
   },
   "advanced-blueprint-architectural-drawing-interpretation": {
     "title": "Advanced Blueprint & Architectural Drawing Interpretation",
@@ -3763,11 +4710,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Advanced Blueprint & Architectural Drawing Interpretation",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Advanced%20Blueprint%20&%20Architectural%20Drawing%20Interpretation%202.jpg"
   },
   "pre-engineered-building-peb-design-and-assembly-principles": {
     "title": "Pre-Engineered Building (PEB) Design and Assembly Principles",
@@ -3817,11 +4765,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Pre-Engineered Building (PEB) Design and Assembly Principles",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Pre-Engineered%20Building%20(PEB)%20Design%20and%20Assembly%20Principles%201.webp"
   },
   "structural-drawing-verification-for-site-engineers": {
     "title": "Structural Drawing Verification for Site Engineers",
@@ -3871,11 +4820,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Structural Drawing Verification for Site Engineers",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Structural%20Drawing%20Verification%20for%20Site%20Engineers%201.png"
   },
   "mep-mechanical-electrical-plumbing-drawing-coordination": {
     "title": "MEP (Mechanical, Electrical, Plumbing) Drawing Coordination",
@@ -3925,11 +4875,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in MEP (Mechanical, Electrical, Plumbing) Drawing Coordination",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/MEP%20(Mechanical,%20Electrical,%20Plumbing)%20Drawing%20Coordination%201.webp"
   },
   "as-built-drawing-documentation-handover-report-drafting": {
     "title": "As-Built Drawing Documentation & Handover Report Drafting",
@@ -3979,11 +4930,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in As-Built Drawing Documentation & Handover Report Drafting",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/As-Built%20Drawing%20Documentation%20&%20Handover%20Report%20Drafting%202.jpg"
   },
   "construction-standard-operating-procedure-sop-writing": {
     "title": "Construction Standard Operating Procedure (SOP) Writing",
@@ -4033,11 +4985,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Construction Standard Operating Procedure (SOP) Writing",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Construction%20Standard%20Operating%20Procedure%20(SOP)%20Writing%202.png"
   },
   "digital-document-control-daily-progress-report-dpr-systems": {
     "title": "Digital Document Control & Daily Progress Report (DPR) Systems",
@@ -4087,11 +5040,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Digital Document Control & Daily Progress Report (DPR) Systems",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Digital%20Document%20Control%20&%20Daily%20Progress%20Report%202.webp"
   },
   "using-excel-for-construction-bar-bending-schedules-bbs": {
     "title": "Using Excel for Construction Bar Bending Schedules (BBS)",
@@ -4141,11 +5095,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Using Excel for Construction Bar Bending Schedules (BBS)",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Using%20Excel%20for%20Construction%20Bar%20Bending%20Schedules%20(BBS)%201.webp"
   },
   "revit-architecture-foundations-for-project-managers": {
     "title": "Revit Architecture Foundations for Project Managers",
@@ -4195,11 +5150,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Revit Architecture Foundations for Project Managers",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Revit%20Architecture%20Foundations%20for%20Project%20Managers%201.avif"
   },
   "autocad-basics-for-construction-site-supervisors": {
     "title": "AutoCAD Basics for Construction Site Supervisors",
@@ -4249,11 +5205,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in AutoCAD Basics for Construction Site Supervisors",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/AutoCAD%20Basics%20for%20Construction%20Site%20Supervisors%20%202.webp"
   },
   "concrete-technology-modern-formwork-applications": {
     "title": "Concrete Technology & Modern Formwork Applications",
@@ -4303,11 +5260,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Concrete Technology & Modern Formwork Applications",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Concrete%20Technology%20&%20Modern%20Formwork%20Applications%20%202.webp"
   },
   "interior-fit-out-commercial-finishing-project-coordination": {
     "title": "Interior Fit-Out & Commercial Finishing Project Coordination",
@@ -4357,11 +5315,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Interior Fit-Out & Commercial Finishing Project Coordination",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Interior%20Fit-Out%20&%20Commercial%20Finishing%20Project%20Coordination%202.png"
   },
   "sustainable-building-materials-green-construction-intro": {
     "title": "Sustainable Building Materials & Green Construction Intro",
@@ -4411,11 +5370,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Sustainable Building Materials & Green Construction Intro",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Sustainable%20Building%20Materials%20&%20Green%20Construction%20Intro%201.webp"
   },
   "residential-property-development-foundations": {
     "title": "Residential Property Development Foundations",
@@ -4465,11 +5425,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Residential Property Development Foundations",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Residential%20Property%20Development%20Foundations%201.webp"
   },
   "waterproofing-technology-materials-selection-application": {
     "title": "Waterproofing Technology: Materials, Selection & Application",
@@ -4519,11 +5480,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Waterproofing Technology: Materials, Selection & Application",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Waterproofing%20Technology%20Materials,%20Selection%20&%20Application%201.jpg"
   },
   "advanced-flooring-systems-tiling-project-inspection": {
     "title": "Advanced Flooring Systems & Tiling Project Inspection",
@@ -4573,11 +5535,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Advanced Flooring Systems & Tiling Project Inspection",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Advanced%20Flooring%20Systems%20&%20Tiling%20Project%20Inspection%202.webp"
   },
   "fa-ade-engineering-commercial-glazing-installation-systems": {
     "title": "Façade Engineering & Commercial Glazing Installation Systems",
@@ -4627,11 +5590,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Façade Engineering & Commercial Glazing Installation Systems",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Fa%C3%A7ade%20Engineering%20&%20Commercial%20Glazing%20Installation%20Systems%20%202.webp"
   },
   "precast-concrete-elements-manufacturing-erection-control": {
     "title": "Precast Concrete Elements: Manufacturing & Erection Control",
@@ -4681,11 +5645,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Precast Concrete Elements: Manufacturing & Erection Control",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Precast%20Concrete%20Elements%20Manufacturing%20&%20Erection%20Control%201.webp"
   },
   "drywall-partitioning-acoustic-insulation-project-coordination": {
     "title": "Drywall Partitioning & Acoustic Insulation Project Coordination",
@@ -4735,11 +5700,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Drywall Partitioning & Acoustic Insulation Project Coordination",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Drywall%20Partitioning%20&%20Acoustic%20Insulation%20Project%20Coordination%202.webp"
   },
   "road-pavement-construction-materials-field-execution": {
     "title": "Road & Pavement Construction Materials & Field Execution",
@@ -4789,11 +5755,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Road & Pavement Construction Materials & Field Execution",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Road%20&%20Pavement%20Construction%20Materials%20&%20Field%20Execution%201.webp"
   },
   "building-structural-repair-retrofitting-rehabilitation-basics": {
     "title": "Building Structural Repair, Retrofitting & Rehabilitation Basics",
@@ -4843,11 +5810,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Building Structural Repair, Retrofitting & Rehabilitation Basics",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Building%20Structural%20Repair,%20Retrofitting%20&%20Rehabilitation%20Basics%20%202.webp"
   },
   "landscape-construction-engineering-external-site-works": {
     "title": "Landscape Construction Engineering & External Site Works",
@@ -4897,11 +5865,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Landscape Construction Engineering & External Site Works",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Landscape%20Construction%20Engineering%20&%20External%20Site%20Works%201.webp"
   },
   "smart-home-automation-iot-hardware-site-integration": {
     "title": "Smart Home Automation & IoT Hardware Site Integration",
@@ -4951,11 +5920,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Smart Home Automation & IoT Hardware Site Integration",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Smart%20Home%20Automation%20&%20IoT%20Hardware%20Site%20Integration%201.png"
   },
   "modular-kitchen-wardrobe-joinery-project-management": {
     "title": "Modular Kitchen & Wardrobe Joinery Project Management",
@@ -5005,11 +5975,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Modular Kitchen & Wardrobe Joinery Project Management",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Modular%20Kitchen%20&%20Wardrobe%20Joinery%20Project%20Management%201.webp"
   },
   "advanced-microsoft-excel-data-dashboarding-for-operations": {
     "title": "Advanced Microsoft Excel & Data Dashboarding for Operations",
@@ -5059,11 +6030,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Advanced Microsoft Excel & Data Dashboarding for Operations",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Advanced%20Microsoft%20Excel%20&%20Data%20Dashboarding%20for%20Operations.png"
   },
   "supply-chain-logistics-warehouse-inventory-management": {
     "title": "Supply Chain Logistics & Warehouse Inventory Management",
@@ -5113,11 +6085,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Supply Chain Logistics & Warehouse Inventory Management",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Supply%20Chain%20Logistics%20&%20Warehouse%20Inventory%20Management%20%202.webp"
   },
   "vendor-management-strategic-procurement-operations": {
     "title": "Vendor Management & Strategic Procurement Operations",
@@ -5167,11 +6140,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Vendor Management & Strategic Procurement Operations",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Vendor%20Management%20&%20Strategic%20Procurement%20Operations%201.jpg"
   },
   "agile-frameworks-scrum-basics-for-non-tech-operations": {
     "title": "Agile Frameworks & Scrum Basics for Non-Tech Operations",
@@ -5221,11 +6195,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Agile Frameworks & Scrum Basics for Non-Tech Operations",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Agile%20Frameworks%20&%20Scrum%20Basics%20for%20Non-Tech%20Operations%202.webp"
   },
   "business-process-mapping-workflow-optimization-blueprint": {
     "title": "Business Process Mapping & Workflow Optimization Blueprint",
@@ -5275,11 +6250,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Business Process Mapping & Workflow Optimization Blueprint",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Business%20Process%20Mapping%20&%20Workflow%20Optimization%20Blueprint%202.webp"
   },
   "lean-six-sigma-foundations-for-operational-excellence": {
     "title": "Lean Six Sigma Foundations for Operational Excellence",
@@ -5329,11 +6305,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Lean Six Sigma Foundations for Operational Excellence",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Lean%20Six%20Sigma%20Foundations%20for%20Operational%20Excellence%201.jpg"
   },
   "customer-success-operations-account-retention-strategies": {
     "title": "Customer Success Operations & Account Retention Strategies",
@@ -5383,11 +6360,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Customer Success Operations & Account Retention Strategies",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Customer%20Success%20Operations%20&%20Account%20Retention%20Strategies%20%202.jpg"
   },
   "key-account-management-client-relations-frameworks": {
     "title": "Key Account Management & Client Relations Frameworks",
@@ -5437,11 +6415,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Key Account Management & Client Relations Frameworks",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Key%20Account%20Management%20&%20Client%20Relations%20Frameworks%201.webp"
   },
   "project-management-essentials-for-operational-teams": {
     "title": "Project Management Essentials for Operational Teams",
@@ -5491,11 +6470,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Project Management Essentials for Operational Teams",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Project%20Management%20Essentials%20for%20Operational%20Teams%20%201.webp"
   },
   "enterprise-resource-planning-erp-software-navigation-basics": {
     "title": "Enterprise Resource Planning (ERP) Software Navigation Basics",
@@ -5545,11 +6525,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Enterprise Resource Planning (ERP) Software Navigation Basics",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Enterprise%20Resource%20Planning%20(ERP)%20Software%20Navigation%20Basics%202.jpg"
   },
   "data-analytics-for-operations-using-powerbi-and-tableau": {
     "title": "Data Analytics for Operations Using PowerBI and Tableau",
@@ -5599,11 +6580,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Data Analytics for Operations Using PowerBI and Tableau",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Data%20Analytics%20for%20Operations%20Using%20PowerBI%20and%20Tableau%202.webp"
   },
   "quality-assurance-qa-and-process-control-frameworks": {
     "title": "Quality Assurance (QA) and Process Control Frameworks",
@@ -5653,11 +6635,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Quality Assurance (QA) and Process Control Frameworks",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Construction%20Quality%20Control%20&%20Site%20Inspection%20Frameworks%202.png"
   },
   "change-management-frameworks-for-operational-restructuring": {
     "title": "Change Management Frameworks for Operational Restructuring",
@@ -5707,11 +6690,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Change Management Frameworks for Operational Restructuring",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Change%20Management%20Frameworks%20for%20Operational%20Restructuring%202.jpg"
   },
   "business-continuity-planning-disaster-recovery-workflows": {
     "title": "Business Continuity Planning & Disaster Recovery Workflows",
@@ -5761,11 +6745,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Business Continuity Planning & Disaster Recovery Workflows",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Business%20Continuity%20Planning%20&%20Disaster%20Recovery%20Workflows%202.jpg"
   },
   "cross-border-trade-logistics-custom-clearance-operations": {
     "title": "Cross-Border Trade Logistics & Custom Clearance Operations",
@@ -5815,11 +6800,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Cross-Border Trade Logistics & Custom Clearance Operations",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Cross-Border%20Trade%20Logistics%20&%20Custom%20Clearance%20Operations%202.jpg"
   },
   "corporate-retail-operations-store-management-systems": {
     "title": "Corporate Retail Operations & Store Management Systems",
@@ -5869,11 +6855,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Corporate Retail Operations & Store Management Systems",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Corporate%20Retail%20Operations%20&%20Store%20Management%20Systems%20%202.webp"
   },
   "b2b-service-operations-management-client-sla-tracking": {
     "title": "B2B Service Operations Management & Client SLA Tracking",
@@ -5923,11 +6910,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in B2B Service Operations Management & Client SLA Tracking",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/B2B%20Service%20Operations%20Management%20&%20Client%20SLA%20Tracking%202.jpg"
   },
   "digital-product-operations-lifecycle-coordination": {
     "title": "Digital Product Operations & Lifecycle Coordination",
@@ -5977,11 +6965,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Digital Product Operations & Lifecycle Coordination",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Digital%20Product%20Operations%20&%20Lifecycle%20Coordination%20%202.jpg"
   },
   "e-commerce-operations-supply-chain-fulfillment-tactics": {
     "title": "E-Commerce Operations & Supply Chain Fulfillment Tactics",
@@ -6031,11 +7020,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in E-Commerce Operations & Supply Chain Fulfillment Tactics",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/E-Commerce%20Operations%20&%20Supply%20Chain%20Fulfillment%20Tactics%202.jpg"
   },
   "risk-mitigation-internal-control-audit-for-operations-managers": {
     "title": "Risk Mitigation & Internal Control Audit for Operations Managers",
@@ -6085,11 +7075,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Risk Mitigation & Internal Control Audit for Operations Managers",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Risk%20Mitigation%20&%20Internal%20Control%20Audit%20for%20Operations%20Managers%201.jpg"
   },
   "strategic-facility-optimization-resource-budgeting": {
     "title": "Strategic Facility Optimization & Resource Budgeting",
@@ -6139,11 +7130,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Strategic Facility Optimization & Resource Budgeting",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Strategic%20Facility%20Optimization%20&%20Resource%20Budgeting%20%201.jpg"
   },
   "root-cause-analysis-operational-bottleneck-troubleshooting": {
     "title": "Root-Cause Analysis & Operational Bottleneck Troubleshooting",
@@ -6193,11 +7185,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Root-Cause Analysis & Operational Bottleneck Troubleshooting",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Root-Cause%20Analysis%20&%20Operational%20Bottleneck%20Troubleshooting%201.jpg"
   },
   "operational-dashboard-design-performance-kpi-mapping": {
     "title": "Operational Dashboard Design & Performance KPI Mapping",
@@ -6247,11 +7240,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Operational Dashboard Design & Performance KPI Mapping",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Operational%20Dashboard%20Design%20&%20Performance%20KPI%20Mapping%201.jpg"
   },
   "b2b-client-onboarding-service-delivery-workflows": {
     "title": "B2B Client Onboarding & Service Delivery Workflows",
@@ -6301,11 +7295,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in B2B Client Onboarding & Service Delivery Workflows",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/B2B%20Client%20Onboarding%20&%20Service%20Delivery%20Workflows%202.jpg"
   },
   "fleet-logistics-optimization-last-mile-delivery-planning": {
     "title": "Fleet Logistics Optimization & Last-Mile Delivery Planning",
@@ -6355,11 +7350,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Fleet Logistics Optimization & Last-Mile Delivery Planning",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Fleet%20Logistics%20Optimization%20&%20Last-Mile%20Delivery%20Planning%20%202.jpg"
   },
   "corporate-standard-operating-procedure-sop-deployment": {
     "title": "Corporate Standard Operating Procedure (SOP) Deployment",
@@ -6409,11 +7405,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Corporate Standard Operating Procedure (SOP) Deployment",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Corporate%20Standard%20Operating%20Procedure%20(SOP)%20Deployment%20%202.jpg"
   },
   "incident-management-operational-escalation-engineering": {
     "title": "Incident Management & Operational Escalation Engineering",
@@ -6463,11 +7460,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Incident Management & Operational Escalation Engineering",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Incident%20Management%20&%20Operational%20Escalation%20Engineering%20%202.png"
   },
   "agile-scaling-frameworks-for-cross-departmental-work": {
     "title": "Agile Scaling Frameworks for Cross-Departmental Work",
@@ -6517,11 +7515,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Agile Scaling Frameworks for Cross-Departmental Work",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Agile%20Scaling%20Frameworks%20for%20Cross-Departmental%20Work%201.jpg"
   },
   "third-party-logistics-3pl-vendor-performance-auditing": {
     "title": "Third-Party Logistics (3PL) & Vendor Performance Auditing",
@@ -6571,11 +7570,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Third-Party Logistics (3PL) & Vendor Performance Auditing",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Third-Party%20Logistics%20(3PL)%20&%20Vendor%20Performance%20Auditing%201.jpg"
   },
   "enterprise-assets-inventory-valuation-methodologies": {
     "title": "Enterprise Assets & Inventory Valuation Methodologies",
@@ -6625,11 +7625,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Enterprise Assets & Inventory Valuation Methodologies",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Supply%20Chain%20Logistics%20&%20Warehouse%20Inventory%20Management%20%202.webp"
   },
   "predictive-capacity-planning-workforce-operations": {
     "title": "Predictive Capacity Planning & Workforce Operations",
@@ -6679,11 +7680,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Predictive Capacity Planning & Workforce Operations",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Predictive%20Capacity%20Planning%20&%20Workforce%20Operations%201.webp"
   },
   "green-supply-chain-carbon-neutral-operations-basics": {
     "title": "Green Supply Chain & Carbon-Neutral Operations Basics",
@@ -6733,11 +7735,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Green Supply Chain & Carbon-Neutral Operations Basics",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Green%20Supply%20Chain%20&%20Carbon-Neutral%20Operations%20Basics%202.jpg"
   },
   "corporate-relocation-logistics-infrastructure-set-up": {
     "title": "Corporate Relocation Logistics & Infrastructure Set Up",
@@ -6787,11 +7790,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Corporate Relocation Logistics & Infrastructure Set Up",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Corporate%20Relocation%20Logistics%20&%20Infrastructure%20Set%20Up%202.jpg"
   },
   "digital-workspace-optimization-automation-for-admin-teams": {
     "title": "Digital Workspace Optimization: Automation for Admin Teams",
@@ -6841,11 +7845,12 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Digital Workspace Optimization: Automation for Admin Teams",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Digital%20Workspace%20Optimization%20%20Automation%20for%20Admin%20Teams%202.jpg"
   },
   "crisis-operations-management-business-stabilization": {
     "title": "Crisis Operations Management & Business Stabilization",
@@ -6895,2283 +7900,2498 @@ export const new100CoursesDetailMap = {
       "Distinguish yourself with specialized vocational expertise in Crisis Operations Management & Business Stabilization",
       "Significantly enhance operational efficiency and professional throughput",
       "Open new promotional and organizational advancement pathways",
-      "Earn a verified certificate of completion from PMI Services"
+      "Earn a verified certificate of completion from ELITE TOOLISTIC"
     ],
     "dayWiseCurriculum": [],
     "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
-    "affiliationRequirements": "None (100% Independent Vocational Skill Course)"
-  },
-  "additional-training-hours": {
-    "id": "additional-training-hours",
-    "title": "Additional Training Hours",
-    "price": "INR 25,000",
-    "maxPrice": "₹25,000",
-    "duration": "Flexible Hours",
-    "category": "Add-on Services",
-    "overview": {
-      "badge": "Add-on",
-      "level": "Flexible Hours",
-      "duration": "Flexible Hours",
-      "description": "Supplementary one-on-one or group coaching hours with senior instructors for customized skill reinforcement and live technical troubleshooting."
-    },
-    "learningOutcomes": [
-      "Targeted one-on-one coaching with senior industry practitioners",
-      "Real-time technical troubleshooting and project error resolution",
-      "Customized skill reinforcement aligned with corporate requirements",
-      "Hands-on guidance for portfolio projects and exam preparation"
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Skill Gap Assessment",
-        "topics": [
-          "Custom diagnostic review",
-          "Identifying technical bottlenecks",
-          "Personalized study plan"
-        ]
-      },
-      {
-        "module": "Module 2: Live Instructor Coaching",
-        "topics": [
-          "1-on-1 practical execution",
-          "Real-world project debugging",
-          "Advanced Q&A"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Enrolled students needing extra help",
-      "Working professionals facing live project issues",
-      "Certification candidates preparing for exams"
-    ],
-    "certification": {
-      "title": "Add-on Completion Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Recognized Skill Support Program"
-    }
-  },
-  "expert-guidance-and-mentoring": {
-    "id": "expert-guidance-and-mentoring",
-    "title": "Expert Guidance & Mentoring",
-    "price": "INR 20,000",
-    "maxPrice": "₹20,000",
-    "duration": "Flexible Mentorship",
-    "category": "Add-on Services",
-    "overview": {
-      "badge": "Add-on",
-      "level": "Flexible Mentorship",
-      "duration": "Flexible Mentorship",
-      "description": "1-on-1 strategic mentorship sessions with senior executive mentors for career trajectory planning, portfolio auditing, and leadership coaching."
-    },
-    "learningOutcomes": [
-      "Personalized executive career trajectory planning",
-      "Professional portfolio and resume auditing by industry leaders",
-      "High-stakes interview preparation and mock board presentations",
-      "Strategic networking and executive leadership coaching"
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Career Architecture",
-        "topics": [
-          "Portfolio & CV audit",
-          "Personal branding evaluation",
-          "Target role alignment"
-        ]
-      },
-      {
-        "module": "Module 2: Strategic Mentorship",
-        "topics": [
-          "Executive presence coaching",
-          "Mock interview simulations",
-          "Salary negotiation tactics"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Career switchers and aspirants",
-      "Senior managers aiming for executive roles",
-      "Freelancers and consultants building authority"
-    ],
-    "certification": {
-      "title": "Executive Mentorship Endorsement",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Recognized Skill Support Program"
-    }
-  },
-  "examination-assistance": {
-    "id": "examination-assistance",
-    "title": "Examination Assistance",
-    "price": "INR 15,000",
-    "maxPrice": "₹15,000",
-    "duration": "Dedicated Support",
-    "category": "Add-on Services",
-    "overview": {
-      "badge": "Add-on",
-      "level": "Dedicated Support",
-      "duration": "Dedicated Support",
-      "description": "Specialized examination support including mock test breakdowns, study blueprint reviews, portal setup, and priority certification processing."
-    },
-    "learningOutcomes": [
-      "Comprehensive exam blueprint reviews and high-yield question breakdowns",
-      "Full mock examination simulations under timed test conditions",
-      "Exam portal technical onboarding and login assistance",
-      "Fast-tracked priority digital certificate issuance"
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Examination Preparation",
-        "topics": [
-          "Blueprint analysis",
-          "High-probability question review",
-          "Time-management strategies"
-        ]
-      },
-      {
-        "module": "Module 2: Portal & Verification",
-        "topics": [
-          "Portal technical setup",
-          "Mock test submission",
-          "Instant certificate verification setup"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "All students preparing for final certification exams",
-      "Working professionals needing fast-track verification",
-      "Candidates seeking structured mock testing"
-    ],
-    "certification": {
-      "title": "Priority Certification Clearance",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Recognized Skill Support Program"
-    }
-  },
-  "construction-project-management": {
-    "id": "construction-project-management",
-    "title": "Construction Project Management",
-    "price": "INR 32,000",
-    "maxPrice": "₹32,000",
-    "duration": "30 hours",
-    "category": "Construction: Site Operations & Safety",
-    "overview": {
-      "badge": "Advanced",
-      "level": "Advanced",
-      "duration": "30 hours",
-      "description": "Master the complete lifecycle of construction projects—from scheduling and cost estimation to safety standards, workforce coordination, and successful delivery."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Construction Project Management core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Construction Project Management Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "energy-management-certification": {
-    "id": "energy-management-certification",
-    "title": "Energy Management Certification",
-    "price": "INR 55,000",
-    "maxPrice": "₹55,000",
-    "duration": "30 hours",
-    "category": "Construction: Materials, Finishes & Tech",
-    "overview": {
-      "badge": "Advanced",
-      "level": "Advanced",
-      "duration": "30 hours",
-      "description": "Develop comprehensive expertise in energy efficiency, sustainability auditing, resource optimization, and green engineering compliance standards."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Energy Management Certification core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Energy Management Certification Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "certified-commercial-contracts-manager": {
-    "id": "certified-commercial-contracts-manager",
-    "title": "Certified Commercial Contracts Manager",
-    "price": "INR 28,000",
-    "maxPrice": "₹28,000",
-    "duration": "30 hours",
-    "category": "Corporate Operations & Logistics",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "30 hours",
-      "description": "Master commercial contract drafting, risk assessment, vendor negotiations, procurement legalities, and seamless contract lifecycle management."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Certified Commercial Contracts Manager core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Certified Commercial Contracts Manager Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "advanced-civil-execution": {
-    "id": "advanced-civil-execution",
-    "title": "Advanced Civil Execution",
-    "price": "INR 36,000",
-    "maxPrice": "₹36,000",
-    "duration": "50 hours",
-    "category": "Construction: Site Operations & Safety",
-    "overview": {
-      "badge": "Advanced",
-      "level": "Advanced",
-      "duration": "50 hours",
-      "description": "Master on-site execution, structural monitoring, concrete technology, and project delivery systems for heavy infrastructure construction."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Advanced Civil Execution core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Advanced Civil Execution Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "projects-in-controlled-environments": {
-    "id": "projects-in-controlled-environments",
-    "title": "Projects IN Controlled Environments",
-    "price": "INR 45,000",
-    "maxPrice": "₹45,000",
-    "duration": "30 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Advanced",
-      "level": "Advanced",
-      "duration": "30 hours",
-      "description": "Learn structured project management methodologies to manage business transformation, mitigate risks, and control complex environments."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Projects IN Controlled Environments core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Projects IN Controlled Environments Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "contract-and-claims-management": {
-    "id": "contract-and-claims-management",
-    "title": "Contract and Claims Management",
-    "price": "INR 30,000",
-    "maxPrice": "₹30,000",
-    "duration": "25 hours",
-    "category": "Corporate Operations & Logistics",
-    "overview": {
-      "badge": "Advanced",
-      "level": "Advanced",
-      "duration": "25 hours",
-      "description": "Manage complex project variations, dispute resolution, contract claims, cost overruns, and litigation prevention systems."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Contract and Claims Management core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Contract and Claims Management Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "self-confidence-building-training": {
-    "id": "self-confidence-building-training",
-    "title": "Self-Confidence Building Training",
-    "price": "INR 25,000",
-    "maxPrice": "₹25,000",
-    "duration": "40 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Beginner",
-      "level": "Beginner",
-      "duration": "40 hours",
-      "description": "Conquer imposter syndrome, build unwavering self-belief, master body language, and project presence in public or professional forums."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Self-Confidence Building Training core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Self-Confidence Building Training Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "body-language-expert-training": {
-    "id": "body-language-expert-training",
-    "title": "Body Language Expert Training",
-    "price": "INR 48,000",
-    "maxPrice": "₹48,000",
-    "duration": "25 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "25 hours",
-      "description": "Decode non-verbal cues, identify micro-expressions, master body alignment, and leverage non-verbal persuasion in executive negotiations."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Body Language Expert Training core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Body Language Expert Training Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "relationship-coaching-training": {
-    "id": "relationship-coaching-training",
-    "title": "Relationship Coaching Training",
-    "price": "INR 24,000",
-    "maxPrice": "₹24,000",
-    "duration": "40 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "40 hours",
-      "description": "Master relationship coaching methodologies, active listening, conflict resolution, emotional intimacy models, and build a coaching practice."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Relationship Coaching Training core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Relationship Coaching Training Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "ai-productivity-power-up": {
-    "id": "ai-productivity-power-up",
-    "title": "AI Productivity Power-Up",
-    "price": "INR 38,000",
-    "maxPrice": "₹38,000",
-    "duration": "10 hours",
-    "category": "AI & Modern Workflows",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "10 hours",
-      "description": "Supercharge your efficiency by integrating Generative AI, ChatGPT, Midjourney, and automation tools into your daily professional workflows."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of AI Productivity Power-Up core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "AI Productivity Power-Up Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "resilience-coach-training": {
-    "id": "resilience-coach-training",
-    "title": "Resilience Coach Training",
-    "price": "INR 22,000",
-    "maxPrice": "₹22,000",
-    "duration": "50 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Advanced",
-      "level": "Advanced",
-      "duration": "50 hours",
-      "description": "Learn cognitive restructuring, stress inoculation techniques, emotional regulation, and guide others through crisis and career setbacks."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Resilience Coach Training core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Resilience Coach Training Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "personal-branding-strategist-training": {
-    "id": "personal-branding-strategist-training",
-    "title": "Personal Branding Strategist Training",
-    "price": "INR 65,000",
-    "maxPrice": "₹65,000",
-    "duration": "30 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Advanced",
-      "level": "Advanced",
-      "duration": "30 hours",
-      "description": "Learn content strategy, LinkedIn optimization, public relation mechanics, and brand positioning to establish executive authority."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Personal Branding Strategist Training core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Personal Branding Strategist Training Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "decision-making-mastery-training": {
-    "id": "decision-making-mastery-training",
-    "title": "Decision Making Mastery Training",
-    "price": "INR 25,000",
-    "maxPrice": "₹25,000",
-    "duration": "10 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "10 hours",
-      "description": "Mitigate cognitive biases, master statistical decision matrices, and develop rapid operational resolution strategies in high-stakes environments."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Decision Making Mastery Training core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Decision Making Mastery Training Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "the-everyday-ai-toolkit": {
-    "id": "the-everyday-ai-toolkit",
-    "title": "The Everyday AI Toolkit",
-    "price": "INR 35,000",
-    "maxPrice": "₹35,000",
-    "duration": "30 hours",
-    "category": "AI & Modern Workflows",
-    "overview": {
-      "badge": "Beginner",
-      "level": "Beginner",
-      "duration": "30 hours",
-      "description": "Master fundamental AI tools, basic prompt formatting, document editing tools, and simple automations to simplify daily work."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of The Everyday AI Toolkit core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "The Everyday AI Toolkit Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "motivational-speaker-training": {
-    "id": "motivational-speaker-training",
-    "title": "Motivational Speaker Training",
-    "price": "INR 42,000",
-    "maxPrice": "₹42,000",
-    "duration": "10 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Advanced",
-      "level": "Advanced",
-      "duration": "10 hours",
-      "description": "Learn storytelling structures, stage presence, vocal dynamics, audience emotional connection, and how to build a paid speaking career."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Motivational Speaker Training core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Motivational Speaker Training Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "mindset-mastery-training": {
-    "id": "mindset-mastery-training",
-    "title": "Mindset Mastery Training",
-    "price": "INR 20,000",
-    "maxPrice": "₹20,000",
-    "duration": "40 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "40 hours",
-      "description": "Develop mental resilience, replace limiting beliefs with growth patterns, build focus, and unlock positive cognitive models."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Mindset Mastery Training core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Mindset Mastery Training Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "adaptive-leadership-training": {
-    "id": "adaptive-leadership-training",
-    "title": "Adaptive Leadership Training",
-    "price": "INR 26,000",
-    "maxPrice": "₹26,000",
-    "duration": "40 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Beginner",
-      "level": "Beginner",
-      "duration": "40 hours",
-      "description": "Lead teams through corporate change, develop agile execution systems, manage diverse cultures, and inspire high-performance results."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Adaptive Leadership Training core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Adaptive Leadership Training Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "confidence-and-charisma-training": {
-    "id": "confidence-and-charisma-training",
-    "title": "Confidence and Charisma Training",
-    "price": "INR 62,500",
-    "maxPrice": "₹62,500",
-    "duration": "40 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "40 hours",
-      "description": "Exude executive presence, master authentic storytelling, capture audience attention, and project trust in high-stakes presentations."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Confidence and Charisma Training core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Confidence and Charisma Training Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "image": "/Course images/Crisis%20Operations%20Management%20&%20Business%20Stabilization%202.jpg"
   },
   "professional-development-certification": {
     "id": "professional-development-certification",
     "title": "Professional Development Certification",
-    "price": "INR 48,000",
-    "maxPrice": "₹48,000",
-    "duration": "25 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "25 hours",
-      "description": "Accelerate your career with a curated toolkit of corporate skills, leadership dynamics, strategic communication, and performance habits."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Professional Development Certification core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 25 hours masterclass in Professional Development Certification.",
+    "duration": "25 hours (Self-Paced)",
+    "price": "₹48,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Professional Development Certification",
+      "Practical execution frameworks and real-world tools for Corporate Up-Skilling",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Professional Development Certification is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Corporate Up-Skilling. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 25 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Professional Development Certification",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Corporate Up-Skilling",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Professional Development Certification",
+      "Department heads and project leaders seeking structured toolkits in Corporate Up-Skilling",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Professional Development Certification Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Professional Development Certification",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 25 hours of specialized training"
+    ],
+    "image": "/Course images/Professional%20Development%20Certification%201.jpg"
   },
   "advanced-career-skills-certification": {
     "id": "advanced-career-skills-certification",
     "title": "Advanced Career Skills Certification",
-    "price": "INR 35,000",
-    "maxPrice": "₹35,000",
-    "duration": "45 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Advanced",
-      "level": "Advanced",
-      "duration": "45 hours",
-      "description": "Elevate your professional toolkit with advanced leadership strategies, emotional intelligence, and executive presence."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Advanced Career Skills Certification core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 45 hours masterclass in Advanced Career Skills Certification.",
+    "duration": "45 hours (Self-Paced)",
+    "price": "₹35,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Advanced Career Skills Certification",
+      "Practical execution frameworks and real-world tools for Career Acceleration",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Advanced Career Skills Certification is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Career Acceleration. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 45 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Advanced Career Skills Certification",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Career Acceleration",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Advanced Career Skills Certification",
+      "Department heads and project leaders seeking structured toolkits in Career Acceleration",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Advanced Career Skills Certification Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Advanced Career Skills Certification",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 45 hours of specialized training"
+    ],
+    "image": "/Course images/Advanced%20Career%20Skills%20Certification%202.jpg"
   },
   "workplace-excellence-certification": {
     "id": "workplace-excellence-certification",
     "title": "Workplace Excellence Certification",
-    "price": "INR 38,000",
-    "maxPrice": "₹38,000",
-    "duration": "50 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "50 hours",
-      "description": "Master professional ethics, collaborative problem solving, proactive execution, and stress management."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Workplace Excellence Certification core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 50 hours masterclass in Workplace Excellence Certification.",
+    "duration": "50 hours (Self-Paced)",
+    "price": "₹38,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Workplace Excellence Certification",
+      "Practical execution frameworks and real-world tools for Workplace Efficiency",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Workplace Excellence Certification is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Workplace Efficiency. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 50 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Workplace Excellence Certification",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Workplace Efficiency",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Workplace Excellence Certification",
+      "Department heads and project leaders seeking structured toolkits in Workplace Efficiency",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Workplace Excellence Certification Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "professional-skills-enhancement-certificate": {
-    "id": "professional-skills-enhancement-certificate",
-    "title": "Professional Skills Enhancement Certificate",
-    "price": "INR 35,000",
-    "maxPrice": "₹35,000",
-    "duration": "30 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "30 hours",
-      "description": "Boost your day-to-day effectiveness with certified modules in presentation design, negotiation, and report drafting."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Professional Skills Enhancement Certificate core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Workplace Excellence Certification",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 50 hours of specialized training"
     ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Professional Skills Enhancement Certificate Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "corporate-skills-certification": {
-    "id": "corporate-skills-certification",
-    "title": "Corporate Skills Certification",
-    "price": "INR 22,000",
-    "maxPrice": "₹22,000",
-    "duration": "40 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Advanced",
-      "level": "Advanced",
-      "duration": "40 hours",
-      "description": "Navigate corporate structures with mastery, developing agile negotiation skills, administrative excellence, and group governance."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Corporate Skills Certification core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
-    ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
-    ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Corporate Skills Certification Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "image": "/Course images/Workplace%20Excellence%20Certification%201.webp"
   },
   "professional-growth-certification": {
     "id": "professional-growth-certification",
     "title": "Professional Growth Certification",
-    "price": "INR 52,000",
-    "maxPrice": "₹52,000",
-    "duration": "10 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "10 hours",
-      "description": "Build a long-term roadmap for executive promotion, active mentorship, skill expansion, and professional authority."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Professional Growth Certification core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 10 hours masterclass in Professional Growth Certification.",
+    "duration": "10 hours (Self-Paced)",
+    "price": "₹52,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Professional Growth Certification",
+      "Practical execution frameworks and real-world tools for Strategic Growth",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Professional Growth Certification is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Strategic Growth. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 10 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Professional Growth Certification",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Strategic Growth",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Professional Growth Certification",
+      "Department heads and project leaders seeking structured toolkits in Strategic Growth",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Professional Growth Certification Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Professional Growth Certification",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 10 hours of specialized training"
+    ],
+    "image": "/Course images/Professional%20Growth%20Certification%201.jpg"
   },
   "career-development-certification": {
     "id": "career-development-certification",
     "title": "Career Development Certification",
-    "price": "INR 35,000",
-    "maxPrice": "₹35,000",
-    "duration": "45 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Beginner",
-      "level": "Beginner",
-      "duration": "45 hours",
-      "description": "Perfect for entry-level professionals seeking career direction, CV crafting, active interview preparation, and corporate networking."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Career Development Certification core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 45 hours masterclass in Career Development Certification.",
+    "duration": "45 hours (Self-Paced)",
+    "price": "₹35,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Career Development Certification",
+      "Practical execution frameworks and real-world tools for Career Planning",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Career Development Certification is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Career Planning. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 45 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Career Development Certification",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Career Planning",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Career Development Certification",
+      "Department heads and project leaders seeking structured toolkits in Career Planning",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Career Development Certification Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Career Development Certification",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 45 hours of specialized training"
+    ],
+    "image": "/Course images/Career%20Development%20Certification%20%202.jpg"
   },
   "workplace-readiness-certification": {
     "id": "workplace-readiness-certification",
     "title": "Workplace Readiness Certification",
-    "price": "INR 55,000",
-    "maxPrice": "₹55,000",
-    "duration": "30 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Beginner",
-      "level": "Beginner",
-      "duration": "30 hours",
-      "description": "Transition seamlessly from academics to corporate life, mastering corporate etiquette, basic tools, and group communication."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Workplace Readiness Certification core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 30 hours masterclass in Workplace Readiness Certification.",
+    "duration": "30 hours (Self-Paced)",
+    "price": "₹55,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Workplace Readiness Certification",
+      "Practical execution frameworks and real-world tools for Corporate Readiness",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Workplace Readiness Certification is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Corporate Readiness. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 30 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Workplace Readiness Certification",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Corporate Readiness",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Workplace Readiness Certification",
+      "Department heads and project leaders seeking structured toolkits in Corporate Readiness",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Workplace Readiness Certification Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Workplace Readiness Certification",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 30 hours of specialized training"
+    ],
+    "image": "/Course images/Workplace%20Readiness%20Certification%201.jpg"
   },
   "certificate-in-business-management": {
     "id": "certificate-in-business-management",
     "title": "Certificate in Business Management",
-    "price": "INR 52,000",
-    "maxPrice": "₹52,000",
-    "duration": "45 hours",
-    "category": "Corporate Operations & Logistics",
-    "overview": {
-      "badge": "Advanced",
-      "level": "Advanced",
-      "duration": "45 hours",
-      "description": "Learn business planning, financial analysis, marketing mechanics, operational risk management, and administrative strategy."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Certificate in Business Management core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 60 Days masterclass in Certificate in Business Management.",
+    "duration": "60 Days (Self-Paced)",
+    "price": "₹52,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Certificate in Business Management",
+      "Practical execution frameworks and real-world tools for Business Administration",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Certificate in Business Management is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Business Administration. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 60 Days self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Certificate in Business Management",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Business Administration",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Certificate in Business Management",
+      "Department heads and project leaders seeking structured toolkits in Business Administration",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Certificate in Business Management Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Certificate in Business Management",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with practical competency in your field",
+      "Receive a verified Certificate of Completion validating 60 Days of specialized training"
+    ],
+    "image": "/Course images/Certificate%20in%20Business%20Management%202.jpg"
   },
   "certificate-in-leadership-and-team-management": {
     "id": "certificate-in-leadership-and-team-management",
     "title": "Certificate in Leadership & Team Management",
-    "price": "INR 60,000",
-    "maxPrice": "₹60,000",
-    "duration": "30 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Advanced",
-      "level": "Advanced",
-      "duration": "30 hours",
-      "description": "Foster high-performance cultures, develop emotional intelligence, delegate responsibly, and run agile team operations."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Certificate in Leadership & Team Management core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 30 hours masterclass in Certificate in Leadership & Team Management.",
+    "duration": "30 hours (Self-Paced)",
+    "price": "₹60,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Certificate in Leadership & Team Management",
+      "Practical execution frameworks and real-world tools for Team Leadership",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Certificate in Leadership & Team Management is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Team Leadership. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 30 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Certificate in Leadership & Team Management",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Team Leadership",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Certificate in Leadership & Team Management",
+      "Department heads and project leaders seeking structured toolkits in Team Leadership",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Certificate in Leadership & Team Management Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Certificate in Leadership & Team Management",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 30 hours of specialized training"
+    ],
+    "image": "/Course images/Certificate%20in%20Leadership%20&%20Team%20Management%202.jpg"
   },
   "certificate-in-project-coordination": {
     "id": "certificate-in-project-coordination",
     "title": "Certificate in Project Coordination",
-    "price": "INR 28,000",
-    "maxPrice": "₹28,000",
-    "duration": "30 hours",
-    "category": "Corporate Operations & Logistics",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "30 hours",
-      "description": "Master Gantt charts, cost control, task allocation, and stakeholder reporting to run project workflows smoothly."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Certificate in Project Coordination core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 30 hours masterclass in Certificate in Project Coordination.",
+    "duration": "30 hours (Self-Paced)",
+    "price": "₹28,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Certificate in Project Coordination",
+      "Practical execution frameworks and real-world tools for Project Operations",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Certificate in Project Coordination is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Project Operations. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 30 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Certificate in Project Coordination",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Project Operations",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Certificate in Project Coordination",
+      "Department heads and project leaders seeking structured toolkits in Project Operations",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Certificate in Project Coordination Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Certificate in Project Coordination",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 30 hours of specialized training"
+    ],
+    "image": "/Course images/Certificate%20in%20Project%20Coordination%202.jpg"
   },
   "certificate-in-office-administration": {
     "id": "certificate-in-office-administration",
     "title": "Certificate in Office Administration",
-    "price": "INR 25,000",
-    "maxPrice": "₹25,000",
-    "duration": "40 hours",
-    "category": "Corporate Operations & Logistics",
-    "overview": {
-      "badge": "Beginner",
-      "level": "Beginner",
-      "duration": "40 hours",
-      "description": "Streamline office protocols, coordinate schedules, manage documents, and master standard office technologies."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Certificate in Office Administration core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Vocational Masterclass",
+    "subtitle": "Accelerated, practical 40 hours masterclass in Certificate in Office Administration.",
+    "duration": "40 hours (Self-Paced)",
+    "price": "₹25,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Certificate in Office Administration",
+      "Practical execution frameworks and real-world tools for Office Operations",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Certificate in Office Administration is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Office Operations. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 40 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Certificate in Office Administration",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Office Operations",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Certificate in Office Administration",
+      "Department heads and project leaders seeking structured toolkits in Office Operations",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Certificate in Office Administration Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
-  },
-  "certificate-in-team-leadership": {
-    "id": "certificate-in-team-leadership",
-    "title": "Certificate in Team Leadership",
-    "price": "INR 28,000",
-    "maxPrice": "₹28,000",
-    "duration": "35 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "35 hours",
-      "description": "Transform from an individual performer into a highly respected team leader who motivates, listens, and guides output."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Certificate in Team Leadership core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Certificate in Office Administration",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 40 hours of specialized training"
     ],
-    "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
-    ],
-    "certification": {
-      "title": "Certificate in Team Leadership Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "image": "/Course images/Certificate%20in%20Office%20Administration%202.jpg"
   },
   "certificate-in-business-operations": {
     "id": "certificate-in-business-operations",
     "title": "Certificate in Business Operations",
-    "price": "INR 48,000",
-    "maxPrice": "₹48,000",
-    "duration": "30 hours",
-    "category": "Corporate Operations & Logistics",
-    "overview": {
-      "badge": "Advanced",
-      "level": "Advanced",
-      "duration": "30 hours",
-      "description": "Optimize supply chains, automate reporting workflows, manage resource allocations, and eliminate operational wastage."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Certificate in Business Operations core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 30 hours masterclass in Certificate in Business Operations.",
+    "duration": "30 hours (Self-Paced)",
+    "price": "₹48,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Certificate in Business Operations",
+      "Practical execution frameworks and real-world tools for Operational Excellence",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Certificate in Business Operations is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Operational Excellence. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 30 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Certificate in Business Operations",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Operational Excellence",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Certificate in Business Operations",
+      "Department heads and project leaders seeking structured toolkits in Operational Excellence",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Certificate in Business Operations Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Certificate in Business Operations",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 30 hours of specialized training"
+    ],
+    "image": "/Course images/Certificate%20in%20Business%20Operations%20%202.jpg"
   },
   "certificate-in-supervisory-skills": {
     "id": "certificate-in-supervisory-skills",
     "title": "Certificate in Supervisory Skills",
-    "price": "INR 38,000",
-    "maxPrice": "₹38,000",
-    "duration": "10 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Beginner",
-      "level": "Beginner",
-      "duration": "10 hours",
-      "description": "Develop basic supervisory competencies: active feedback, performance tracking, safety governance, and task allocation."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Certificate in Supervisory Skills core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Vocational Masterclass",
+    "subtitle": "Accelerated, practical 10 hours masterclass in Certificate in Supervisory Skills.",
+    "duration": "10 hours (Self-Paced)",
+    "price": "₹38,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Certificate in Supervisory Skills",
+      "Practical execution frameworks and real-world tools for Frontline Supervision",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Certificate in Supervisory Skills is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Frontline Supervision. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 10 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Certificate in Supervisory Skills",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Frontline Supervision",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Certificate in Supervisory Skills",
+      "Department heads and project leaders seeking structured toolkits in Frontline Supervision",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Certificate in Supervisory Skills Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Certificate in Supervisory Skills",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 10 hours of specialized training"
+    ],
+    "image": "/Course images/Certificate%20in%20Supervisory%20Skills%202.jpg"
+  },
+  "projects-in-controlled-environments": {
+    "id": "projects-in-controlled-environments",
+    "title": "Projects IN Controlled Environments",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 30 Days masterclass in Projects IN Controlled Environments (PRINCE2 Methodology) for enterprise governance.",
+    "duration": "30 Days (Self-Paced)",
+    "price": "₹45,000/-",
+    "maxPrice": "₹45,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "deliveryMethod": "Pre-recorded Video Lecture Sessions & Downloadable PDF Study Material Only. No Live, Person-to-Person, or Interactive Classroom Training Provided.",
+    "affiliationRequirements": "None (100% Independent Vocational Skill Course)",
+    "learningAreas": [
+      "7 Core Principles of PRINCE2: Continued business justification, learn from experience, defined roles & responsibilities, manage by stages, manage by exception, focus on products, and tailor to environment",
+      "7 Governance Themes: Business Case, Organization, Quality, Plans, Risk, Change, and Progress control",
+      "7 Processes of Controlled Project Lifecycles: Starting Up (SU), Directing (DP), Initiating (IP), Controlling a Stage (CS), Managing Product Delivery (MP), Managing Stage Boundaries (SB), and Closing (CP)",
+      "Stage-Gate governance, tolerance thresholds (time, cost, scope, quality, risk, benefit), and exception management",
+      "Work package delegation, product description criteria, checkpoint reporting, and milestone tracking",
+      "Practical project board reporting, risk logs, issue management registers, and handover protocols"
+    ],
+    "paragraphs": [
+      "Projects IN Controlled Environments (PRINCE2) is the globally benchmarked process-based project management framework trusted by top enterprises, governments, and international organizations worldwide. This rigorous 30 Days self-paced masterclass translates complex project governance theories into structured, repeatable, and high-impact execution blueprints.",
+      "Throughout this masterclass, professionals delve into the seven core principles, seven themes, and seven end-to-end lifecycle processes that define world-class project governance. Learners explore how to establish airtight business justifications, define unambiguous accountability structures across project boards, manage project tolerances by exception, and steer multi-stakeholder initiatives through disciplined stage gates.",
+      "By completing this program, participants gain immediate command over project chartering, work package delegation, risk log mitigation, and structured product delivery. Supported by comprehensive case studies, downloadable templates, and expert video modules, learners will be equipped to manage high-value projects with precision control and accelerate their leadership trajectory."
+    ],
+    "objectives": [
+      "Master the 7 core principles, 7 themes, and 7 lifecycle processes of Projects IN Controlled Environments",
+      "Establish robust business justification and ROI metrics to govern project lifecycle decisions",
+      "Implement 'Manage by Exception' protocols with calibrated tolerances for cost, time, scope, and quality",
+      "Structure project boards with clear role definitions, accountability matrices, and delegation mechanisms",
+      "Develop standardized project briefs, stage plans, risk mitigation registers, and stage-gate sign-offs",
+      "Conduct formal stage boundary assessments and seamless project closure with benefits review"
+    ],
+    "keyTopics": [
+      "7 Core Principles",
+      "Business Case Governance",
+      "Defined Roles & Accountability",
+      "Manage by Stages",
+      "Manage by Exception",
+      "Product-Based Planning",
+      "Risk & Quality Control",
+      "Stage-Gate Auditing",
+      "Change & Issue Management",
+      "Handover & Project Closure"
+    ],
+    "targetAudience": [
+      "Project Managers, Program Coordinators, and Team Leads aiming to master global PRINCE2 standards",
+      "Operations Directors, Business Unit Heads, and PMO Specialists overseeing structured initiatives",
+      "Engineers, Consultants, and Senior Specialists transitioning into enterprise project leadership",
+      "Professionals seeking internationally recognized project governance competence and career acceleration"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic familiarity with business workflows and standard computer literacy",
+      "Commitment to self-paced learning via video lectures, templates, and practical guides"
+    ],
+    "careerBenefits": [
+      "Acquire mastery of the world's most recognized structured project management methodology",
+      "Gain actionable governance toolkits and execution templates for complex enterprise projects",
+      "Position yourself for senior project manager, program manager, and PMO leadership opportunities",
+      "Earn a verifiable Digital Certificate of Completion validating 30 Days of specialized project governance training",
+      "Significantly boost strategic delivery capabilities and stakeholder confidence"
+    ],
+    "dayWiseCurriculum": [
+      "Day 1: Introduction to Projects IN Controlled Environments (PRINCE2) & Governance Frameworks. Overview of structured project environments, methodology history, and core architectural philosophy.",
+      "Day 2: The 7 Core Principles of PRINCE2: Continued business justification, learn from experience, and tailoring to environment. Video lectures and PDF foundational guides.",
+      "Day 3: Defined Roles and Responsibilities: Project Board structures, Executive, Senior User, Senior Supplier, and Project Manager accountabilities.",
+      "Day 4: Managing by Stages: Dividing projects into manageable delivery phases, planning horizons, and stage-gate governance principles.",
+      "Day 5: Managing by Exception: Setting calibrated tolerance thresholds for time, cost, quality, scope, risk, and benefit.",
+      "Day 6: Focus on Products: Product Breakdown Structures (PBS), Product Descriptions, and quality criteria formulation.",
+      "Day 7: Tailoring PRINCE2 to Diverse Project Contexts: Scaling methodologies for agile environments, SMEs, and multi-national corporations.",
+      "Day 8: The Business Case Theme: Developing the Executive Justification, ROI models, and continuous viability tracking.",
+      "Day 9: The Organization Theme: Designing communication management approaches and stakeholder engagement strategies.",
+      "Day 10: The Quality Theme: Quality management systems, quality planning, quality control checks, and quality registers.",
+      "Day 11: The Plans Theme: Product-based planning technique, Gantt chart scheduling, dependency mapping, and resource allocation.",
+      "Day 12: The Risk Theme: Risk management procedure, threat and opportunity identification, risk registers, and proximity planning.",
+      "Day 13: The Change Theme: Configuration item records, issue registers, change control procedures, and change budgeting.",
+      "Day 14: The Progress Theme: Checkpoint reporting, highlight reports, end-stage reports, and tolerance deviation monitoring.",
+      "Day 15: Starting Up a Project (SU): Mandate verification, appointment of leadership team, and Project Brief authoring.",
+      "Day 16: Formulating the Project Initiation Documentation (PID): Assembling the core baseline governance document.",
+      "Day 17: Directing a Project (DP): Project Board decision gates, authorizing initiation, and authorizing stage delivery.",
+      "Day 18: Initiating a Project (IP): Establishing management strategies, project controls, and detailed stage plans.",
+      "Day 19: Controlling a Stage (CS): Work package authorization, monitoring daily progress, capturing issues, and taking corrective actions.",
+      "Day 20: Managing Product Delivery (MP): Team Manager execution, accepting work packages, executing quality tests, and delivering products.",
+      "Day 21: Managing Stage Boundaries (SB): Planning subsequent stages, updating the project plan and business case, and preparing end-stage reports.",
+      "Day 22: Exception Handling in Practice: Raising Early Warning notices, drafting Exception Reports, and creating Exception Plans.",
+      "Day 23: Closing a Project (CP): Preparing planned or premature decommissioning, product handover, and operational transfer.",
+      "Day 24: Post-Project Review: Creating end-project reports, documenting lessons learned, and defining the Benefits Realization plan.",
+      "Day 25: Stakeholder Communication & Executive Dashboards: Reporting project health metrics to C-suite and sponsors.",
+      "Day 26: Integrating Agile Frameworks into Controlled Environments (PRINCE2 Agile): Blending sprint cycles with stage-gate governance.",
+      "Day 27: Procurement, Vendor Contract Alignment, and Commercial SLAs: Managing third-party contractors within controlled environments.",
+      "Day 28: Auditing & Health Checks: Conducting independent project reviews, stage-gate audits, and compliance verification.",
+      "Day 29: End-to-End Enterprise Case Study: Simulating a multi-phase corporate digital transformation project from mandate to closure.",
+      "Day 30: Capstone Project Governance Portfolio: Final blueprint assessment, comprehensive masterclass review, and digital certification."
+    ],
+    "image": "/Course images/Projects%20IN%20Controlled%20Environments%201.jpg"
   },
   "advanced-ms-excel-certification": {
     "id": "advanced-ms-excel-certification",
     "title": "Advanced MS Excel Certification",
-    "price": "INR 60,000",
-    "maxPrice": "₹60,000",
-    "duration": "30 hours",
-    "category": "Corporate Operations & Logistics",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "30 hours",
-      "description": "Master VLOOKUP, XLOOKUP, Pivot Tables, conditional formatting, data validation, and basic macro automation protocols."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Advanced MS Excel Certification core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Vocational Masterclass",
+    "subtitle": "Accelerated, practical 30 hours masterclass in Advanced MS Excel Certification.",
+    "duration": "30 hours (Self-Paced)",
+    "price": "₹60,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Advanced MS Excel Certification",
+      "Practical execution frameworks and real-world tools for Data Analytics & Spreadsheets",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Advanced MS Excel Certification is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Data Analytics & Spreadsheets. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 30 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Advanced MS Excel Certification",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Data Analytics & Spreadsheets",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Advanced MS Excel Certification",
+      "Department heads and project leaders seeking structured toolkits in Data Analytics & Spreadsheets",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Advanced MS Excel Certification Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Advanced MS Excel Certification",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 30 hours of specialized training"
+    ],
+    "image": "/Course images/Advanced%20MS%20Excel%20Certification%202.jpg"
   },
   "business-communication-certification": {
     "id": "business-communication-certification",
     "title": "Business Communication Certification",
-    "price": "INR 55,000",
-    "maxPrice": "₹55,000",
-    "duration": "50 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "50 hours",
-      "description": "Speak persuasively, draft clear executive briefs, run effective meetings, and master non-verbal corporate communication."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Business Communication Certification core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 50 hours masterclass in Business Communication Certification.",
+    "duration": "50 hours (Self-Paced)",
+    "price": "₹55,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Business Communication Certification",
+      "Practical execution frameworks and real-world tools for Corporate Communications",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Business Communication Certification is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Corporate Communications. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 50 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Business Communication Certification",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Corporate Communications",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Business Communication Certification",
+      "Department heads and project leaders seeking structured toolkits in Corporate Communications",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Business Communication Certification Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Business Communication Certification",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 50 hours of specialized training"
+    ],
+    "image": "/Course images/Business%20Communication%20Certification%202.webp"
   },
   "time-management-and-productivity-certification": {
     "id": "time-management-and-productivity-certification",
     "title": "Time Management & Productivity Certification",
-    "price": "INR 25,000",
-    "maxPrice": "₹25,000",
-    "duration": "30 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Beginner",
-      "level": "Beginner",
-      "duration": "30 hours",
-      "description": "Defeat procrastination, master batch tasking, design daily routines, and run high-efficiency time management frameworks."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Time Management & Productivity Certification core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Vocational Masterclass",
+    "subtitle": "Accelerated, practical 30 hours masterclass in Time Management & Productivity Certification.",
+    "duration": "30 hours (Self-Paced)",
+    "price": "₹25,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Time Management & Productivity Certification",
+      "Practical execution frameworks and real-world tools for Personal Productivity",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Time Management & Productivity Certification is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Personal Productivity. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 30 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Time Management & Productivity Certification",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Personal Productivity",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Time Management & Productivity Certification",
+      "Department heads and project leaders seeking structured toolkits in Personal Productivity",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Time Management & Productivity Certification Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Time Management & Productivity Certification",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 30 hours of specialized training"
+    ],
+    "image": "/Course images/Time%20Management%20&%20Productivity%20Certification%201.webp"
   },
   "professional-email-writing-certification": {
     "id": "professional-email-writing-certification",
     "title": "Professional Email Writing Certification",
-    "price": "INR 45,000",
-    "maxPrice": "₹45,000",
-    "duration": "45 hours",
-    "category": "Professional Skills & Leadership",
-    "overview": {
-      "badge": "Beginner",
-      "level": "Beginner",
-      "duration": "45 hours",
-      "description": "Write high-impact professional emails, master tone selection, format requests clearly, and get swift, positive responses."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Professional Email Writing Certification core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Vocational Masterclass",
+    "subtitle": "Accelerated, practical 45 hours masterclass in Professional Email Writing Certification.",
+    "duration": "45 hours (Self-Paced)",
+    "price": "₹45,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Professional Email Writing Certification",
+      "Practical execution frameworks and real-world tools for Written Communications",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Professional Email Writing Certification is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Written Communications. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 45 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Professional Email Writing Certification",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Written Communications",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Professional Email Writing Certification",
+      "Department heads and project leaders seeking structured toolkits in Written Communications",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Professional Email Writing Certification Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Professional Email Writing Certification",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 45 hours of specialized training"
+    ],
+    "image": "/Course images/Professional%20Email%20Writing%20Certification%201.jpg"
   },
   "office-productivity-certification": {
     "id": "office-productivity-certification",
     "title": "Office Productivity Certification",
-    "price": "INR 28,000",
-    "maxPrice": "₹28,000",
-    "duration": "50 hours",
-    "category": "Corporate Operations & Logistics",
-    "overview": {
-      "badge": "Intermediate",
-      "level": "Intermediate",
-      "duration": "50 hours",
-      "description": "Unite word processors, spreadsheet templates, slides engines, and basic task managers into a high-performance admin suite."
-    },
-    "learningOutcomes": [
-      "Comprehensive understanding of Office Productivity Certification core principles and frameworks.",
-      "Practical hands-on case studies and industry-tested methodologies.",
-      "Actionable operational strategies for career advancement and workplace execution.",
-      "Verifiable certification issued by ELITE TOOLISTIC upon course completion."
+    "categoryLabel": "Self-Paced Vocational Masterclass",
+    "subtitle": "Accelerated, practical 50 hours masterclass in Office Productivity Certification.",
+    "duration": "50 hours (Self-Paced)",
+    "price": "₹28,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Office Productivity Certification",
+      "Practical execution frameworks and real-world tools for Digital Office Tools",
+      "Process optimization, error mitigation, and quality assurance standards",
+      "Strategic decision-making models aligned with modern industry benchmarks",
+      "Comprehensive auditing checklists, execution blueprints, and performance metrics"
     ],
-    "curriculum": [
-      {
-        "module": "Module 1: Foundations & Core Concepts",
-        "topics": [
-          "Introduction & Key Terminology",
-          "Industry Benchmarks",
-          "Framework Setup"
-        ]
-      },
-      {
-        "module": "Module 2: Advanced Execution & Strategy",
-        "topics": [
-          "Practical Case Studies",
-          "Workflow Optimization",
-          "Tool Integration"
-        ]
-      },
-      {
-        "module": "Module 3: Project Capstone & Review",
-        "topics": [
-          "Live Project Simulation",
-          "Assessment Review",
-          "Final Certification Audit"
-        ]
-      }
+    "paragraphs": [
+      "Office Productivity Certification is an essential professional masterclass engineered to provide learners with deep, actionable expertise in Digital Office Tools. Modern organizations require skilled practitioners who can navigate complex challenges, eliminate operational inefficiencies, and deliver measurable business outcomes. This comprehensive 50 hours self-paced course translates advanced theory into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world case studies, and practical tools designed for immediate workplace application. The curriculum covers baseline diagnostic tools, workflow acceleration frameworks, risk management principles, and step-by-step implementation guides. Participants master the skills necessary to handle high-stakes operational scenarios with composure.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to lead projects and initiatives with confidence. The downloadable study guides and video walk-throughs equip learners to optimize organizational performance, elevate their career standing, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Office Productivity Certification",
+      "Apply standardized industry blueprints to eliminate bottlenecks in Digital Office Tools",
+      "Develop independent execution capabilities to deliver high-precision results",
+      "Implement risk management strategies and quality control auditing checks",
+      "Evaluate performance metrics to ensure continuous process optimization"
+    ],
+    "keyTopics": [
+      "Technical Foundations",
+      "Operational Planning",
+      "Workflow Optimization",
+      "Risk Management",
+      "Quality Control",
+      "Execution Blueprints",
+      "Performance Auditing",
+      "Industry Best Practices"
     ],
     "targetAudience": [
-      "Working professionals seeking rapid upskilling",
-      "Team managers, coordinators, and corporate executives",
-      "Students & career changers building practical credentials"
+      "Working professionals, managers, and specialists looking to master Office Productivity Certification",
+      "Department heads and project leaders seeking structured toolkits in Digital Office Tools",
+      "Self-directed learners wanting to enhance their technical or managerial capabilities",
+      "Career switchers and consultants building recognized, verifiable credentials"
     ],
-    "certification": {
-      "title": "Office Productivity Certification Professional Certificate",
-      "issuer": "ELITE TOOLISTIC (OPC) PRIVATE LIMITED",
-      "accreditation": "MoE Strategic MoU Recognized Program"
-    }
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Office Productivity Certification",
+      "Acquire proven operational blueprints that deliver immediate business results",
+      "Demonstrate mastery of modern execution frameworks to employers and clients",
+      "Enhance professional credibility with verifiable competency in your field",
+      "Receive a verified Certificate of Completion validating 50 hours of specialized training"
+    ],
+    "image": "/Course images/Office%20Productivity%20Certification%201.jpg"
   },
-  ...all38CoursesDetailMap
+  "datahandlingcertification": {
+    "id": "datahandlingcertification",
+    "title": "Data Handling Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 25 hours masterclass in Data Handling Certification.",
+    "duration": "25 hours (Self-Paced)",
+    "price": "₹24,000/-",
+    "maxPrice": "₹24,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Data sanitation, normalization, error reconciliation, and validation protocols",
+      "Structuring massive enterprise spreadsheets and relational tabular databases",
+      "Data privacy compliance, security governance, and audit trail recordkeeping",
+      "Automating repetitive data entry pipelines and error-checking workflows",
+      "Translating raw data points into actionable executive summaries and KPI dashboards"
+    ],
+    "paragraphs": [
+      "Data Handling Certification provides modern corporate professionals with the rigorous analytical tools and data governance procedures essential for operational integrity. Clean, accurate data is the foundation of high-performing enterprises.",
+      "Learners will master practical techniques for identifying anomalies, validating data integrity, safeguarding confidential records, and structuring datasets for rapid business intelligence reporting.",
+      "Upon completion, participants will possess self-directed competencies to manage corporate recordkeeping workflows with near-zero error margins."
+    ],
+    "objectives": [
+      "Master data sanitization and transformation methodologies across corporate spreadsheets",
+      "Implement data validation checks to prevent corrupt or incomplete submissions",
+      "Ensure regulatory data privacy and enterprise compliance standards",
+      "Synthesize large data volumes into intuitive summary reports for managers",
+      "Automate baseline data sorting, merging, and reconciliation workflows"
+    ],
+    "keyTopics": [
+      "Data Sanitization",
+      "Spreadsheet Modeling",
+      "Validation Protocols",
+      "Error Mitigation",
+      "Data Governance",
+      "Compliance Auditing",
+      "Automated Processing",
+      "Reporting Frameworks"
+    ],
+    "targetAudience": [
+      "Operations analysts, administrative specialists, and data coordinators",
+      "Department accountants, inventory managers, and supply chain controllers",
+      "Customer support leads maintaining client databases and CRM records",
+      "Professionals seeking verifiable data governance capabilities"
+    ],
+    "prerequisites": [
+      "None (100% Independent Vocational Skill Course)",
+      "Basic familiarity with spreadsheet software (MS Excel or Google Sheets)",
+      "Standard device with internet connectivity"
+    ],
+    "careerBenefits": [
+      "Elevate analytical authority and eliminate data processing bottlenecks",
+      "Gain recognized proficiency in modern enterprise data stewardship",
+      "Increase workplace efficiency through standardized validation workflows",
+      "Receive verified Certificate of Completion validating 25 hours of specialized training"
+    ],
+    "image": "/Course images/Data%20Handling%20Certification%202.jpg"
+  },
+  "digitalmarketingcertification": {
+    "id": "digitalmarketingcertification",
+    "title": "Digital Marketing Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 40 hours masterclass in Digital Marketing Certification.",
+    "duration": "40 hours (Self-Paced)",
+    "price": "₹95,000/-",
+    "maxPrice": "₹95,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Full-funnel digital acquisition: SEO, SEM, content syndication, and paid performance ads",
+      "Audience persona segmentation, behavioral analytics, and conversion rate optimization (CRO)",
+      "Multi-channel marketing automation and customer retention email journeys",
+      "Marketing attribution modeling, ROAS auditing, and budget allocation frameworks",
+      "Designing high-converting campaign landing pages and creative copy testing blueprints"
+    ],
+    "paragraphs": [
+      "Digital Marketing Certification is an exhaustive, modern masterclass engineered to transform ambitious marketers into strategic growth architects. Modern commerce requires deep technical mastery over customer acquisition economics, automated funnels, and real-time performance analytics.",
+      "Participants explore end-to-end campaign architecture, from algorithmic search optimization and pay-per-click bidding tactics to automated lifecycle engagement and multi-touch attribution.",
+      "Graduates exit with immediate, battle-tested execution blueprints to scale brand visibility, acquire customers profitably, and drive measurable revenue growth."
+    ],
+    "objectives": [
+      "Architect and execute end-to-end multi-channel digital acquisition funnels",
+      "Master search engine optimization (SEO) and paid search campaign optimization",
+      "Configure automated email workflows that nurture leads and boost lifetime value",
+      "Conduct multivariate A/B testing on landing pages to maximize conversion rates",
+      "Analyze analytics dashboards to optimize cost per acquisition (CPA) and ROAS"
+    ],
+    "keyTopics": [
+      "Performance Marketing",
+      "Search Engine Optimization",
+      "Paid Ad Strategies",
+      "Conversion Rate Optimization",
+      "Lifecycle Automation",
+      "Marketing Analytics",
+      "Funnel Architecture",
+      "Attribution Modeling"
+    ],
+    "targetAudience": [
+      "Marketing managers, growth leads, and agency media buyers",
+      "Entrepreneurs and business owners managing their customer acquisition pipelines",
+      "Career transitioners entering the digital marketing and ecommerce sectors",
+      "Creative professionals wanting to monetize content with performance strategies"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and computer/device with internet connection",
+      "Eagerness to study modern performance analytics and marketing tools"
+    ],
+    "careerBenefits": [
+      "Lead high-budget corporate digital campaigns with confident strategic oversight",
+      "Drive predictable revenue growth for brands and client portfolios",
+      "Stand out in the digital marketing landscape with proven technical credentials",
+      "Receive verified Certificate of Completion validating 40 hours of specialized training"
+    ],
+    "image": "/Course images/Digital%20Marketing%20Certification%202.png"
+  },
+  "socialmediamanagementcertification": {
+    "id": "socialmediamanagementcertification",
+    "title": "Social Media Management Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 15 hours masterclass in Social Media Management Certification.",
+    "duration": "15 hours (Self-Paced)",
+    "price": "₹12,500/-",
+    "maxPrice": "₹12,500",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Platform-specific content architecture (LinkedIn, Instagram, YouTube, X)",
+      "Content calendar scheduling, curation workflows, and brand voice guidelines",
+      "Community management, engagement escalation protocols, and crisis response",
+      "Social analytics metrics: reach, impressions, engagement rates, and click-throughs",
+      "Influencer partnership outreach formulas and collaborative campaign execution"
+    ],
+    "paragraphs": [
+      "Social Media Management Certification provides learners with actionable methodologies to build vibrant brand communities, generate consistent organic reach, and drive commercial outcomes through modern social channels.",
+      "Students learn how to curate engaging editorial calendars, master algorithm-friendly multimedia formats, and track vital engagement metrics without expensive third-party tools.",
+      "This self-paced course equips participants to manage brand reputations and social media presence with strategic clarity."
+    ],
+    "objectives": [
+      "Design and maintain cohesive monthly social media content calendars",
+      "Optimize organic content formats to leverage modern distribution algorithms",
+      "Establish brand voice frameworks and proactive community moderation protocols",
+      "Analyze social metric reports to refine content strategy continuously",
+      "Manage client partnerships and creator collaborations professionally"
+    ],
+    "keyTopics": [
+      "Content Strategy",
+      "Editorial Calendars",
+      "Brand Voice Design",
+      "Community Moderation",
+      "Algorithm Mastery",
+      "Social Analytics",
+      "Crisis Management",
+      "Growth Tactics"
+    ],
+    "targetAudience": [
+      "Social media managers, digital coordinators, and freelance community leads",
+      "Small business owners managing in-house promotional channels",
+      "Communications specialists wanting structured social marketing blueprints"
+    ],
+    "prerequisites": [
+      "None (100% Independent Self-Paced Course)",
+      "Basic understanding of major social networking platforms"
+    ],
+    "careerBenefits": [
+      "Build high-converting social media strategies for modern companies",
+      "Elevate brand engagement and authority across all social channels",
+      "Receive verified Certificate of Completion validating 15 hours of specialized training"
+    ],
+    "image": "/Course images/Social%20Media%20Management%20Certification%201.jpg"
+  },
+  "contentwritingcertification": {
+    "id": "contentwritingcertification",
+    "title": "Content Writing Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 20 hours masterclass in Content Writing Certification.",
+    "duration": "20 hours (Self-Paced)",
+    "price": "₹20,000/-",
+    "maxPrice": "₹20,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Persuasive copywriting psychology, editorial storytelling, and hook formulation",
+      "SEO copywriting: search intent matching, keyword optimization, and readability",
+      "Structuring long-form articles, whitepapers, case studies, and corporate press releases",
+      "Audience tone modulation: B2B authority versus high-engagement consumer writing",
+      "Editing checklists, readability metrics, and anti-plagiarism verification protocols"
+    ],
+    "paragraphs": [
+      "Content Writing Certification trains writers, marketers, and corporate communicators to craft clear, compelling, and SEO-optimized written content that commands attention and converts readers into loyal customers.",
+      "The curriculum teaches foundational rhetorical structures, consumer psychology, research synthesis, and search engine optimization, bridging the gap between artistic prose and commercially effective messaging.",
+      "Graduates will be fully prepared to produce high-performing articles, landing pages, email copy, and executive thought leadership pieces."
+    ],
+    "objectives": [
+      "Master compelling headline writing, lead paragraphs, and narrative hooks",
+      "Produce SEO-optimized articles that rank organically for commercial search queries",
+      "Write authoritative B2B whitepapers, customer case studies, and editorial articles",
+      "Apply structured proofreading and editing checklists to ensure flawless delivery",
+      "Adapt brand voice smoothly across diverse industries and buyer personas"
+    ],
+    "keyTopics": [
+      "SEO Copywriting",
+      "Persuasive Psychology",
+      "Narrative Structuring",
+      "B2B Whitepapers",
+      "Case Study Blueprints",
+      "Headline Engineering",
+      "Editorial Checklists",
+      "Content Monetization"
+    ],
+    "targetAudience": [
+      "Aspiring and practicing content writers, copywriters, and content strategists",
+      "Marketing professionals seeking to elevate written communication quality",
+      "Entrepreneurs crafting their own web copy, blogs, and sales collateral"
+    ],
+    "prerequisites": [
+      "None (100% Independent Vocational Skill Course)",
+      "Working knowledge of English grammar and basic word processing tools"
+    ],
+    "careerBenefits": [
+      "Produce commercially valuable copy that drives traffic, leads, and sales",
+      "Command premium freelance rates or advance to senior editorial positions",
+      "Receive verified Certificate of Completion validating 20 hours of specialized training"
+    ],
+    "image": "/Course images/Content%20Writing%20Certification%202.jpg"
+  },
+  "customerrelationshipmanagementcertification": {
+    "id": "customerrelationshipmanagementcertification",
+    "title": "Customer Relationship Management Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 25 hours masterclass in Customer Relationship Management Certification.",
+    "duration": "25 hours (Self-Paced)",
+    "price": "₹26,500/-",
+    "maxPrice": "₹26,500",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "CRM architecture, pipeline stages, lead qualification, and lifecycle tracking",
+      "Customer retention frameworks, churn prevention models, and satisfaction metrics",
+      "Data synchronization between CRM systems, email, sales pipelines, and customer support",
+      "Designing automated customer touchpoints and proactive service triggers",
+      "Evaluating Net Promoter Scores (NPS), CSAT ratings, and Customer Lifetime Value (CLV)"
+    ],
+    "paragraphs": [
+      "Customer Relationship Management Certification equips professionals with strategic and operational blueprints to manage client interactions, nurture business loyalty, and prevent customer churn.",
+      "Participants explore pipeline tracking, service level agreements, customer journey mapping, and CRM data hygiene to maximize relationship longevity and enterprise revenue.",
+      "This program empowers managers and relationship officers to turn routine customer contacts into compounding organizational assets."
+    ],
+    "objectives": [
+      "Map out end-to-end customer lifecycles from initial contact to retention advocate",
+      "Maintain clean, verified CRM pipeline databases with high data accuracy",
+      "Implement automated customer check-ins and satisfaction escalation workflows",
+      "Calculate key relationship metrics including churn rate, NPS, and CLV",
+      "Design customized retention campaigns that salvage at-risk customer relationships"
+    ],
+    "keyTopics": [
+      "CRM Pipeline Design",
+      "Customer Journey Mapping",
+      "Churn Reduction",
+      "NPS & CSAT Tracking",
+      "Lead Scoring Models",
+      "Automated Touchpoints",
+      "Client Retention",
+      "Lifecycle Management"
+    ],
+    "targetAudience": [
+      "Account managers, client service representatives, and CRM coordinators",
+      "Sales operations professionals optimizing customer pipelines",
+      "Business development leads building long-term corporate partnerships"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and computer/device with internet access"
+    ],
+    "careerBenefits": [
+      "Master the operational engine of enterprise customer retention",
+      "Drive measurable reductions in customer churn across client accounts",
+      "Receive verified Certificate of Completion validating 25 hours of specialized training"
+    ],
+    "image": "/Course images/Customer%20Relationship%20Management%20Certification%202.avif"
+  },
+  "brandcommunicationcertification": {
+    "id": "brandcommunicationcertification",
+    "title": "Brand Communication Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 25 hours masterclass in Brand Communication Certification.",
+    "duration": "25 hours (Self-Paced)",
+    "price": "₹24,500/-",
+    "maxPrice": "₹24,500",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Brand identity architecture, core positioning pillars, and value proposition design",
+      "Cross-channel narrative coherence across digital, print, and corporate communications",
+      "Tone of voice guidelines, brand book creation, and editorial standard operating procedures",
+      "Reputation management, brand trust safeguarding, and crisis narrative planning",
+      "Auditing brand perception metrics and market sentiment benchmarks"
+    ],
+    "paragraphs": [
+      "Brand Communication Certification teaches professionals to craft, govern, and amplify enduring brand identities that resonate with customers and stand out in crowded marketplaces.",
+      "Through structured case studies and tactical templates, participants learn how to formulate distinctive messaging pillars, enforce tone of voice standards across company departments, and manage public reputation.",
+      "Graduates will be capable of positioning organizations with clarity, credibility, and distinctive market authority."
+    ],
+    "objectives": [
+      "Formulate compelling brand positioning statements and corporate messaging guides",
+      "Construct comprehensive brand books covering tone of voice and narrative guidelines",
+      "Ensure message uniformity across customer support, marketing, and executive PR",
+      "Audit existing corporate communications for clarity, differentiation, and consistency",
+      "Design proactive communication responses to safeguard brand equity in challenging times"
+    ],
+    "keyTopics": [
+      "Brand Architecture",
+      "Positioning Pillars",
+      "Voice Guidelines",
+      "Narrative Design",
+      "Reputation Audits",
+      "Stakeholder Messaging",
+      "Brand Equity",
+      "Cross-Channel Consistency"
+    ],
+    "targetAudience": [
+      "Brand managers, communications officers, and creative directors",
+      "Agency account leads, marketing generalists, and publicists",
+      "Founders crafting their company's core messaging and brand identity"
+    ],
+    "prerequisites": [
+      "None (100% Independent Self-Paced Vocational Skill Course)",
+      "Standard device with internet connectivity"
+    ],
+    "careerBenefits": [
+      "Establish recognizable, authoritative brand voices for global businesses",
+      "Elevate strategic value to marketing and executive leadership teams",
+      "Receive verified Certificate of Completion validating 25 hours of specialized training"
+    ],
+    "image": "/Course images/Brand%20Communication%20Certification%202.webp"
+  },
+  "publicrelationscertification": {
+    "id": "publicrelationscertification",
+    "title": "Public Relations Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 25 hours masterclass in Public Relations Certification.",
+    "duration": "25 hours (Self-Paced)",
+    "price": "₹27,000/-",
+    "maxPrice": "₹27,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Media relations strategy: building journalist relationships, press list curation, and pitching",
+      "Press release writing formulas: AP style, compelling news hooks, and media kits",
+      "Corporate crisis communications: holding statements, spokesperson training, and mitigation",
+      "Executive thought leadership: op-ed pitching, podcast placement, and speaker profiles",
+      "PR measurement: media value attribution, share of voice, and sentiment tracking"
+    ],
+    "paragraphs": [
+      "Public Relations Certification trains practitioners to navigate complex media landscapes, secure impactful news coverage, and protect institutional credibility under public scrutiny.",
+      "Students master the mechanics of crafting newsworthy press announcements, building relationships with journalists, preparing executive spokespeople, and orchestrating comprehensive crisis communication plans.",
+      "This program empowers learners with the strategic frameworks required to control narratives and elevate organizational visibility."
+    ],
+    "objectives": [
+      "Write high-converting press releases that capture newsroom interest and coverage",
+      "Develop media contact lists and execute personalized editorial pitching campaigns",
+      "Formulate rapid crisis response protocols and corporate holding statements",
+      "Position corporate executives as trusted industry thought leaders and commentators",
+      "Measure and present media relations performance using modern sentiment and coverage metrics"
+    ],
+    "keyTopics": [
+      "Media Relations",
+      "Press Release Writing",
+      "Crisis Communications",
+      "Spokesperson Training",
+      "Thought Leadership",
+      "Media Pitching",
+      "Reputation Management",
+      "Coverage Measurement"
+    ],
+    "targetAudience": [
+      "PR associates, corporate communications specialists, and media coordinators",
+      "Agency account managers handling corporate clients and press releases",
+      "Executives seeking to manage public media interviews and brand positioning"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and computer/device with internet access"
+    ],
+    "careerBenefits": [
+      "Command respected media attention for companies and high-profile clients",
+      "Lead corporate communications and crisis scenarios with composed authority",
+      "Receive verified Certificate of Completion validating 25 hours of specialized training"
+    ],
+    "image": "/Course images/Public%20Relations%20Certification%201.webp"
+  },
+  "web-development-certification": {
+    "id": "web-development-certification",
+    "title": "Web Development Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Comprehensive, industry-aligned 30 hours masterclass in Full Stack Web Development Certification.",
+    "duration": "30 hours (Self-Paced)",
+    "price": "₹1,20,000/-",
+    "terms": "Study materials, interactive coding labs, and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Modern Front-End Development: HTML5, CSS3, Modern ES6+ JavaScript, and Responsive Design",
+      "Single Page Application (SPA) Engineering with React, Component Architecture, and State Management",
+      "Back-End API Engineering: Node.js, Express, RESTful APIs, and Database Integration",
+      "Version Control, Git Workflows, Continuous Deployment, and Web Performance Optimization",
+      "Full Stack Security, Authentication Standards, Code Auditing, and Production Best Practices"
+    ],
+    "paragraphs": [
+      "The Web Development Certification is an elite, industry-standard professional program designed to take learners from core web fundamentals to full-stack engineering proficiency. Modern enterprises demand software engineers and web developers who can design intuitive, high-performance interfaces while architecting robust back-end systems. This comprehensive 30 hours self-paced masterclass combines deep conceptual instruction with rigorous hands-on coding blueprints.",
+      "Throughout this curriculum, students build end-to-end production web applications utilizing HTML5 semantic structures, responsive CSS frameworks, JavaScript ES6+ logic, React application architectures, and Node.js REST services. The course emphasizes clean code standards, component reusability, asynchronous API communication, state management, and real-world deployment on modern cloud platforms.",
+      "By completing this certification, learners gain self-sufficient full-stack engineering capability to design, develop, test, and maintain enterprise-grade web applications. Participants receive full access to structured lecture repositories, downloadable code libraries, and execution guides to accelerate their careers as certified web developers."
+    ],
+    "objectives": [
+      "Build responsive, accessible, and high-performance client interfaces using HTML5, CSS3, and JavaScript",
+      "Develop scalable frontend applications using React, custom hooks, and modern component design",
+      "Construct reliable RESTful web services and API endpoints using Node.js and Express",
+      "Implement industry-standard source code management, branching strategies, and CI/CD deployment pipelines",
+      "Apply security hardening, error handling, performance tuning, and automated testing across the web stack"
+    ],
+    "keyTopics": [
+      "HTML5 & Semantic Markup",
+      "CSS3, Flexbox & CSS Grid",
+      "JavaScript ES6+ & Async/Await",
+      "React.js & State Management",
+      "Node.js & Express REST APIs",
+      "Database Integration & ORMs",
+      "Git & GitHub Workflows",
+      "Web Security & Optimization"
+    ],
+    "targetAudience": [
+      "Aspiring web developers and software engineers seeking an accredited, industry-aligned certification",
+      "IT professionals, front-end developers, and programmers expanding into full-stack development",
+      "Designers, product managers, and tech consultants needing comprehensive web engineering mastery",
+      "Self-directed career switchers targeting high-paying developer and tech consultancy roles"
+    ],
+    "prerequisites": [
+      "None (100% Independent Vocational Skill Course)",
+      "Basic computer literacy, code editor (e.g. VS Code), and device with internet access",
+      "Commitment to self-paced learning and practical hands-on coding exercises"
+    ],
+    "careerBenefits": [
+      "Gain industry-recognized credentials as a Certified Web Developer for global tech roles",
+      "Build a production-ready portfolio of real-world web applications and code repositories",
+      "Master high-demand technical capabilities commanding premium developer salaries",
+      "Accelerate career progression from junior coder to competent full-stack developer",
+      "Receive a verified Certificate of Completion validating 30 hours of specialized web development training"
+    ],
+    "image": "/Course images/Web%20Development%20Certification%20%201.png"
+  },
+  "computer-applications-certification": {
+    "id": "computer-applications-certification",
+    "title": "Computer Applications Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 20 Days Maximum masterclass in Computer Applications Certification.",
+    "duration": "20 Days Maximum",
+    "price": "₹10,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Computer Applications Certification",
+      "Practical execution frameworks and essential productivity tools for modern business computing",
+      "Data processing, digital documentation, spreadsheet analysis, and presentation workflows",
+      "Software navigation, cloud collaboration platforms, and workflow automation techniques",
+      "Comprehensive digital productivity checklists, execution blueprints, and performance benchmarks"
+    ],
+    "paragraphs": [
+      "Computer Applications Certification is an essential professional masterclass engineered to provide learners with deep, actionable expertise in modern digital tools and enterprise software applications. Modern organizations require skilled practitioners who can navigate office suites, streamline digital workflows, eliminate administrative bottlenecks, and deliver measurable operational outcomes. This comprehensive 20 Days Maximum self-paced course translates core computing principles into clear execution blueprints.",
+      "Throughout this program, students explore structured methodologies, real-world productivity case studies, and practical software tools designed for immediate workplace application. The curriculum covers foundational computer operations, spreadsheet data manipulation, presentation design, digital communication protocols, and cloud collaboration. Participants master the skills necessary to handle diverse digital business tasks with speed and precision.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to manage digital operations with confidence. The downloadable study guides, templates, and video walk-throughs equip learners to optimize workplace efficiency, elevate their digital competency, and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Computer Applications Certification",
+      "Apply standardized software blueprints to eliminate administrative and data processing bottlenecks",
+      "Develop independent execution capabilities in spreadsheets, word processing, and digital presentations",
+      "Implement cloud collaboration strategies and digital file management best practices",
+      "Evaluate digital productivity metrics to ensure continuous workflow optimization"
+    ],
+    "keyTopics": [
+      "Computer Fundamentals & OS",
+      "Word Processing & Documentation",
+      "Spreadsheets & Data Analysis",
+      "Digital Presentations",
+      "Cloud Collaboration & Tools",
+      "Information Security & Privacy",
+      "Workflow Automation",
+      "Modern Business Software"
+    ],
+    "targetAudience": [
+      "Working professionals, administrative coordinators, and executives seeking to upgrade their computer proficiency",
+      "Job seekers and graduates building recognized, verifiable credentials in computer applications",
+      "Business owners and freelancers aiming to streamline day-to-day digital operations",
+      "Career switchers and specialists looking for structured digital toolkits"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic computer literacy and a device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Computer Applications",
+      "Acquire proven digital productivity blueprints that deliver immediate workplace results",
+      "Demonstrate mastery of modern business computing tools to employers and clients",
+      "Enhance professional credibility with verifiable competency in digital software",
+      "Receive a verified Certificate of Completion validating 20 Days Maximum of specialized training"
+    ],
+    "image": "/Course images/Computer%20Applications%20Certification%20%202.jpg"
+  },
+  "itskillscertification": {
+    "id": "itskillscertification",
+    "title": "IT Skills Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 30 hours masterclass in IT Skills Certification.",
+    "duration": "30 hours (Self-Paced)",
+    "price": "₹28,000/-",
+    "maxPrice": "₹28,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Operating system configurations, hardware diagnostics, and driver troubleshooting",
+      "Network fundamentals: IP addressing, DNS setup, routers, firewalls, and Wi-Fi security",
+      "Cybersecurity hygiene: multi-factor authentication, phishing defense, and encryption",
+      "Cloud infrastructure navigation: storage buckets, file synchronization, and virtual drives",
+      "IT helpdesk standard operating procedures, ticketing systems, and remote desktop support"
+    ],
+    "paragraphs": [
+      "IT Skills Certification provides foundational and intermediate technical expertise required to support corporate computing environments, troubleshoot technical issues, and safeguard enterprise digital infrastructure.",
+      "Learners will understand computer architectures, local network configurations, cloud storage management, and cybersecurity best practices through straightforward walk-throughs and diagnostic guides.",
+      "Graduates will be well-equipped to resolve common IT bottlenecks independently and maintain smooth business computing operations."
+    ],
+    "objectives": [
+      "Diagnose and resolve common hardware, software, and operating system errors",
+      "Configure and secure corporate local networks and wireless connections",
+      "Implement industry-standard cybersecurity defenses against phishing and data leaks",
+      "Manage cloud storage systems and shared permissions efficiently",
+      "Document technical support incidents using standard IT ticketing frameworks"
+    ],
+    "keyTopics": [
+      "Hardware Diagnostics",
+      "Network Fundamentals",
+      "Cybersecurity Hygiene",
+      "Cloud Infrastructure",
+      "Helpdesk Ticketing",
+      "Troubleshooting Blueprints",
+      "System Administration",
+      "Remote Support"
+    ],
+    "targetAudience": [
+      "Junior IT support technicians, desktop administrators, and office managers",
+      "Non-technical professionals needing strong computer and network literacy",
+      "Career switchers entering technical support and enterprise operations"
+    ],
+    "prerequisites": [
+      "None (100% Independent Self-Paced Vocational Skill Course)",
+      "Basic familiarity with desktop computers and internet navigation"
+    ],
+    "careerBenefits": [
+      "Build a versatile technical foundation sought across all modern industries",
+      "Solve operational computer and network issues without external assistance",
+      "Receive verified Certificate of Completion validating 30 hours of specialized training"
+    ],
+    "image": "/Course images/IT%20Skills%20Certification%201.webp"
+  },
+  "digitalskillscertification": {
+    "id": "digitalskillscertification",
+    "title": "Digital Skills Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 25 hours masterclass in Digital Skills Certification.",
+    "duration": "25 hours (Self-Paced)",
+    "price": "₹26,000/-",
+    "maxPrice": "₹26,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Mastery of modern cloud office suites (Google Workspace, Microsoft 365, Notion)",
+      "Digital document management, secure version control, and collaborative workflows",
+      "Virtual communication mastery: Zoom, Teams, Slack etiquette, and async updates",
+      "Data privacy, password security managers, and safe web navigation protocols",
+      "Digital productivity acceleration: shortcuts, automation tools, and browser extensions"
+    ],
+    "paragraphs": [
+      "Digital Skills Certification provides modern professionals with fluent mastery over the digital applications, collaboration suites, and cloud platforms ubiquitous in contemporary workplaces.",
+      "From seamless remote team communication to cloud file collaboration and security protocols, this course eliminates digital friction and accelerates day-to-day productivity.",
+      "This program certifies that participants can work confidently, independently, and productively in modern digital-first corporate environments."
+    ],
+    "objectives": [
+      "Utilize advanced features of cloud word processors, spreadsheets, and presentation tools",
+      "Coordinate asynchronous team collaboration using Slack, Teams, and task managers",
+      "Implement rock-solid digital security practices and password hygiene",
+      "Organize complex digital filing hierarchies with version control safeguards",
+      "Accelerate daily repetitive tasks using keyboard shortcuts and digital productivity tools"
+    ],
+    "keyTopics": [
+      "Cloud Office Suites",
+      "Virtual Collaboration",
+      "Digital Workspaces",
+      "Async Communication",
+      "Information Architecture",
+      "Cyber Awareness",
+      "Workflow Acceleration",
+      "Digital Tools Mastery"
+    ],
+    "targetAudience": [
+      "Corporate administrative coordinators, executive assistants, and project clerks",
+      "Remote workers and freelancers adapting to distributed office standards",
+      "Professionals re-entering the workforce seeking modernized digital credentials"
+    ],
+    "prerequisites": [
+      "None (100% Independent Vocational Skill Course)",
+      "Basic device with internet connectivity"
+    ],
+    "careerBenefits": [
+      "Demonstrate verified proficiency across all major modern digital workplace tools",
+      "Work seamlessly in modern remote and hybrid corporate teams",
+      "Receive verified Certificate of Completion validating 25 hours of specialized training"
+    ],
+    "image": "/Course images/Digital%20Skills%20Certification%202.jpg"
+  },
+  "basicprogrammingcertification": {
+    "id": "basicprogrammingcertification",
+    "title": "Basic Programming Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 35 hours masterclass in Basic Programming Certification.",
+    "duration": "35 hours (Self-Paced)",
+    "price": "₹30,000/-",
+    "maxPrice": "₹30,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core programmatic concepts: variables, data types, control loops, and conditionals",
+      "Algorithmic problem-solving and structured pseudocode planning",
+      "Writing clean, modular functions, error-handling routines, and debug logs",
+      "Working with arrays, lists, dictionaries, and file I/O operations",
+      "Foundational scripting to automate repetitive desktop files and data processing"
+    ],
+    "paragraphs": [
+      "Basic Programming Certification demystifies computer code and equips non-technical and aspiring technical professionals with algorithmic thinking and foundational software scripting skills.",
+      "Through clear, beginner-friendly programming demonstrations, learners build solid mental models of software logic, function creation, and automated problem solving.",
+      "Participants gain the analytical confidence to write practical automation scripts, communicate effectively with engineering teams, and pursue advanced technical specializations."
+    ],
+    "objectives": [
+      "Understand and implement core programming concepts: variables, loops, and conditions",
+      "Design algorithms using structured pseudocode before translating into syntax",
+      "Write modular functions with proper input validation and exception handling",
+      "Read, write, and manipulate external files and structured data programmatically",
+      "Build basic automation scripts that eliminate tedious manual computer tasks"
+    ],
+    "keyTopics": [
+      "Programming Logic",
+      "Variables & Data Types",
+      "Conditionals & Loops",
+      "Modular Functions",
+      "Error Handling",
+      "Data Structures",
+      "Scripting Automation",
+      "Code Debugging"
+    ],
+    "targetAudience": [
+      "Non-technical professionals, business analysts, and operations leads",
+      "Students and career changers starting their software and technology journey",
+      "Marketers and project managers collaborating closely with software developers"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and computer/device with internet access"
+    ],
+    "careerBenefits": [
+      "Acquire fundamental programming literacy demanded across modern industries",
+      "Automate repetitive daily workflows using customized programmatic scripts",
+      "Receive verified Certificate of Completion validating 35 hours of specialized training"
+    ],
+    "image": "/Course images/Basic%20Programming%20Certification%202.jpg"
+  },
+  "websitemanagementcertification": {
+    "id": "websitemanagementcertification",
+    "title": "Website Management Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 30 hours masterclass in Website Management Certification.",
+    "duration": "30 hours (Self-Paced)",
+    "price": "₹29,000/-",
+    "maxPrice": "₹29,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Content Management Systems (CMS) navigation: publishing, page layouts, and menus",
+      "Domain name settings, DNS record configurations (A, CNAME, MX), and SSL certificates",
+      "Website performance optimization: image compression, caching, and core web vitals",
+      "Website security auditing, plugin updates, backup scheduling, and restore procedures",
+      "Integrating web analytics tracking tags, lead forms, and search engine consoles"
+    ],
+    "paragraphs": [
+      "Website Management Certification trains corporate personnel and business owners to manage, update, and safeguard web properties without needing full-time web developer intervention.",
+      "Participants explore publishing workflows, SEO metadata configuration, plugin compatibility verification, server backup automation, and digital security hardening.",
+      "This practical masterclass ensures that web properties remain secure, fast, and commercially effective."
+    ],
+    "objectives": [
+      "Manage CMS publishing pipelines and format web pages for optimal user experience",
+      "Configure domain records, DNS settings, and SSL encryption certificates correctly",
+      "Execute scheduled website backups and test disaster recovery restoration plans",
+      "Audit page load speeds and implement asset compression to improve performance",
+      "Install and monitor web analytics tools and webmaster search performance dashboards"
+    ],
+    "keyTopics": [
+      "CMS Navigation",
+      "DNS & Domain Management",
+      "Website Security",
+      "Performance Tuning",
+      "Backup Automation",
+      "Analytics Integration",
+      "Content Publishing",
+      "SEO Metadata"
+    ],
+    "targetAudience": [
+      "Digital marketing coordinators, web content managers, and agency assistants",
+      "Small business owners managing company websites and ecommerce storefronts",
+      "Operations professionals overseeing web vendors and agency deliverables"
+    ],
+    "prerequisites": [
+      "None (100% Independent Self-Paced Vocational Skill Course)",
+      "Basic internet browsing familiarity and a device with connectivity"
+    ],
+    "careerBenefits": [
+      "Take full control of company websites with confident technical competency",
+      "Eliminate costly third-party agency retainers for routine website updates",
+      "Receive verified Certificate of Completion validating 30 hours of specialized training"
+    ],
+    "image": "/Course images/Website%20Management%20Certification%201.jpg"
+  },
+  "career-advancement-certification": {
+    "id": "career-advancement-certification",
+    "title": "Career Advancement Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 20 Days Maximum masterclass in Career Advancement Certification.",
+    "duration": "20 Days Maximum",
+    "price": "₹10,000/-",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Core conceptual foundations and operational methodologies of Career Advancement Certification",
+      "Strategic professional positioning, personal branding, and high-impact workplace communication",
+      "Leadership development, stakeholder management, and cross-functional team execution",
+      "Interview mastery, executive resume crafting, and promotion roadmap planning",
+      "Comprehensive professional development checklists, execution blueprints, and performance benchmarks"
+    ],
+    "paragraphs": [
+      "Career Advancement Certification is a transformative professional masterclass engineered to equip ambitious professionals with deep, actionable expertise in strategic career progression, executive leadership, and workplace influence. Modern corporate environments demand dynamic leaders who can navigate organizational hierarchies, drive high-value initiatives, communicate effectively with stakeholders, and consistently deliver strategic outcomes. This comprehensive 20 Days Maximum self-paced course translates executive development principles into clear career blueprints.",
+      "Throughout this program, students explore structured methodologies, corporate case studies, and career acceleration frameworks designed for immediate professional deployment. The curriculum covers strategic career goal-setting, personal brand monetization, persuasive negotiation, managerial problem-solving, and executive presence. Participants master the strategies necessary to stand out in competitive job markets and secure high-impact promotions.",
+      "By completing this masterclass, professionals gain independent, self-directed capabilities to navigate career transitions, expand their leadership footprint, and unlock higher compensation. The downloadable career guides, negotiation templates, and video walk-throughs equip learners to position themselves as indispensable talent and achieve long-term professional success."
+    ],
+    "objectives": [
+      "Master core principles and operational frameworks of Career Advancement Certification",
+      "Apply standardized career development blueprints to secure promotions and executive opportunities",
+      "Develop independent self-advocacy, personal branding, and high-stakes negotiation skills",
+      "Implement leadership strategies and stakeholder management frameworks",
+      "Evaluate career growth metrics to ensure continuous professional momentum"
+    ],
+    "keyTopics": [
+      "Strategic Career Planning",
+      "Executive Presence & Branding",
+      "Leadership & Team Dynamics",
+      "High-Impact Communication",
+      "Negotiation & Compensation",
+      "Stakeholder Management",
+      "Interview & Promotion Strategy",
+      "Professional Networking Mastery"
+    ],
+    "targetAudience": [
+      "Ambitious professionals, team leads, and managers aiming for rapid promotion and leadership roles",
+      "Career switchers and mid-career executives transitioning into high-growth industries",
+      "Specialists seeking to develop executive communication and strategic management skills",
+      "Graduates and early-career talent building a fast-track career trajectory"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Basic digital literacy and a device with internet connectivity",
+      "Commitment to self-paced learning via video modules and PDF guides"
+    ],
+    "careerBenefits": [
+      "Accelerate career trajectory and gain specialized expertise in Career Advancement",
+      "Acquire proven career advancement blueprints that deliver immediate promotional results",
+      "Demonstrate executive presence and leadership readiness to senior stakeholders",
+      "Enhance professional credibility with verifiable competency in leadership and career development",
+      "Receive a verified Certificate of Completion validating 20 Days Maximum of specialized training"
+    ],
+    "image": "/Course images/Career%20Advancement%20Certification%202.jpg"
+  },
+  "professionalexcellencecertification": {
+    "id": "professionalexcellencecertification",
+    "title": "Professional Excellence Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 25 hours masterclass in Professional Excellence Certification.",
+    "duration": "25 hours (Self-Paced)",
+    "price": "₹24,000/-",
+    "maxPrice": "₹24,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Personal leadership standards, accountability frameworks, and goal alignment",
+      "Time prioritization: Eisenhower matrix, calendar blocking, and eliminating distractions",
+      "Interpersonal diplomacy, managing difficult personalities, and conflict de-escalation",
+      "High-precision corporate deliverable standards and review auditing checklists",
+      "Developing proactive problem identification and solution presentation habits"
+    ],
+    "paragraphs": [
+      "Professional Excellence Certification is designed for ambitious corporate employees who want to transition from average performers into indispensable organizational leaders.",
+      "The program covers internal standards of execution, time management mastery, strategic initiative taking, and professional emotional regulation under corporate pressure.",
+      "Participants master the traits and operational disciplines that accelerate promotion, command management trust, and deliver exceptional business results."
+    ],
+    "objectives": [
+      "Adopt personal accountability frameworks that eliminate excuses and drive outcomes",
+      "Master rigorous time blocking and prioritization to meet all critical deadlines",
+      "Resolve workplace disagreements diplomatically while protecting key relationships",
+      "Deliver error-free executive reports and presentations that exceed benchmarks",
+      "Position yourself as a dependable, proactive problem solver within your department"
+    ],
+    "keyTopics": [
+      "Personal Accountability",
+      "Time Prioritization",
+      "Workplace Diplomacy",
+      "Deliverable Standards",
+      "Conflict Resolution",
+      "Emotional Intelligence",
+      "Initiative Cultivation",
+      "Career Acceleration"
+    ],
+    "targetAudience": [
+      "Early-to-mid career professionals seeking accelerated promotion and recognition",
+      "Team members stepping into supervisory or project ownership roles",
+      "Managers aiming to instill high-performance cultural standards in their teams"
+    ],
+    "prerequisites": [
+      "None (100% Independent Vocational Skill Course)",
+      "Desire for personal growth and career excellence"
+    ],
+    "careerBenefits": [
+      "Stand out in performance evaluations as a premier high-impact professional",
+      "Command greater managerial autonomy and leadership responsibilities",
+      "Receive verified Certificate of Completion validating 25 hours of specialized training"
+    ],
+    "image": "/Course images/Professional%20Excellence%20Certification%20%201.webp"
+  },
+  "corporatereadinesscertification": {
+    "id": "corporatereadinesscertification",
+    "title": "Corporate Readiness Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 30 hours masterclass in Corporate Readiness Certification.",
+    "duration": "30 hours (Self-Paced)",
+    "price": "₹26,000/-",
+    "maxPrice": "₹26,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Navigating corporate organizational hierarchies, stakeholder reporting, and board etiquette",
+      "Mastering professional business correspondence, formal memos, and executive summaries",
+      "Compliance awareness: workplace ethics, confidentiality agreements, and HR protocols",
+      "Meeting participation: setting agendas, taking actionable minutes, and following up",
+      "Managing up: aligning personal work outputs with executive department priorities"
+    ],
+    "paragraphs": [
+      "Corporate Readiness Certification bridges the gap between academic education and the rigorous operational realities of multi-tier corporate enterprises.",
+      "Learners master corporate communications etiquette, organizational governance, cross-departmental collaboration, and executive reporting standards.",
+      "This program equips participants to assimilate rapidly into corporate environments and deliver immediate value from day one."
+    ],
+    "objectives": [
+      "Understand organizational structures, chain of command, and stakeholder governance",
+      "Write concise, formal corporate emails and executive briefing summaries",
+      "Participate actively and professionally in cross-functional business meetings",
+      "Align personal work targets with department objectives to maximize visibility",
+      "Adhere strictly to corporate compliance, confidentiality, and ethical guidelines"
+    ],
+    "keyTopics": [
+      "Corporate Governance",
+      "Executive Etiquette",
+      "Formal Correspondence",
+      "Meeting Stewardship",
+      "Managing Up",
+      "Compliance Awareness",
+      "Department Alignment",
+      "Workplace Professionalism"
+    ],
+    "targetAudience": [
+      "Recent graduates and career entrants transitioning into corporate environments",
+      "Professionals moving from freelance/informal settings to enterprise companies",
+      "Corporate hires seeking rapid onboarding into multinational organizational cultures"
+    ],
+    "prerequisites": [
+      "None (100% Independent Self-Paced Vocational Skill Course)",
+      "Device with internet access for viewing video lectures and PDF guides"
+    ],
+    "careerBenefits": [
+      "Fast-track your adaptation to complex corporate hierarchies and work cultures",
+      "Communicate with polished executive maturity that commands respect",
+      "Receive verified Certificate of Completion validating 30 hours of specialized training"
+    ],
+    "image": "/Course images/Corporate%20Readiness%20Certification%201.jpg"
+  },
+  "industryreadinesscertification": {
+    "id": "industryreadinesscertification",
+    "title": "Industry Readiness Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 30 hours masterclass in Industry Readiness Certification.",
+    "duration": "30 hours (Self-Paced)",
+    "price": "₹27,000/-",
+    "maxPrice": "₹27,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Translating academic theory into commercial workflows, deliverables, and timelines",
+      "Industry quality benchmarks, inspection criteria, and client service deliverables",
+      "Cross-functional team coordination, hand-offs, and dependency tracking",
+      "Cost consciousness, budgeting awareness, and commercial viability frameworks",
+      "Continuous professional skill auditing aligned with evolving industry benchmarks"
+    ],
+    "paragraphs": [
+      "Industry Readiness Certification prepares learners to meet commercial performance benchmarks expected by modern employers across diverse technical and corporate sectors.",
+      "The curriculum emphasizes practical execution over theoretical knowledge, guiding students through workflow blueprints, delivery deadlines, quality control checklists, and operational accountability.",
+      "Graduates will possess the verified practical competence required to operate without extensive initial training."
+    ],
+    "objectives": [
+      "Apply standardized industry execution blueprints to day-to-day deliverables",
+      "Meet strict commercial deadlines with uncompromising quality standards",
+      "Coordinate seamlessly with parallel departments and manage work hand-offs",
+      "Evaluate the commercial cost and efficiency impacts of operational decisions",
+      "Identify emerging industry skill gaps and self-direct professional development"
+    ],
+    "keyTopics": [
+      "Commercial Workflows",
+      "Quality Assurance",
+      "Deadline Management",
+      "Cross-Team Hand-offs",
+      "Cost Awareness",
+      "Deliverable Checklists",
+      "Industry Standards",
+      "Practical Competency"
+    ],
+    "targetAudience": [
+      "Graduating students seeking verifiable proof of job-ready industry competency",
+      "Career switchers entering technical, operational, or administrative industries",
+      "Junior employees seeking to solidify their foundational workplace capabilities"
+    ],
+    "prerequisites": [
+      "None (100% Independent Vocational Skill Course)",
+      "Basic digital literacy and computer/device with internet access"
+    ],
+    "careerBenefits": [
+      "Bridge the experience gap with demonstrated practical industry readiness",
+      "Perform effectively in commercial environments with minimal supervision",
+      "Receive verified Certificate of Completion validating 30 hours of specialized training"
+    ],
+    "image": "/Course images/Industry%20Readiness%20Certification%202.jpg"
+  },
+  "employabilityskillscertification": {
+    "id": "employabilityskillscertification",
+    "title": "Employability Skills Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 25 hours masterclass in Employability Skills Certification.",
+    "duration": "25 hours (Self-Paced)",
+    "price": "₹22,000/-",
+    "maxPrice": "₹22,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Resume and CV architecture: ATS optimization, metric-driven achievements, and formatting",
+      "Mastering behavioral interviews (STAR technique) and executive panel presentations",
+      "Strategic professional networking, LinkedIn optimization, and recruiter outreach",
+      "Salary negotiation frameworks: researching compensation bands and presenting counteroffers",
+      "Portfolio preparation and demonstrating practical competency during hiring evaluations"
+    ],
+    "paragraphs": [
+      "Employability Skills Certification equips candidates with the strategic tools, interview mastery, and career positioning needed to secure coveted jobs in competitive hiring markets.",
+      "Participants learn how to construct high-converting ATS-compliant resumes, answer difficult interview questions using structured behavioral frameworks, and negotiate favorable compensation packages.",
+      "This program empowers job seekers to navigate recruitment funnels with confidence and strategic advantage."
+    ],
+    "objectives": [
+      "Write ATS-optimized resumes that highlight measurable business accomplishments",
+      "Master the STAR method to answer behavioral and situational interview questions",
+      "Optimize LinkedIn profiles to attract inbound inquiries from executive recruiters",
+      "Conduct professional salary negotiations to secure top-of-band compensation",
+      "Assemble comprehensive project portfolios demonstrating job-ready capabilities"
+    ],
+    "keyTopics": [
+      "ATS Resume Writing",
+      "Behavioral Interviews",
+      "STAR Framework",
+      "LinkedIn Authority",
+      "Salary Negotiation",
+      "Recruiter Outreach",
+      "Portfolio Design",
+      "Job Search Strategy"
+    ],
+    "targetAudience": [
+      "Job seekers actively pursuing competitive corporate or technical positions",
+      "Mid-career professionals seeking career pivots and higher-tier compensation",
+      "Graduates entering the professional job market for the first time"
+    ],
+    "prerequisites": [
+      "None (100% Independent Self-Paced Vocational Skill Course)",
+      "Standard device with internet connection"
+    ],
+    "careerBenefits": [
+      "Significantly increase interview callback rates with optimized resumes",
+      "Negotiate higher starting salaries and favorable contract terms",
+      "Receive verified Certificate of Completion validating 25 hours of specialized training"
+    ],
+    "image": "/Course images/Employability%20Skills%20Certification.jpg"
+  },
+  "workplacesuccesscertification": {
+    "id": "workplacesuccesscertification",
+    "title": "Workplace Success Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 25 hours masterclass in Workplace Success Certification.",
+    "duration": "25 hours (Self-Paced)",
+    "price": "₹23,500/-",
+    "maxPrice": "₹23,500",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Building trust and professional credibility with colleagues, managers, and clients",
+      "Stress resilience techniques, preventing professional burnout, and maintaining focus",
+      "Navigating workplace politics with integrity and emotional equilibrium",
+      "Receiving constructive criticism constructively and implementing rapid improvements",
+      "Creating repeatable personal workflow routines that guarantee continuous productivity"
+    ],
+    "paragraphs": [
+      "Workplace Success Certification teaches the critical soft skills, emotional resilience, and professional habits necessary to thrive and sustain long-term career fulfillment in fast-paced corporate environments.",
+      "Learners master strategies for managing workload stress, establishing workplace boundaries, responding to feedback positively, and building fruitful interpersonal alliances across organizational departments.",
+      "Graduates will possess the personal composure and tactical professionalism required for sustainable career achievement."
+    ],
+    "objectives": [
+      "Build high-trust working relationships across teams and leadership tiers",
+      "Implement stress mitigation strategies that prevent mental fatigue and burnout",
+      "Process critical supervisor feedback into actionable performance upgrades",
+      "Navigate complex office dynamics with diplomatic neutrality and integrity",
+      "Maintain consistent, high-standard output even under heavy corporate pressure"
+    ],
+    "keyTopics": [
+      "Trust Cultivation",
+      "Burnout Prevention",
+      "Stress Resilience",
+      "Workplace Politics",
+      "Feedback Integration",
+      "Professional Composure",
+      "Productivity Habits",
+      "Career Sustainability"
+    ],
+    "targetAudience": [
+      "Professionals experiencing high workload pressures or career friction",
+      "Employees aiming to build harmonious, productive relationships with colleagues",
+      "Managers seeking to foster psychological safety and team resilience"
+    ],
+    "prerequisites": [
+      "None (100% Independent Vocational Skill Course)",
+      "Basic digital literacy and computer/device with internet access"
+    ],
+    "careerBenefits": [
+      "Excel sustainably in high-pressure corporate environments without burnout",
+      "Become a trusted, universally respected team member and leader",
+      "Receive verified Certificate of Completion validating 25 hours of specialized training"
+    ],
+    "image": "/Course images/Workplace%20Success%20Certification%20%201.webp"
+  },
+  "customerservicecertification": {
+    "id": "customerservicecertification",
+    "title": "Customer Service Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 20 hours masterclass in Customer Service Certification.",
+    "duration": "20 hours (Self-Paced)",
+    "price": "₹20,000/-",
+    "maxPrice": "₹20,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Customer de-escalation frameworks: empathy statements, active listening, and problem reframing",
+      "Multi-channel support communication standards (email, live chat, phone, social)",
+      "Service Level Agreement (SLA) adherence, ticket resolution velocity, and accuracy",
+      "Transforming disgruntled customers into brand advocates through service recovery",
+      "Documenting customer feedback and identifying recurring operational issues"
+    ],
+    "paragraphs": [
+      "Customer Service Certification trains frontline representatives, support specialists, and client-facing teams to deliver world-class service experiences that protect brand loyalty and resolve issues with speed and empathy.",
+      "Through realistic dispute scenarios, communication templates, and service recovery protocols, participants learn how to soothe upset customers, solve complex issues systematically, and turn negative experiences into positive outcomes.",
+      "This program establishes the gold standard for enterprise customer care and client satisfaction."
+    ],
+    "objectives": [
+      "De-escalate angry or frustrated clients calmly and resolve underlying issues",
+      "Communicate clearly and empathetically across phone, email, and live chat channels",
+      "Consistently exceed customer service benchmarks and SLA resolution targets",
+      "Execute effective service recovery procedures that retain at-risk customer accounts",
+      "Log detailed support tickets that assist engineering and product teams in fixing bugs"
+    ],
+    "keyTopics": [
+      "Conflict De-escalation",
+      "Active Empathy",
+      "Multi-Channel Support",
+      "SLA Management",
+      "Service Recovery",
+      "Ticket Documentation",
+      "Customer Retention",
+      "Support Metrics"
+    ],
+    "targetAudience": [
+      "Customer support representatives, call center agents, and client care leads",
+      "Retail managers, hospitality supervisors, and front desk executives",
+      "Business owners committed to delivering elite customer care standards"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Device with internet access for viewing video lectures and PDF manuals"
+    ],
+    "careerBenefits": [
+      "Master the art of high-impact customer resolution and client satisfaction",
+      "Advance rapidly into support supervisory and customer operations roles",
+      "Receive verified Certificate of Completion validating 20 hours of specialized training"
+    ],
+    "image": "/Course images/Customer%20Service%20Certification%202.jpg"
+  },
+  "salesskillscertification": {
+    "id": "salesskillscertification",
+    "title": "Sales Skills Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 25 hours masterclass in Sales Skills Certification.",
+    "duration": "25 hours (Self-Paced)",
+    "price": "₹24,000/-",
+    "maxPrice": "₹24,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Consultative selling frameworks: discovery calls, pain-point qualification (BANT, MEDDIC)",
+      "Overcoming price resistance, timing objections, and competitor comparison objections",
+      "Compelling sales presentation design: value realization, ROI calculators, and proposals",
+      "Closing techniques: trial closes, decision timeline pacing, and contract finalization",
+      "Pipeline management, deal velocity optimization, and quota attainment strategies"
+    ],
+    "paragraphs": [
+      "Sales Skills Certification provides account executives, sales reps, and entrepreneurs with the psychological insights, discovery methodologies, and closing frameworks required to achieve record sales quotas.",
+      "The program covers modern consultative sales techniques, teaching learners how to uncover prospects' deepest operational pains, frame solutions in terms of verifiable ROI, and guide buyers comfortably past objections.",
+      "Graduates will be equipped to close deals with confidence and strategic professionalism."
+    ],
+    "objectives": [
+      "Conduct high-converting discovery calls that uncover key commercial pain points",
+      "Neutralize buyer objections regarding budget, timing, and competitors seamlessly",
+      "Present compelling commercial proposals with clear return-on-investment justifications",
+      "Execute natural, high-integrity closing techniques that finalize contracts",
+      "Manage sales pipelines systematically to ensure consistent monthly quota attainment"
+    ],
+    "keyTopics": [
+      "Consultative Selling",
+      "Discovery Qualification",
+      "Objection Handling",
+      "ROI Pitching",
+      "Closing Blueprints",
+      "Pipeline Velocity",
+      "Value Framing",
+      "Deal Finalization"
+    ],
+    "targetAudience": [
+      "Sales representatives, account executives, and business development leads",
+      "Founders and consultants selling high-ticket B2B services or software",
+      "Professionals transitioning from technical roles into commercial client-facing careers"
+    ],
+    "prerequisites": [
+      "None (100% Independent Self-Paced Vocational Skill Course)",
+      "Basic digital literacy and computer/device with internet access"
+    ],
+    "careerBenefits": [
+      "Significantly boost win rates and commission earnings on commercial opportunities",
+      "Master consultative client engagement that builds long-term customer trust",
+      "Receive verified Certificate of Completion validating 25 hours of specialized training"
+    ],
+    "image": "/Course images/Sales%20Skills%20Certification%201.jpg"
+  },
+  "businessetiquettecertification": {
+    "id": "businessetiquettecertification",
+    "title": "Business Etiquette Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 20 hours masterclass in Business Etiquette Certification.",
+    "duration": "20 hours (Self-Paced)",
+    "price": "₹18,000/-",
+    "maxPrice": "₹18,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Executive dining etiquette, business meal protocols, and corporate hosting standards",
+      "Professional dress codes, personal grooming benchmarks, and business casual standards",
+      "International business etiquette: cultural sensitivities, greetings, and global protocols",
+      "Digital decorum: video conference posture, email sign-offs, and virtual meeting conduct",
+      "Elevator pitches, formal introductions, and networking event etiquette"
+    ],
+    "paragraphs": [
+      "Business Etiquette Certification equips professionals with the polished social grace, executive manners, and cross-cultural sensitivity needed to navigate high-society corporate engagements and international boardrooms.",
+      "From business dinners and client hosting to digital communications and global meeting protocols, this course ensures that participants present themselves with refined poise and impeccable dignity.",
+      "This certification serves as a distinguished badge of social and executive polish."
+    ],
+    "objectives": [
+      "Master executive dining protocols and corporate hosting responsibilities",
+      "Dress appropriately according to varied corporate standards and industry contexts",
+      "Navigate international business meetings with cross-cultural fluency and respect",
+      "Exhibit impeccable digital etiquette during video conferences and email correspondence",
+      "Execute confident, polite professional introductions at industry networking events"
+    ],
+    "keyTopics": [
+      "Executive Dining",
+      "Professional Wardrobe",
+      "Cross-Cultural Etiquette",
+      "Digital Decorum",
+      "Networking Protocol",
+      "Formal Introductions",
+      "Corporate Poise",
+      "Business Socialization"
+    ],
+    "targetAudience": [
+      "Client-facing executives, consultants, and corporate account managers",
+      "Early career professionals seeking to eliminate social blunders in executive settings",
+      "Managers participating in international business trips and client dining events"
+    ],
+    "prerequisites": [
+      "None (100% Independent Vocational Skill Course)",
+      "Standard device with internet connectivity"
+    ],
+    "careerBenefits": [
+      "Move comfortably in elite corporate environments with effortless poise",
+      "Never commit a costly social or cultural blunder in front of major clients",
+      "Receive verified Certificate of Completion validating 20 hours of specialized training"
+    ],
+    "image": "/Course images/Business%20Etiquette%20Certification%202.jpg"
+  },
+  "problemsolvingcertification": {
+    "id": "problemsolvingcertification",
+    "title": "Problem Solving Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 25 hours masterclass in Problem Solving Certification.",
+    "duration": "25 hours (Self-Paced)",
+    "price": "₹22,500/-",
+    "maxPrice": "₹22,500",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Structured diagnostic frameworks: 5 Whys, Ishikawa (Fishbone) diagrams, and Pareto analysis",
+      "Differentiating symptoms from root causes in complex operational breakdowns",
+      "Creative solution generation: TRIZ principles, brainstorming matrices, and SCAMPER",
+      "Cost-benefit feasibility modeling and multi-criteria decision matrices",
+      "Post-implementation monitoring: verifying solution durability and preventing regression"
+    ],
+    "paragraphs": [
+      "Problem Solving Certification trains professionals in rigorous diagnostic methodologies to dissect complex corporate bottlenecks, identify root causes, and engineer durable, cost-effective solutions.",
+      "Students learn how to look beyond surface-level complaints, apply proven analytical models, evaluate alternative solutions objectively, and execute corrective action plans.",
+      "Graduates will be recognized as dependable trouble-shooters capable of bringing clarity and resolution to high-stakes operational crises."
+    ],
+    "objectives": [
+      "Apply the 5 Whys and Fishbone diagrams to identify true underlying root causes",
+      "Use Pareto analysis (80/20 rule) to focus resources on the highest-impact factors",
+      "Generate diverse innovative solutions using structured creative thinking tools",
+      "Evaluate proposed fixes using quantitative feasibility and risk scoring matrices",
+      "Implement corrective action plans with built-in audit metrics to guarantee success"
+    ],
+    "keyTopics": [
+      "Root Cause Analysis",
+      "Fishbone Diagrams",
+      "Pareto Analysis",
+      "5 Whys Methodology",
+      "Decision Matrices",
+      "Feasibility Modeling",
+      "Corrective Action Plans",
+      "Systemic Troubleshooting"
+    ],
+    "targetAudience": [
+      "Operations managers, project leads, and process improvement specialists",
+      "Quality control supervisors and department heads resolving systemic errors",
+      "Ambitious professionals who want to become their department's premier problem solver"
+    ],
+    "prerequisites": [
+      "None (100% Independent Self-Paced Vocational Skill Course)",
+      "Basic digital literacy and computer/device with internet access"
+    ],
+    "careerBenefits": [
+      "Solve persistent corporate issues that other team members struggle to resolve",
+      "Elevate your standing as an analytical, solutions-driven leader",
+      "Receive verified Certificate of Completion validating 25 hours of specialized training"
+    ],
+    "image": "/Course images/Problem%20Solving%20Certification%201.png"
+  },
+  "decisionmakingcertification": {
+    "id": "decisionmakingcertification",
+    "title": "Decision Making Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 25 hours masterclass in Decision Making Certification.",
+    "duration": "25 hours (Self-Paced)",
+    "price": "₹23,000/-",
+    "maxPrice": "₹23,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Cognitive bias mitigation: confirmation bias, sunk cost fallacy, and anchoring traps",
+      "Quantitative decision tools: decision trees, expected monetary value (EMV), and payoff tables",
+      "Strategic trade-off evaluation under incomplete information and market uncertainty",
+      "Consensus-building models: Delphi method, multi-voting, and stakeholder alignment",
+      "Post-decision auditing: reviewing outcome variances and refining future predictive judgment"
+    ],
+    "paragraphs": [
+      "Decision Making Certification equips managers and executives with rational, structured decision frameworks to navigate uncertainty, mitigate psychological biases, and commit corporate capital with clarity.",
+      "The curriculum analyzes why smart leaders make flawed choices, introducing formal decision trees, probabilistic risk scoring, and consensus frameworks to ensure sound judgment under pressure.",
+      "This program empowers leaders to make defensible, high-conviction decisions that propel organizations forward."
+    ],
+    "objectives": [
+      "Identify and counteract cognitive biases that distort strategic business thinking",
+      "Construct quantitative decision trees that weigh probabilities and payoffs accurately",
+      "Make clear, reasoned judgments even when working with incomplete information",
+      "Facilitate executive group decision-making processes to achieve team consensus",
+      "Conduct post-decision retrospectives to refine strategic decision-making over time"
+    ],
+    "keyTopics": [
+      "Cognitive Bias Mitigation",
+      "Decision Trees",
+      "Probabilistic Reasoning",
+      "Risk Scoring",
+      "Consensus Frameworks",
+      "Trade-off Analysis",
+      "Strategic Conviction",
+      "Decision Auditing"
+    ],
+    "targetAudience": [
+      "Senior managers, executives, and directors making resource allocation calls",
+      "Product managers, investment analysts, and strategic planning professionals",
+      "Emerging leaders preparing to take on significant financial and team oversight"
+    ],
+    "prerequisites": [
+      "None (100% Independent Professional Skill Course)",
+      "Standard device with internet connectivity"
+    ],
+    "careerBenefits": [
+      "Make high-stakes decisions with rigorous analytical confidence",
+      "Defend strategic choices persuasively to boards of directors and investors",
+      "Receive verified Certificate of Completion validating 25 hours of specialized training"
+    ],
+    "image": "/Course images/Decision%20Making%20Certification%202.jpg"
+  },
+  "leadershipessentialscertification": {
+    "id": "leadershipessentialscertification",
+    "title": "Leadership Essentials Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 30 hours masterclass in Leadership Essentials Certification.",
+    "duration": "30 hours (Self-Paced)",
+    "price": "₹25,000/-",
+    "maxPrice": "₹25,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "Situational leadership models: directing, coaching, supporting, and delegating",
+      "Effective delegation blueprints: task scoping, accountability checkpoints, and autonomy",
+      "Motivational psychology: unlocking intrinsic team drive and psychological safety",
+      "Conducting constructive 1-on-1 performance reviews and developmental coaching",
+      "Leading teams through organizational restructuring, crisis, and strategic change"
+    ],
+    "paragraphs": [
+      "Leadership Essentials Certification provides foundational and intermediate managerial frameworks to lead teams effectively, inspire commitment, and achieve ambitious departmental objectives.",
+      "Moving beyond theoretical management platitudes, this program provides actionable scripts and processes for delegating tasks, conducting performance reviews, coaching underperformers, and celebrating team victories.",
+      "Graduates will be prepared to guide teams with empathy, authority, and strategic direction."
+    ],
+    "objectives": [
+      "Adapt leadership styles dynamically according to team member competence and motivation",
+      "Delegate operational responsibilities clearly without micromanaging or losing control",
+      "Conduct motivating 1-on-1 reviews that elevate team performance and morale",
+      "Create a team culture characterized by psychological safety and accountability",
+      "Lead cross-functional teams smoothly through organizational transitions and challenges"
+    ],
+    "keyTopics": [
+      "Situational Leadership",
+      "Effective Delegation",
+      "Performance Coaching",
+      "Team Motivation",
+      "Psychological Safety",
+      "1-on-1 Frameworks",
+      "Change Stewardship",
+      "Accountability Systems"
+    ],
+    "targetAudience": [
+      "First-time managers, team leads, and project supervisors",
+      "Experienced managers seeking modern coaching and delegation blueprints",
+      "Senior individual contributors transitioning into people leadership roles"
+    ],
+    "prerequisites": [
+      "None (100% Independent Self-Paced Vocational Skill Course)",
+      "Basic digital literacy and computer/device with internet access"
+    ],
+    "careerBenefits": [
+      "Lead high-performing teams with verified managerial competence",
+      "Achieve superior department results while maintaining high team retention",
+      "Receive verified Certificate of Completion validating 30 hours of specialized training"
+    ],
+    "image": "/Course images/Leadership%20Essentials%20Certification%201.jpg"
+  },
+  "communicationskillscertification": {
+    "id": "communicationskillscertification",
+    "title": "Communication Skills Certification",
+    "categoryLabel": "Self-Paced Professional Masterclass",
+    "subtitle": "Accelerated, practical 20 hours masterclass in Communication Skills Certification.",
+    "duration": "20 hours (Self-Paced)",
+    "price": "₹21,000/-",
+    "maxPrice": "₹21,000",
+    "terms": "Study materials and pre-recorded video lectures accessible online after registration and fee payment.",
+    "learningAreas": [
+      "The 7 Cs of professional communication: clear, concise, concrete, correct, coherent, complete, courteous",
+      "Active listening mastery: reflective questioning, synthesizing points, and emotional validation",
+      "Cross-departmental communication: translating technical concepts for business stakeholders",
+      "Delivering constructive feedback and navigating difficult conversations with composure",
+      "Persuasive presentation structuring and impactful corporate visual slide design"
+    ],
+    "paragraphs": [
+      "Communication Skills Certification is a comprehensive masterclass engineered to eliminate workplace misunderstandings, sharpen verbal and written articulation, and foster productive collaboration across corporate organizations.",
+      "Participants learn how to craft concise emails, conduct productive meetings, present ideas persuasively to executives, and handle difficult interpersonal conversations with poise and tact.",
+      "This program empowers professionals to communicate with clarity, precision, and commanding professional presence."
+    ],
+    "objectives": [
+      "Apply the 7 Cs framework to craft clear, concise emails and corporate documents",
+      "Practice active listening techniques that uncover unstated stakeholder needs",
+      "Translate complex technical processes into clear, compelling executive summaries",
+      "Deliver constructive feedback diplomatically without triggering defensive reactions",
+      "Design and present persuasive business presentations that inspire stakeholder buy-in"
+    ],
+    "keyTopics": [
+      "7 Cs of Communication",
+      "Active Listening",
+      "Executive Summaries",
+      "Diplomatic Feedback",
+      "Presentation Structuring",
+      "Cross-Team Articulation",
+      "Difficult Conversations",
+      "Verbal Precision"
+    ],
+    "targetAudience": [
+      "Professionals across all departments seeking to elevate their communication impact",
+      "Technical specialists needing to articulate complex ideas to business clients",
+      "Team leads and managers who rely on clear communication to achieve results"
+    ],
+    "prerequisites": [
+      "None (100% Independent Vocational Skill Course)",
+      "Standard device with internet connectivity"
+    ],
+    "careerBenefits": [
+      "Communicate with clarity and confidence that commands executive attention",
+      "Eliminate communication breakdowns that cause workplace delays and errors",
+      "Receive verified Certificate of Completion validating 20 hours of specialized training"
+    ],
+    "image": "/Course images/Communication%20Skills%20Certification1.jpg"
+  }
 };
+
+// Backwards compatibility export
+export const all38CoursesDetailMap = new100CoursesDetailMap;

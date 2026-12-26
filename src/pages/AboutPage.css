@@ -13,6 +13,11 @@
   margin: 0 auto;
 }
 
+.about-hero .section-subtitle {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
 .icon-sparkle {
   color: #6366f1;
 }
@@ -195,6 +200,19 @@
 
 .text-center {
   text-align: center;
+}
+
+.section-header.text-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-header.text-center .section-subtitle {
+  margin: 0 auto;
 }
 
 .pillars-grid {

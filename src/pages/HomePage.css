@@ -101,6 +101,23 @@
   margin-bottom: 3.5rem;
 }
 
+.section-header.text-center,
+.section-header[style*="text-align: center"],
+.section-header[style*="text-align:center"] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.section-header.text-center .section-subtitle,
+.section-header[style*="text-align: center"] .section-subtitle,
+.section-header[style*="text-align:center"] .section-subtitle {
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .workshops-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));

@@ -8,6 +8,20 @@
   text-align: center;
 }
 
+.team-hero .section-subtitle {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.section-header.text-center,
+.section-header[style*="text-align: center"] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
 .culture-stats-section {
   padding: 3rem 0;
 }

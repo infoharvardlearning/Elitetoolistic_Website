@@ -18,7 +18,7 @@ export default function AboutPage() {
               <span className="gradient-text">Vocational Mastery &amp; Industry Skill</span>
             </h1>
             <p className="section-subtitle">
-              ELITE TOOLISTIC (OPC) PRIVATE LIMITED is a leading educational and vocational technology organization dedicated to delivering high-impact, self-paced masterclasses designed in alignment with national and global standards.
+              ELITETOOLISTIC is a leading educational and vocational technology organization dedicated to delivering high-impact, self-paced masterclasses designed in alignment with national and global standards.
             </p>
             <div className="about-hero-badges">
               <div className="hero-badge-pill">
@@ -47,7 +47,7 @@ export default function AboutPage() {
                 <span className="mou-badge">Strategic Milestone</span>
                 <h3 className="mou-title">Recognized by the Ministry of Education (MoE) Innovation Cell</h3>
                 <p className="mou-desc">
-                  ELITE TOOLISTIC (OPC) PRIVATE LIMITED operates under strategic academic commitments aligning with National Education Policy (NEP 2020) goals to foster innovation, entrepreneurship, and industry-ready vocational competence across India.
+                  ELITETOOLISTIC operates under strategic academic commitments aligning with National Education Policy (NEP 2020) goals to foster innovation, entrepreneurship, and industry-ready vocational competence across India.
                 </p>
               </div>
             </div>
@@ -95,7 +95,7 @@ export default function AboutPage() {
                 <h2>Our Mission</h2>
               </div>
               <p>
-                At ELITE TOOLISTIC (OPC) PRIVATE LIMITED, our mission is to democratize vocational and technological education. We empower learners to unlock their highest potential through flexible, structured, high-quality courseware that translates theoretical foundations into actionable workplace skills.
+                At ELITETOOLISTIC, our mission is to democratize vocational and technological education. We empower learners to unlock their highest potential through flexible, structured, high-quality courseware that translates theoretical foundations into actionable workplace skills.
               </p>
             </div>
 

@@ -8,6 +8,11 @@
   text-align: center;
 }
 
+.contact-hero .section-subtitle {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
 .contact-main-section {
   padding-bottom: 4rem;
 }
@@ -250,3 +255,99 @@
     flex-direction: column;
   }
 }
+
+/* Payment Status Notification Banner */
+.contact-payment-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 1.4rem 1.6rem;
+  border-radius: 18px;
+  margin-bottom: 2rem;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+  animation: modalFade 0.3s ease-out;
+}
+
+.payment-banner-failed {
+  background: #fff5f5;
+  border: 1.5px solid #fecaca;
+  color: #991b1b;
+}
+
+.payment-banner-success {
+  background: #f0fdf4;
+  border: 1.5px solid #bbf7d0;
+  color: #166534;
+}
+
+.payment-banner-icon-box {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.payment-banner-failed .payment-banner-icon-box {
+  color: #ef4444;
+}
+
+.payment-banner-success .payment-banner-icon-box {
+  color: #10b981;
+}
+
+.payment-banner-text {
+  flex: 1;
+}
+
+.payment-banner-text h3 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  margin: 0 0 6px 0;
+  color: inherit;
+}
+
+.payment-banner-text p {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  margin: 0 0 12px 0;
+  color: #475569;
+}
+
+.payment-banner-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-banner-retry {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 18px;
+  background: #4f46e5;
+  color: #ffffff;
+  border-radius: 9999px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.3);
+}
+
+.btn-banner-retry:hover {
+  background: #4338ca;
+  transform: translateY(-1px);
+}
+
+.btn-banner-status {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #4f46e5;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding: 4px 8px;
+}
+
+.btn-banner-status:hover {
+  color: #3730a3;
+}
+

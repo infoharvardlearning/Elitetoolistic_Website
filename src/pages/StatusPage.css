@@ -29,3 +29,34 @@
 .status-actions {
   margin-top: 2rem;
 }
+
+.status-reference-box {
+  background: #f8fafc;
+  border: 1px solid rgba(155, 156, 248, 0.25);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 400px;
+  width: 100%;
+}
+
+.ref-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.9rem;
+}
+
+.ref-lbl {
+  color: #64748b;
+  font-weight: 500;
+}
+
+.ref-val {
+  color: #0f172a;
+  font-weight: 700;
+  font-family: monospace;
+}

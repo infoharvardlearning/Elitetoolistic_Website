@@ -12,6 +12,15 @@ build/
 *.log
 .env
 .env.local
+.env.example
+
+# Payment gateway configs with live secrets & transaction logs
+api/config.php
+public/api/config.php
+api/api/config.php
+api/transactions/*.json
+public/api/transactions/*.json
+api/api/transactions/*.json
 
 # Scratch temp files
 scratch/

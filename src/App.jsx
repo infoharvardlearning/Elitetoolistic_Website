@@ -8,15 +8,19 @@ import HomePage from './pages/HomePage';
 import CoursesPage from './pages/CoursesPage';
 import CourseDetailPage from './pages/CourseDetailPage';
 import AboutPage from './pages/AboutPage';
-import PersonaPage from './pages/PersonaPage';
 import TeamPage from './pages/TeamPage';
 import ContactPage from './pages/ContactPage';
 import PolicyPage from './pages/PolicyPage';
+import CertificationProcessPage from './pages/CertificationProcessPage';
 import SampleInvoicePage from './pages/SampleInvoicePage';
 import SampleCertificatePage from './pages/SampleCertificatePage';
 import DemoExamPortalPage from './pages/DemoExamPortalPage';
 import ViewMouPage from './pages/ViewMouPage';
 import StatusPage from './pages/StatusPage';
+import FeedbackPage from './pages/FeedbackPage';
+import AdminLoginPage from './pages/AdminLoginPage';
+import AdminPage from './pages/AdminPage';
+import SecretShortcutListener from './components/common/SecretShortcutListener';
 
 // Scroll to top automatically on route navigation
 function ScrollToTop() {
@@ -78,13 +82,36 @@ export default function App() {
 
   const cartCount = cartItems.reduce((sum, item) => sum + (item.quantity || 1), 0);
 
-  return (
-    <div className="app-layout">
-      <ScrollToTop />
-      <Navbar cartCount={cartCount} onOpenCart={() => setIsCartOpen(true)} />
+  const location = useLocation();
+  const isAdminRoute = location.pathname.startsWith('/admin') || location.pathname.startsWith('/secret-admin');
 
-      <main className="main-content">
+  // Automatically open cart drawer if user visits /cart or /checkout URL
+  useEffect(() => {
+    const p = location.pathname.toLowerCase();
+    if (p === '/cart' || p === '/cart.html' || p === '/checkout' || p === '/checkout.html') {
+      setIsCartOpen(true);
+    }
+  }, [location.pathname]);
+
+  return (
+    <div className={`app-layout ${isAdminRoute ? 'admin-layout-active' : ''}`}>
+      <ScrollToTop />
+      <SecretShortcutListener />
+      {!isAdminRoute && <Navbar cartCount={cartCount} onOpenCart={() => setIsCartOpen(true)} />}
+
+      <main className={`main-content ${isAdminRoute ? 'admin-main-override' : ''}`}>
         <Routes>
+          {/* Secret Admin Routes */}
+          <Route path="/admin/login" element={<AdminLoginPage />} />
+          <Route path="/admin" element={<AdminPage />} />
+          <Route path="/secret-admin" element={<AdminPage />} />
+
+          {/* Cart & Checkout Routes */}
+          <Route path="/cart" element={<CoursesPage onAddToCart={handleAddToCart} />} />
+          <Route path="/cart.html" element={<CoursesPage onAddToCart={handleAddToCart} />} />
+          <Route path="/checkout" element={<CoursesPage onAddToCart={handleAddToCart} />} />
+          <Route path="/checkout.html" element={<CoursesPage onAddToCart={handleAddToCart} />} />
+
           {/* Main Pages */}
           <Route path="/" element={<HomePage onAddToCart={handleAddToCart} />} />
           <Route path="/index.html" element={<HomePage onAddToCart={handleAddToCart} />} />
@@ -98,14 +125,15 @@ export default function App() {
           <Route path="/about" element={<AboutPage />} />
           <Route path="/about.html" element={<AboutPage />} />
 
-          <Route path="/persona" element={<PersonaPage />} />
-          <Route path="/persona.html" element={<PersonaPage />} />
-
           <Route path="/team" element={<TeamPage />} />
           <Route path="/team.html" element={<TeamPage />} />
 
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/contact.html" element={<ContactPage />} />
+
+          {/* Customer Service Delivery & Feedback */}
+          <Route path="/feedback" element={<FeedbackPage />} />
+          <Route path="/feedback.html" element={<FeedbackPage />} />
 
           {/* Legal Policies */}
           <Route path="/privacy-policy" element={<PolicyPage initialTab="privacy-policy" />} />
@@ -113,12 +141,25 @@ export default function App() {
 
           <Route path="/terms-conditions" element={<PolicyPage initialTab="terms-conditions" />} />
           <Route path="/terms-conditions.html" element={<PolicyPage initialTab="terms-conditions" />} />
+          <Route path="/terms-and-conditions" element={<PolicyPage initialTab="terms-conditions" />} />
+          <Route path="/terms-and-conditions.html" element={<PolicyPage initialTab="terms-conditions" />} />
 
           <Route path="/refund-policy" element={<PolicyPage initialTab="refund-policy" />} />
           <Route path="/refund-policy.html" element={<PolicyPage initialTab="refund-policy" />} />
 
           <Route path="/service-delivery" element={<PolicyPage initialTab="service-delivery" />} />
           <Route path="/service-delivery.html" element={<PolicyPage initialTab="service-delivery" />} />
+
+          <Route path="/policies" element={<PolicyPage initialTab="home" />} />
+          <Route path="/policies.html" element={<PolicyPage initialTab="home" />} />
+          <Route path="/policy" element={<PolicyPage initialTab="home" />} />
+          <Route path="/policy.html" element={<PolicyPage initialTab="home" />} />
+
+          {/* Certification Process */}
+          <Route path="/certification-process" element={<CertificationProcessPage />} />
+          <Route path="/certification-process.html" element={<CertificationProcessPage />} />
+          <Route path="/certificates" element={<CertificationProcessPage />} />
+          <Route path="/certificates.html" element={<CertificationProcessPage />} />
 
           {/* Specialized Documents & Portals */}
           <Route path="/sample-invoice" element={<SampleInvoicePage />} />
@@ -144,16 +185,18 @@ export default function App() {
         </Routes>
       </main>
 
-      <Footer />
+      {!isAdminRoute && <Footer />}
 
-      <CartDrawer
-        isOpen={isCartOpen}
-        onClose={() => setIsCartOpen(false)}
-        cartItems={cartItems}
-        onUpdateQuantity={handleUpdateQuantity}
-        onRemoveItem={handleRemoveItem}
-        onClearCart={handleClearCart}
-      />
+      {!isAdminRoute && (
+        <CartDrawer
+          isOpen={isCartOpen}
+          onClose={() => setIsCartOpen(false)}
+          cartItems={cartItems}
+          onUpdateQuantity={handleUpdateQuantity}
+          onRemoveItem={handleRemoveItem}
+          onClearCart={handleClearCart}
+        />
+      )}
     </div>
   );
 }

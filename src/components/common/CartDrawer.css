@@ -193,6 +193,33 @@
   font-weight: 600;
 }
 
+.promo-applied-tag {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+}
+
+.promo-remove-btn {
+  background: none;
+  border: none;
+  color: #ef4444;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.promo-remove-btn:hover {
+  background: rgba(239, 68, 68, 0.12);
+  text-decoration: underline;
+}
+
 .cart-summary-row {
   display: flex;
   justify-content: space-between;

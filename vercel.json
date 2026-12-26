@@ -3,8 +3,20 @@
   "cleanUrls": true,
   "rewrites": [
     {
+      "source": "/api/checkout.php",
+      "destination": "/api/checkout.js"
+    },
+    {
       "source": "/api/checkout",
       "destination": "/api/checkout.js"
+    },
+    {
+      "source": "/api/zaakpay_callback.php",
+      "destination": "/api/zaakpay_callback.js"
+    },
+    {
+      "source": "/api/zaakpay_callback",
+      "destination": "/api/zaakpay_callback.js"
     },
     {
       "source": "/((?!api/).*)",

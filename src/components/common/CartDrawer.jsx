@@ -1,15 +1,17 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { X, Trash2, ShoppingCart, ArrowRight, ShieldCheck } from 'lucide-react';
 import CheckoutModal from './CheckoutModal';
+import { calculateCouponDiscount } from '../../utils/couponHelper';
 import './CartDrawer.css';
 
-export default function CartDrawer({ isOpen, onClose, cartItems, onUpdateQuantity, onRemoveItem, onClearCart }) {
+export default function CartDrawer({ isOpen, onClose, cartItems = [], onUpdateQuantity, onRemoveItem, onClearCart }) {
   const [promoCode, setPromoCode] = useState('');
+  const [appliedCoupon, setAppliedCoupon] = useState('');
   const [discount, setDiscount] = useState(0);
   const [promoError, setPromoError] = useState('');
   const [isCheckoutModalOpen, setIsCheckoutModalOpen] = useState(false);
 
-  if (!isOpen) return null;
+  const safeCartItems = cartItems || [];
 
   const parsePrice = (priceStr) => {
     if (!priceStr) return 0;
@@ -17,25 +19,52 @@ export default function CartDrawer({ isOpen, onClose, cartItems, onUpdateQuantit
     return parseInt(num, 10) || 0;
   };
 
-  const subtotal = cartItems.reduce((acc, item) => {
+  const subtotal = safeCartItems.reduce((acc, item) => {
     return acc + parsePrice(item.price) * (item.quantity || 1);
   }, 0);
 
+  // Auto-recalculate coupon discount when subtotal changes (e.g. quantity adjustment)
+  useEffect(() => {
+    if (appliedCoupon) {
+      const res = calculateCouponDiscount(appliedCoupon, subtotal);
+      if (res.valid) {
+        setDiscount(res.discount);
+      } else {
+        setAppliedCoupon('');
+        setDiscount(0);
+      }
+    }
+  }, [subtotal, appliedCoupon]);
+
   const applyPromo = () => {
-    if (promoCode.trim().toUpperCase() === 'ELITE10') {
-      setDiscount(Math.round(subtotal * 0.1));
+    if (!promoCode.trim()) return;
+    const res = calculateCouponDiscount(promoCode, subtotal);
+    if (res.valid) {
+      setAppliedCoupon(res.code);
+      setDiscount(res.discount);
       setPromoError('');
     } else {
-      setPromoError('Invalid coupon code');
+      setAppliedCoupon('');
+      setDiscount(0);
+      setPromoError(res.error || 'Invalid coupon code');
     }
   };
 
-  const grandTotal = Math.max(0, subtotal - discount);
+  const removePromo = () => {
+    setAppliedCoupon('');
+    setDiscount(0);
+    setPromoCode('');
+    setPromoError('');
+  };
+
+  const grandTotal = Math.max(1, subtotal - discount);
 
   const handleCheckout = () => {
-    if (cartItems.length === 0) return;
+    if (safeCartItems.length === 0) return;
     setIsCheckoutModalOpen(true);
   };
+
+  if (!isOpen) return null;
 
   return (
     <>
@@ -87,15 +116,33 @@ export default function CartDrawer({ isOpen, onClose, cartItems, onUpdateQuantit
               <div className="promo-box">
                 <input
                   type="text"
-                  placeholder="Discount Code (e.g. ELITE10)"
+                  placeholder="Discount Coupon"
                   value={promoCode}
-                  onChange={(e) => setPromoCode(e.target.value)}
+                  onChange={(e) => {
+                    setPromoCode(e.target.value);
+                    setPromoError('');
+                  }}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') {
+                      e.preventDefault();
+                      applyPromo();
+                    }
+                  }}
                   className="promo-input"
                 />
                 <button onClick={applyPromo} className="btn-secondary promo-btn">Apply</button>
               </div>
               {promoError && <p className="promo-error">{promoError}</p>}
-              {discount > 0 && <p className="promo-success">Discount Applied: -₹{discount.toLocaleString('en-IN')}</p>}
+              {discount > 0 && (
+                <div className="promo-applied-tag">
+                  <span className="promo-success">
+                    Coupon <strong>{appliedCoupon || promoCode.trim().toUpperCase()}</strong> Applied: -₹{discount.toLocaleString('en-IN')}
+                  </span>
+                  <button type="button" onClick={removePromo} className="promo-remove-btn" title="Remove coupon">
+                    Remove
+                  </button>
+                </div>
+              )}
 
               <div className="cart-summary-row">
                 <span>Subtotal:</span>
@@ -125,6 +172,9 @@ export default function CartDrawer({ isOpen, onClose, cartItems, onUpdateQuantit
         onClose={() => setIsCheckoutModalOpen(false)}
         onProceedSuccess={onClose}
         amount={grandTotal}
+        originalAmount={subtotal}
+        discount={discount}
+        couponApplied={appliedCoupon || (discount > 0 && promoCode ? promoCode.trim().toUpperCase() : 'None')}
         itemsCount={cartItems.length}
         cartItems={cartItems}
       />

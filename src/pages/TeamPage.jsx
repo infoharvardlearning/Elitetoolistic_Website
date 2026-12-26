@@ -91,7 +91,7 @@ export default function TeamPage() {
       {/* LEADERSHIP GRID */}
       <section className="leadership-section">
         <div className="container">
-          <div className="section-header" style={{ textAlign: 'center', marginBottom: '3rem' }}>
+          <div className="section-header text-center" style={{ marginBottom: '3rem' }}>
             <span className="section-tag">Leadership &amp; Core Team</span>
             <h2 className="section-title">Guiding Your Upskilling Journey</h2>
           </div>

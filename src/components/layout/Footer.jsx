@@ -56,10 +56,12 @@ export default function Footer() {
             <h4 className="footer-heading">Menu</h4>
             <ul className="footer-links">
               <li><Link to="/contact">Contact Us</Link></li>
+              <li><Link to="/certification-process">Certification Process</Link></li>
               <li><Link to="/privacy-policy">Privacy Policy</Link></li>
               <li><Link to="/terms-conditions">Terms &amp; Conditions</Link></li>
               <li><Link to="/refund-policy">Refund Policy</Link></li>
               <li><Link to="/service-delivery">Service Delivery</Link></li>
+              <li><Link to="/feedback">Service Delivery &amp; Feedback</Link></li>
             </ul>
           </div>
 
@@ -67,8 +69,9 @@ export default function Footer() {
           <div className="footer-col">
             <h4 className="footer-heading">Info</h4>
             <ul className="footer-links">
-              <li><Link to="/sample-invoice">Sample Invoice</Link></li>
+              <li><Link to="/certification-process">Certification Process</Link></li>
               <li><Link to="/sample-certificate">Sample Certificate</Link></li>
+              <li><Link to="/sample-invoice">Sample Invoice</Link></li>
               <li><a href="https://www.elitetoolistic.in/admission" target="_blank" rel="noopener noreferrer">Admission</a></li>
               <li><a href="https://www.elitetoolistic.in/login" target="_blank" rel="noopener noreferrer">Exam Portal</a></li>
               <li><Link to="/demo-exam-portal">Demo Exam Portal</Link></li>
@@ -82,7 +85,6 @@ export default function Footer() {
               <li><Link to="/">Home</Link></li>
               <li><Link to="/courses">Courses</Link></li>
               <li><Link to="/about">About Us</Link></li>
-              <li><Link to="/persona">Persona</Link></li>
               <li><Link to="/team">Our Team</Link></li>
             </ul>
           </div>
@@ -90,7 +92,7 @@ export default function Footer() {
 
         {/* Footer Bottom */}
         <div className="footer-bottom">
-          <p>© 2026 All rights reserved by ELITE TOOLISTIC (OPC) PRIVATE LIMITED.</p>
+          <p>© 2026 All rights reserved by ELITETOOLISTIC.</p>
         </div>
       </div>
     </footer>

@@ -12,6 +12,11 @@
   border: 1px solid var(--border-glass);
 }
 
+.demo-portal-card .section-subtitle {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
 .credentials-box {
   margin: 2.5rem 0;
   padding: 1.8rem;

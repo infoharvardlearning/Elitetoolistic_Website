@@ -35,7 +35,7 @@ export default function HomePage({ onAddToCart }) {
               <span className="gradient-text">Recognized Vocational Mastery</span>
             </h1>
             <p className="hero-desc">
-              <strong>ELITE TOOLISTIC (OPC) PRIVATE LIMITED</strong> delivers globally benchmarked, self-paced masterclasses designed to build real-world expertise, accelerate career advancement, and unlock international professional credentials.
+              <strong>ELITETOOLISTIC</strong> delivers globally benchmarked, self-paced masterclasses designed to build real-world expertise, accelerate career advancement, and unlock international professional credentials.
             </p>
             <div className="hero-feature-pills">
               <span className="hero-pill">&check; 140+ Recognized Courses</span>
@@ -68,7 +68,7 @@ export default function HomePage({ onAddToCart }) {
               </div>
               <div className="about-text-col">
                 <p>
-                  At <strong>ELITE TOOLISTIC (OPC) PRIVATE LIMITED</strong>, we believe that personal and professional growth should be accessible to everyone, anywhere, at any time. Our mission is to empower individuals to unlock their full potential through flexible, high-quality learning experiences tailored to their unique goals.
+                  At <strong>ELITETOOLISTIC</strong>, we believe that personal and professional growth should be accessible to everyone, anywhere, at any time. Our mission is to empower individuals to unlock their full potential through flexible, high-quality learning experiences tailored to their unique goals.
                 </p>
                 <p>
                   We provide a dynamic learning ecosystem where learners can identify their strengths, develop new skills, and confidently navigate their personal and professional journeys. From working professionals looking to upgrade their skills to aspirants seeking self-improvement, our programs are designed to meet diverse needs.
@@ -195,7 +195,7 @@ export default function HomePage({ onAddToCart }) {
       {/* GO FIGURES BENTO GRID */}
       <section className="figures-section">
         <div className="container">
-          <div className="section-header" style={{ textAlign: 'center', marginBottom: '3rem' }}>
+          <div className="section-header text-center" style={{ marginBottom: '3rem' }}>
             <span className="section-tag">Our Impact &amp; Reach</span>
             <h2 className="section-title">Go Figures</h2>
           </div>
@@ -286,10 +286,10 @@ export default function HomePage({ onAddToCart }) {
       {/* 10 MEETINGS MARATHON */}
       <section className="marathon-home-section">
         <div className="container">
-          <div className="section-header" style={{ textAlign: 'center' }}>
+          <div className="section-header text-center">
             <span className="section-tag">4 / Ready for a Full Course?</span>
             <h2 className="section-title">10 Meetings Marathon</h2>
-            <p className="section-subtitle" style={{ margin: '0 auto' }}>
+            <p className="section-subtitle">
               Empower Your Learning with Elite. Master these comprehensive, globally-recognized training paths designed for in-depth professional advancement.
             </p>
           </div>
@@ -300,7 +300,7 @@ export default function HomePage({ onAddToCart }) {
       {/* WHAT WILL YOU ACHIEVE */}
       <section className="achieve-section">
         <div className="container">
-          <div className="section-header" style={{ textAlign: 'center', marginBottom: '3rem' }}>
+          <div className="section-header text-center" style={{ marginBottom: '3rem' }}>
             <span className="section-tag">05 / What Will You Achieve</span>
             <h2 className="section-title">Core Learning Pillars</h2>
           </div>

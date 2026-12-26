@@ -10,7 +10,7 @@ export default function Navbar({ cartCount, onOpenCart }) {
 
   useEffect(() => {
     const handleScroll = () => {
-      if (window.scrollY > 40) {
+      if (window.scrollY > 30) {
         setScrolled(true);
       } else {
         setScrolled(false);
@@ -20,13 +20,31 @@ export default function Navbar({ cartCount, onOpenCart }) {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  // Automatically close mobile menu on route change
+  useEffect(() => {
+    setMobileMenuOpen(false);
+  }, [location.pathname]);
+
+  // Lock body scroll when mobile drawer is open
+  useEffect(() => {
+    if (mobileMenuOpen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [mobileMenuOpen]);
+
   const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'Courses', path: '/courses' },
+    { name: 'Certification', path: '/certification-process' },
     { name: 'About Us', path: '/about' },
-    { name: 'Persona', path: '/persona' },
     { name: 'Our Team', path: '/team' },
-    { name: 'Contact', path: '/contact' }
+    { name: 'Contact', path: '/contact' },
+    { name: 'Feedback', path: '/feedback' }
   ];
 
   const isActive = (path) => {
@@ -59,13 +77,14 @@ export default function Navbar({ cartCount, onOpenCart }) {
         {/* Actions */}
         <div className="navbar-actions">
           <button className="cart-trigger" onClick={onOpenCart} aria-label="Cart">
-            <ShoppingBag size={20} />
+            <ShoppingBag size={18} />
             {cartCount > 0 && <span className="cart-badge">{cartCount}</span>}
           </button>
 
           <Link to="/contact" className="btn-primary nav-cta">
-            <span>ENROLL NOW</span>
-            <ArrowRight size={16} />
+            <span className="cta-full-text">ENROLL NOW</span>
+            <span className="cta-short-text">ENROLL</span>
+            <ArrowRight size={14} />
           </Link>
 
           <button
@@ -73,32 +92,40 @@ export default function Navbar({ cartCount, onOpenCart }) {
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle menu"
           >
-            {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+            {mobileMenuOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
         </div>
       </div>
 
-      {/* Mobile Drawer */}
+      {/* Mobile Drawer & Backdrop */}
       {mobileMenuOpen && (
-        <div className="mobile-menu">
-          {navLinks.map((link) => (
-            <Link
-              key={link.path}
-              to={link.path}
-              className={`mobile-nav-item ${isActive(link.path) ? 'active' : ''}`}
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              {link.name}
-            </Link>
-          ))}
-          <Link
-            to="/contact"
-            className="btn-primary mobile-cta"
-            onClick={() => setMobileMenuOpen(false)}
-          >
-            ENROLL NOW <ArrowRight size={16} />
-          </Link>
-        </div>
+        <>
+          <div className="mobile-backdrop" onClick={() => setMobileMenuOpen(false)} />
+          <div className="mobile-menu">
+            <div className="mobile-menu-links">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.path}
+                  to={link.path}
+                  className={`mobile-nav-item ${isActive(link.path) ? 'active' : ''}`}
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  {link.name}
+                </Link>
+              ))}
+            </div>
+            <div className="mobile-menu-footer">
+              <Link
+                to="/contact"
+                className="btn-primary mobile-drawer-cta"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                <span>ENROLL NOW</span>
+                <ArrowRight size={16} />
+              </Link>
+            </div>
+          </div>
+        </>
       )}
     </header>
   );
